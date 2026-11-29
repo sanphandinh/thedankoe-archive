@@ -1,0 +1,2559 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2086197754452377955",
+    "id": "2086197754452377955",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/0XEnmV18FZ",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 187,
+    "retweets": 1289,
+    "likes": 9883,
+    "bookmarks": 21328,
+    "quotes": 166,
+    "created_at": "Sat Aug 08 21:07:58 +0000 2026",
+    "created_timestamp": 1786223278,
+    "possibly_sensitive": false,
+    "views": 1628518,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-08-08T21:07:58.000Z",
+      "modified_at": "2026-08-09T14:02:13.000Z",
+      "id": "2085752862840352768",
+      "title": "The Art Of Strategic Thinking (How To Become Wildly Successful)",
+      "preview_text": "Everyone is racing to be successful right now.\nAs you'd guess, 99.99% of them will not, in fact, become successful.\nBecause they're all obsessed with the wrong thing.\nThe latest Claude Code skill that",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHPOpfzWbMAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2086197416227975168",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 81.46,
+                "rgb": {
+                  "blue": 1,
+                  "green": 1,
+                  "red": 1
+                }
+              },
+              {
+                "percentage": 12.29,
+                "rgb": {
+                  "blue": 192,
+                  "green": 192,
+                  "red": 192
+                }
+              }
+            ]
+          },
+          "original_img_height": 1165,
+          "original_img_url": "https://pbs.twimg.com/media/HPOpfzWbMAARPw0.jpg",
+          "original_img_width": 2912
+        },
+        "media_key": "3_2086197416227975168"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99pk1",
+            "text": "Everyone is racing to be successful right now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "u0ca",
+            "text": "As you'd guess, 99.99% of them will not, in fact, become successful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3nnah",
+            "text": "Because they're all obsessed with the wrong thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6cg0e",
+            "text": "The latest Claude Code skill that went viral on Instagram.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ek7h",
+            "text": "The YouTube video that teaches them how to start a business in 5 actionable steps (I still don't get how people don't realize that their thirst for “actionable steps” isn't going to help them in the slightest).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 7,
+                "style": "Italic"
+              }
+            ],
+            "key": "25abj",
+            "text": "They're obsessed with tactics.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d60o9",
+            "text": "You know... the same knowledge that everyone else has access to. Do you not realize that all the information you could ever need to make $100 million dollars is readily available to you online, in books, or inside of an AI chat?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bn2oo",
+            "text": "Have you ever stopped and wondered why everyone in the world isn't making millions of dollars right now? Have you ever considered that the “actionable advice” you crave so much won't get you anywhere unless you know how the pieces you're picking up fit into the entire puzzle?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bq4rh",
+            "text": "It's obvious why most of these people won't actually achieve the success they're so desperately aiming for.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 5,
+                "offset": 239,
+                "style": "Italic"
+              }
+            ],
+            "key": "84kvd",
+            "text": "One, because they've just exchanged one form of cheap dopamine for another, more insidious form. The one that makes them feel like they're making actual progress when they aren't moving an inch. I'd argue that endless tactic collection is worse than doomscrolling ragebait videos.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 8,
+                "offset": 31,
+                "style": "Italic"
+              }
+            ],
+            "key": "f85vt",
+            "text": "Two, because they don't have a strategy that allows them to use the tactics they're collecting to their highest degree. They don't have a strategic bone in their body. Hell, they aren't even thinking half the time. They're just being thrown around like puppets by people who are good at internet marketing (it's not the marketers fault you can't control your own mind).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bfs6",
+            "text": "Now, if you fall into this camp, I don't mean to put you down.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 374,
+                "style": "Italic"
+              }
+            ],
+            "key": "4kdu2",
+            "text": "6 years ago, I fell into the same trap. I still fall into it quite often. This article is to me as much as it is to you. I started business after business (Facebook ads, SEO, dropshipping, digital art, and a few more), but they were hobbies more than anything. I wanted to make money and quit my job, like everyone else, but my actions didn't reflect that. I did everything except for make money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7l0ng",
+            "text": "I learned the “high value skill.” That felt good.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "19iag",
+            "text": "I built the website. That felt good.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fsjgd",
+            "text": "I registered my LLC. That felt good.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dk424",
+            "text": "But when it came time to ask someone to pay for my service, I was nowhere to be found.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4kmfe",
+            "text": "The missing piece was a strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 42,
+                "style": "Italic"
+              }
+            ],
+            "key": "178hm",
+            "text": "But not just a strategy... the ability to think strategically, which is an incredibly difficult skill to learn.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7lee6",
+            "text": "I may not teach you everything in this article, but I do want to share 4 of the most compelling ideas I could find or come up with.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6hrbf",
+            "text": "We will discuss why a lack of strategy means a lack of control over the outcome of your life, the 9 traits of a master strategist, and finally how to create your own life strategy and develop the capacity for strategic thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b24gg",
+            "text": "This will be long, as are most of my articles.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ctc7n",
+            "text": "I'd recommend setting aside time to read this, and resisting the urge to indulge in infinite scrolling.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 121,
+                "offset": 5,
+                "style": "Bold"
+              }
+            ],
+            "key": "fl1l3",
+            "text": "I - Strategy is getting yourself into a superior position, while at the same time making sure your opponent is in a worse one.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abq9c",
+            "text": "Tactics flow from a superior position.\n\n– Bobby Fischer, Chess Grandmaster",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c7vds",
+            "text": "Let's walk through a simple chess match.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "88a9a",
+            "text": "I'll try not to bore you here so we can get to the point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4kj4l",
+            "text": "Player one spends the first part of the game doing things that look boring.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5odq4",
+            "text": "They aren't attacking or capturing any pieces.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cpu6t",
+            "text": "From the outside it looks like they're not doing anything... they're just moving their pieces to certain squares on the board.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 51,
+                "offset": 48,
+                "style": "Italic"
+              }
+            ],
+            "key": "5scb1",
+            "text": "In a game like chess, you're playing on a grid, but not all squares on that grid are created equal. A piece in the center of a board can reach more places than a piece stuck behind a corner.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fd7g0",
+            "text": "Player one slides a rook onto an open lane where nothing blocks it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f7akg",
+            "text": "They place a bishop on a path that points straight at the enemy king.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7qnmo",
+            "text": "They place a knight on a square near the middle of the board.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6e2ok",
+            "text": "Meanwhile, player two has pieces getting in each other's way.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ph71",
+            "text": "Their most powerful pieces are trapped behind their own pawns.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dkvhl",
+            "text": "Their kind is stuck in the middle of the board because they never found a safe moment to tuck it away in the corner.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "6f2r5",
+            "text": "They were only reacting to player one's moves.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8j850",
+            "text": "Player one moves their knight to a square where it can attack player two's king and queen at the same time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "bd8im",
+            "text": "In chess this is called a fork. Your opponent can only save one. And losing either is not good.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4pjc2",
+            "text": "So, player two has to move his king, obviously, so it doesn't get captured, but that led to player one being able to take their queen, which is the most powerful piece on the board. Game over.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6dsl",
+            "text": "The crowd goes wild.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 76,
+                "offset": 14,
+                "style": "Italic"
+              }
+            ],
+            "key": "9lo0r",
+            "text": "The thing is, any player who got to that exact arrangement of pieces could have played it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bvptk",
+            "text": "The reason player one got there is because they spent the entire game building up to it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8sker",
+            "text": "If you were to remove any of those boring steps from the start, the fork, or the game winning tactic, wouldn't exist. The knight would have gotten blocked and the king would have escaped as a defending piece arrived.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 134,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 122,
+                "offset": 12,
+                "style": "Italic"
+              }
+            ],
+            "key": "3c36h",
+            "text": "The lesson: Strategy is getting yourself into a superior position, while at the same time making sure your opponent is in a worse one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 186,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "cqk80",
+            "text": "Strategy is the work of making your position better and your opponent's position worse, move by move, until the gap between the two is so large that tactics start appearing on their own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bi83u",
+            "text": "But in the game of life, you are both the player and the opponent. Every decision you make changes your position, and most people are completely blind to where they are.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bldnm",
+            "text": "If the average person's life were a chess match, they would never reach the fork position, and if they did, they wouldn't even realize it. One of the strongest tactics in the game would be both unavailable and unconscious to them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3klar",
+            "text": "That's why strategy must come first.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 96,
+                "style": "Italic"
+              }
+            ],
+            "key": "4ijng",
+            "text": "If you want to actually succeed in the side business, building an aesthetic physique, or simply getting what you want out of life, you can't be like most people.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dujgg",
+            "text": "Most people spend zero time strategizing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5umso",
+            "text": "And if you observe society, you'll see that the outcome of tactic-level thinking is disastrous. If you do not spend time engaging in strategic thinking to overcome your own inadequacies, you will inevitably fall into the same mindless routine as everyone else.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "397gv",
+            "text": "II - The average person lives in a mindless cycle of struggles they can't escape.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ns6d",
+            "text": "Thank God you aren't actually on a battlefield.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bncqg",
+            "text": "Because if you were, you'd be dead already.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cgrlk",
+            "text": "Most people commit highly predictable strategic mistakes that if they were in a truly violent setting, they would lose, and winners would be studying what they did so that they can do the exact opposite.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8s56b",
+            "text": "Getting married too early (or late), not developing mastery in anything, trusting that AI can do everything for you (I'm saying this as someone who is pro-AI), chasing money over meaning, irresponsibly going into debt, staying in a bad relationship, not investing in education, climbing a corporate ladder that leads to nowhere. The list goes on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aqhes",
+            "text": "The average person does not try to solve their problems or struggles. They get stuck in a routine and live the same day over and over. It does not cross their minds to snap out of it, engage in strategic thinking, and change direction so they can eventually reach a more advantageous position in life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f86kc",
+            "text": "If you want to get ahead of 99% of people, all you have to do is pause, think, and actually attempt to overcome the struggle you're faced with, while considering a path where you won't have to face that degree of struggle again.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2s7qq",
+            "text": "Now, you may not be on an actual battlefield, but you are always on a metaphorical one. A battlefield where you are both the protagonist and antagonist. Before you turn 18, your parents are largely in control of your life strategy, which is largely influenced by their own parents and culture. For most people reading this, that means that your entire “strategy” is to go to school, get a job, and retire at some age, but you have a voice tucked somewhere inside you whispering about how that path will lead you to certain regret.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4u83l",
+            "text": "Once you enter adulthood, your mind is operating from a certain position, with a set of tactics that largely won't help you, and that's exactly when the enemies start attacking. You're slowly hit with a barrage of bills, responsibilities, thoughts, emotions, and what you want to do for the rest of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 155,
+                "style": "Bold"
+              }
+            ],
+            "key": "1sn8",
+            "text": "It doesn't help that modern comfort allows people to coast through life and still survive, when in actual warfare, the general's own life was on the line. That forced strategic depth. You, on the other hand, just do “what you're supposed to do” and leave it at that, because if you tolerate most of a meaningless day, at least you get to go home and play video games or slam a few beers with your friends.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "29ba8",
+            "text": "You need pressure.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "vas2",
+            "text": "Tactical stress.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 41,
+                "style": "Italic"
+              }
+            ],
+            "key": "98gt",
+            "text": "Putting yourself in a position where you must craft a strategy, or you lose.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a0iau",
+            "text": "Move into an apartment you can't afford. Book the plane ticket to somewhere you've never been. Invest in the business software, course, or coaching even if you think it's a scam, because at least your finances will be put on the line and you can't live in a shroud of false comfort anymore.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "45oop",
+            "text": "Alright, you get it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "741ab",
+            "text": "You need a strategy, and you need to develop the skill of strategic thinking, because without those, every decision you make becomes arbitrary.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5i8mc",
+            "text": "And if the outcome of your life is the accumulation of results that stem from your decisions, paying attention to this may finally give you a more fine-tuned control over your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ende",
+            "text": "III - How to build a superior life position by going so deep you see patterns in everything you do",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "52mau",
+            "text": "In The Book of 5 Rings by Miyamoto Musashi, there are 9 precepts/principles every strategist should follow:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e8gtn",
+            "text": "Don't think dishonestly",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9e4n0",
+            "text": "Training is the Way itself",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6va8r",
+            "text": "Get acquainted with every art",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1r25p",
+            "text": "Know the Ways of all professions",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "90ll2",
+            "text": "Understand gain and loss in worldly dealings",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "68n8p",
+            "text": "Develop intuitive judgment about everything",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "702d5",
+            "text": "Perceive what can't be seen",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3oiml",
+            "text": "Attend even to small things",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4f8j3",
+            "text": "Do nothing useless",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bhkpu",
+            "text": "A strategist, in Musashi's mind, is someone who has gone so deep into one discipline that they hit something universal at the bottom of it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e2vhv",
+            "text": "You notice patterns that aren't specific to business or relationships or swordsmanship or chess. They are a constant, and once you see those patterns and notice them across domains, you become far more effective within all domains, because you are never really starting from scratch - you have an understanding of reality as a whole on your side.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fit11",
+            "text": "The 9 precepts define what this type of person looks like on the outside.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4jbal",
+            "text": "The modern idea of a generalist is usually someone who knows a little about a lot. A jack of all trades, but what Musashi is describing here is a bit different.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9snne",
+            "text": "There's the generalist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5sa52",
+            "text": "There's the specialist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7alol",
+            "text": "Then there's the master (the strategist).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c4jcp",
+            "text": "This also maps quite well to the stages of ego development and spiral dynamics - the strategist stage is quite achievable and comes with the following qualities:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b071o",
+            "text": "Systems thinking - Strategists see competing systems and perspectives simultaneously, while Achievers (self-helpers, businessmen) operate within a single system of success and achievement.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "65v1k",
+            "text": "Comfortable with paradox - They hold contradictions (like being both pro and anti AI) rather than resolving them into clear (false) answers.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 3,
+                "offset": 39,
+                "style": "Italic"
+              }
+            ],
+            "key": "a0ddh",
+            "text": "Process over outcome - They care about how things happen and the principles at play, not just results.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "59hdt",
+            "text": "Awareness of constraints - They see how their own assumptions and frameworks shape what they perceive.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3pvkr",
+            "text": "Meta-awareness - Strategists can observe their own meaning-making and not just deploy expertise or navigate social dynamics.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "37sef",
+            "text": "Principled flexibility - They have strong values but adapt methods fluidly, versus rigid rules or social conformity.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b4qvl",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3d2j4",
+            "text": "Most importantly, the strategist's core trait is the ability to hold multiple frameworks or perspectives. They are often non-dogmatic and do not choose a black or white side. Most people on social media argue themselves into oblivion because they do not yet have the mental capacity for this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a1ors",
+            "text": "Strategists see their own constructions as choices.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8tse4",
+            "text": "Their identity, values, and worldview.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bv6qi",
+            "text": "The master/strategist receives the benefits of both the generalist and the specialist. Both the ability to be good at many things (so they don't narrow their mind to one area of study, limiting their potential) and the ability to excel significantly at one thing (so they can get outsized results, preferably in a meaningful domain).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ba27",
+            "text": "That is our goal, and you can easily see how many people do not adhere to these precepts.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6g6sa",
+            "text": "Most people are so identified with ideology (see: religion, pro/anti-AI, flavor-of-the-day distractions) that they could not fathom the precept of “Don't think dishonestly,” because they are in a constant cycle of self-deception. Their mind is hijacked by extreme black and white takes (the lowest form of intelligence) and their thoughts are not in close proximity to truth. And the further from truth you are, the more of a liar you are, by definition. Most extreme takes are blind lies, and you see them everywhere on the internet. See through it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1rr79",
+            "text": "I will give a different lens to view these precepts of principles when we learn how to think strategically, but “don't think dishonestly” ties in well with “do nothing useless,” because being in a constant state of lying and unconsciously scheming is useless.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0hjj",
+            "text": "The mindless way of life is a useless way of life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ek0fn",
+            "text": "If you were to simply audit your thoughts and behavior for usefulness, you would rapidly turn your life around.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "550kk",
+            "text": "The questions now are:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3hdl7",
+            "text": "What do you master?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7va04",
+            "text": "What is your form of “training?”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "508k9",
+            "text": "How do you begin to understand gain and loss?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "pb1i",
+            "text": "How do you begin to embody the principles of a master strategist?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 45,
+                "style": "Italic"
+              }
+            ],
+            "key": "uohr",
+            "text": "And most importantly, in my eyes, how do you do something useful?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6o338",
+            "text": "IV - how to think so strategically you finally take back control of your life",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ngh4",
+            "text": "Most people's lives suck, not because of bad luck, bad circumstances, or lack of opportunity, but because the average person does not even think to solve the problems in their life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "67q5k",
+            "text": "The problems are just something they live with.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 409,
+                "style": "Italic"
+              }
+            ],
+            "key": "9jg7t",
+            "text": "They have not developed themselves to the point of seeing problems as puzzles, and that all problems are ultimately solvable on a long enough time scale, with access to the proper resources, and with the prior series of problems already being solved (i.e. You can't build a rocket without first building an engine. Rockets seemed impossible in the past, yet the problem of space travel was ultimately solved, thanks to strategic long term thinking.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7lp5t",
+            "text": "You may not care to build a rocket, but you can have a similar magnitude of impact on your own life. You can build a business that makes life changing money, completely turn your health around, or really achieve whatever you set your mind to, if you do not get distracted.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2rlbn",
+            "text": "Thankfully, we can study what makes a good strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "44hkc",
+            "text": "The principles have been refined for centuries in military, business, and sports. You have a massive amount of historical wins and losses that you can reverse engineer and study.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "84ggq",
+            "text": "And the beautiful thing about it is that they all apply to your personal life and success. Principles cross domains.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fmr9j",
+            "text": "I've compiled 7 of them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "44bga",
+            "text": "If you sit down and take the time to actually do this, your life will change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "blda7",
+            "text": "This doesn't guarantee your strategy is a winning strategy, but it sure helps with not being trampled by your opponent, which is often yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6fn4q",
+            "text": "Principle 1 - Vision",
+            "type": "header-two"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 276,
+                  "text": "orangebook_",
+                  "toIndex": 288
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4j6n",
+            "text": "No one ever suddenly gets lucky, if the stars suddenly align for you, you actually aligned them, consciously or not, by choosing where to live, who to learn from, who to marry, who to befriend, what lifestyle to maintain, what risks to take, and what vision to believe in.\n\n— @orangebook_ on X",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7iaqi",
+            "text": "If you do not have a vision, you are lost.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "999ch",
+            "text": "You do not have intention behind your actions. You are holding 10 darts in your hand - 10 bold decisions that determine the outcome of your life - but you don't even have a dart board to aim at.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "43do4",
+            "text": "You don't even have a chance to hit the board... let alone get a bullseye, even though a bullseye isn't the highest scored shot in darts, which is silly in the game of darts, but in the game of life it as an apt rule, because a bullseye teaches you nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6cghs",
+            "text": "Of course, there is benefit to being lost.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3e12p",
+            "text": "You either let entropy drag you into oblivion, or you make the decision to figure it out, collect vision, and begin on your path. The void is where success is born.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ci4t",
+            "text": "A vision is the ultimate outcome you're going for.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6j1s",
+            "text": "It is not a vague wish. It must be as specific as it can possibly be. It must be compelling enough to motivate and guide every action. Because until you're clear about what you want, you can't have a strategy at all. Once you are clear, you can reverse-engineer every step and iterate as you go.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "96slc",
+            "text": "If you want to become someone who is emotionally resilient, deeply self-aware, and financially independent by 35 - that's specific. That allows you to evaluate every daily decision against. Scrolling social media for two hours probably doesn't move you toward that, and without vision, you wouldn't even register that as a problem in your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 31,
+                "offset": 598
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ahkhb",
+            "text": "If you want to build a 50k-audience newsletter in the personal development space that generates enough revenue to quit your job in 18 months - now every piece of content, every platform choice, every monetization decision can be evaluated against that intent. Plus, all the tactics people shove down your throat on social media can be filtered for what actually applies to you. It is simply your job to say no to distractions. Everyone's talking about personal brands these days, so I made a little bot that researches your niche and gives you a strategy + swipe file of posts that are performing. It's pretty cool and free here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2fr9u",
+            "text": "However, vision is very difficult to cultivate just by thinking “what do I want?”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "290gd",
+            "text": "Instead, it's easier to start with an anti-vision and post-mortem, so you understand what complete failure looks like and use that as an inversion mechanism to find what you really want.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7onjb",
+            "text": "That's step one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6r56k",
+            "text": "That's what you stop reading and do right now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "36f9v",
+            "text": "Anti-vision – Think of exactly what you don't want the outcome to be.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9aiu",
+            "text": "Post-mortem – Reverse engineer why that anti-vision would have happened in the first place. What mistakes were made and how do you avoid them?",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "sj4l",
+            "text": "From there, you are in a much better position to create an MVV - a minimum viable vision that grows stronger and clearer with each step forward.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 20,
+                "offset": 15
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bn1rm",
+            "text": "I created this life strategy prompt if you want to be brutally interviewed and figure out what your MVV is.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1541f",
+            "text": "Principle 2 - Research",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dr7hn",
+            "text": "Worry less about which 'career skills' AI will take over, and more about whether you are training to be, and training your kids to be, high-agency, perceptive, self-motivated people who can navigate an unknowable future with an adaptable mind.\n\n— Devon Eriksen",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d643f",
+            "text": "In war, a general sends out spies, studies the terrain, and learns the enemy's habits and tendencies, because you need intel before you act.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dmb13",
+            "text": "When was the last time you studied yourself? When was the last time you audited your habits and what kind of life they are compounding into? When was the last time you paid attention to how your mind reacts to silly little things that end up clogging your headspace for hours on end, removing you from your path?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4vqqr",
+            "text": "Most people have zero intel on how to build a career, how healthy relationships work, what the mastery process looks like, etc. They get a spurt of motivation and decide they want to finally achieve the goal they've been putting off, but it's obvious why they fall flat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6gej2",
+            "text": "Before you begin improving your life with something like a spirituality practice, study multiple traditions, read the research on different techniques, talk to people who've done it for years, follow a range of social accounts, and understand your own psychological patterns and what tends to trigger you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1jfr3",
+            "text": "Don't just grab the first meditation app that shows up as an Instagram ad.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 30,
+                "offset": 136
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 69,
+                "offset": 289,
+                "style": "Italic"
+              }
+            ],
+            "key": "apcdd",
+            "text": "Before you write a social media post or article, you research what is winning and losing and let that inform your strategy (I recommend using a research tool for this so you don't spend days filtering through nonsense). You curate lists of creators, watch and read competitor content, and begin thinking of how you can wedge yourself into a winning position.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 1,
+                "offset": 275,
+                "style": "Italic"
+              }
+            ],
+            "key": "aviui",
+            "text": "If you “just want to write,” then feel free to do so, but again, don't expect anyone to give you their attention just because you have clever thoughts. Writing can be an incredible hobby, but if you're doing this as a form of meaningful work, these strategic principles apply, because at that point, it is a business.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2563k",
+            "text": "Principle 3 - Preparation",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6n905",
+            "text": "You must identify your resources and gaps.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b52fj",
+            "text": "Because you wouldn't just drop into the battle with no food, no logistics, no weapons, and no support.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b1ibt",
+            "text": "Once you know what your resources are, and what you are lacking, you start building reserves like money, time, knowledge, skills, location you live, connections and relationships.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "443jq",
+            "text": "Before attempting a major life change (quitting a job, ending a relationship, starting a new project or venture), build your financial runway, decrease expenses, develop the emotional regulation skills you'll need, and line up support systems. Don't just rush into battle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 28,
+                "style": "Italic"
+              }
+            ],
+            "key": "c3se1",
+            "text": "In other words, you need to hedge against risk.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1b4ad",
+            "text": "Every goal comes with risk, and the higher the risk tends to mean there is a higher reward, and you must adjust for it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dvnvh",
+            "text": "For someone looking to make more money, you can build software, sell an info product, start an agency, learn crypto trading, and a plethora of other options, each with their own level of risk.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 237,
+                "style": "Italic"
+              }
+            ],
+            "key": "dqpiu",
+            "text": "The market is saturated with info products because (1) they work and (2) they are low risk. The profit margins are beautiful. But for a SaaS, even if they're easier to build, have a much higher risk profile, and the margins are becoming smaller because more accessibility only means more technology that you have to pay for in order to build it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "din08",
+            "text": "For more people, the best thing you can do is hedge against risk by whatever means you can.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "832io",
+            "text": "If you're young, that means selling everything you own, living in a horrible apartment, and cutting all expenses so that you have maximum leverage in building your own thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ml98",
+            "text": "Young people have the resource of time, but they don't have money, so they need to make up for that by controlling the variables they can.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "asso1",
+            "text": "A person who quite literally has nothing to lose is in a much better position, with far greater tactics available to them than the ones who are financially irresponsible.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e9d96",
+            "text": "Principle 4 - Focus",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 173,
+                "style": "Italic"
+              }
+            ],
+            "key": "sib3",
+            "text": "Is there a point at which doing more does not produce more? Is there a point at which doing less (but thinking more) will actually produce better outcomes?\n\n— Greg McKeown, Essentialism",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5sda8",
+            "text": "Concentration of force.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "266uh",
+            "text": "This is the military principle of focusing your resources at the decisive point rather than spreading thin.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "av5k5",
+            "text": "The best example is France in 1940.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7etiv",
+            "text": "The French had more tanks and troops than the Germans. They had far more raw resources. But they distributed their armor evenly across the entire front, so every sector had a few tanks.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fd1i4",
+            "text": "The Germans took every Panzer they had and drove them through a single point (the Ardennes forest), which the French thought was impassable, so they barely defended it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dn539",
+            "text": "Focus is about where you put what you have.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 107,
+                "offset": 221,
+                "style": "Italic"
+              }
+            ],
+            "key": "4vvh",
+            "text": "In life, you only have so much of it at any given time. Most people try to change their life and place 10% of their attention into diet, sleep, exercise, meditation, relationships, their side hustle, and more - when they would get better at all of them faster if they focused on the single bottleneck holding them back the most.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 74,
+                "style": "Italic"
+              }
+            ],
+            "key": "6ku1u",
+            "text": "If you focus on solving a massive financial struggle first, that frees up more resources you can focus toward the next problem, like diet. Then, you can easily afford higher quality food, which gives you the resource of energy that can be put toward your relationships.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 16,
+                "offset": 485
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2at1a",
+            "text": "The same applies to business. On something like social media, there is more to growth than content. Cross-posting to all platforms takes away time you could spend building connections with people that will help you grow. You'd gain for more followers by focusing on one platform first, which can then be used as leverage to grow on other platforms - faster than you would have in the same amount of time spreading your force across all platforms. This is a major teaching point in the Creator Bootcamp, how relying on the algorithm is not a sufficient strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6vom7",
+            "text": "Focusing on one thing allows you to do all things better, given time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5jsn3",
+            "text": "Principle 5 - Execute",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "449ps",
+            "text": "Strategy is how you choose to allocate your limited resources against unlimited options.\n\n– Alex Hormozi",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "75n7a",
+            "text": "Proper execution of strategy is the continuous act of jumping between macro (vision) and micro (daily action), ensuring that the decisions you make have aim and intention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "usb5",
+            "text": "This is the core of what strategy is - doing the opposite of what 99% of people do, because most people do not think outside of their conditioning, assigned goals, or repetitive routines.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9sf3o",
+            "text": "But how do you execute effectively?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2h7h3",
+            "text": "This is where everything comes together.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ak5l4",
+            "text": "Practice holding your vision in the back of your mind, write it down somewhere and look at it every morning. It must become a part of who you are through repeat exposure.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 71,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7kr9b",
+            "text": "Take note of what you learned from studying your opponents or yourself. Meditate on it. Contemplate it. Let it marinate in your mind so that it can start to make connections.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 101,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "aidvo",
+            "text": "Identify the primary resource you can leverage. For young people, it's time and freedom, most likely. For some, it's capital. For others, it's an internet audience. For more, it's a weird set of interests and knowledge. And yes, for many, it's AI - but not from the low level sense.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 40,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c1m6a",
+            "text": "Choose your concentration of force play. Where is the single highest-leverage point? The one that would unlock progress in more than one domain? The thing that makes everything else easier?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6djp",
+            "text": "From there, we have a soft plan, but it needs to be crystal clear.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6mdru",
+            "text": "We must reverse engineer our vision down into a hierarchy of goals that allows us to gain perspective on our daily actions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2i7c2",
+            "text": "Work backward to 1-year goals, 90-day objectives, weekly priorities, and daily habits. Every step should trace back to the intent or vision. If it doesn't, set it aside.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 16,
+                "offset": 19
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "19ts7",
+            "text": "As mentioned, I've created a prompt that helps guide you through this, as I think it is useful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "91cfi",
+            "text": "Principle 6 - Adapt",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9l1qs",
+            "text": "It is not possible to experience a feeling of control unless one is willing to give up the safety of protective routines. Only when a doubtful outcome is at stake, and one is able to influence that outcome, can a person really know whether she is in control.\n\n— Mihaly Csikszentmihalyi, Flow",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cm6ro",
+            "text": "A rigid strategy is a losing strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6qi12",
+            "text": "Especially in today's world. The environment changes every 3-6 months, and the rate of change will only increase. In my eyes, the future belongs to the strategists, because masters can adapt on the fly. They don't need a vast amount of upskilling and reeducation. They can intuitively flow with what life throws at them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "67v4l",
+            "text": "Your job is to respond to what's actually happening, then and there, on the battlefield. Not your mental fabrications of worst case scenarios or your fantasies that are not yet real.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 259,
+                "style": "Italic"
+              }
+            ],
+            "key": "9opn8",
+            "text": "If you committed to a morning routine, but your job schedule changed, you don't abandon the routine. That's what most people do. Don't do what most people do. The vision and intent of your strategy doesn't change (becoming more disciplined and grounded), but the tactics do. If a particular meditation or business strategy stops working after six months, experiment.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2q251",
+            "text": "Systems fall apart with time. You should expect that. The Notion template you downloaded won't matter in 3-6 months. Nor will your Claude skill. Nor will any AI strategy. You still have to be skilled enough to know when something isn't working.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 149,
+                "style": "Italic"
+              }
+            ],
+            "key": "a5hft",
+            "text": "I have people come to me all the time about how their posts don't do well on social media. The answer is to adapt. Find a new tactic. Experiment. Do something different. You obviously aren't going to continue getting results if you just do the same thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fg7d3",
+            "text": "Review, reflection, and prediction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aiumu",
+            "text": "Schedule them weekly.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "282q7",
+            "text": "Review your week. See if you are on track. Reflect on your progress. Predict where you are heading, and adjust if need be.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2etge",
+            "text": "Principle 7 - Study of Principles",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3adm5",
+            "text": "I encourage you to adopt the belief that anything is a skill.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6b070",
+            "text": "Anything is a field of study that you can stack experience in.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1epia",
+            "text": "Strategy itself is a field of study with principles that hold across domains. The more you study the principles, the better you become at applying them to your own life situation. It is a lifelong ongoing practice.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6iqov",
+            "text": "Read Sun Tzu.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5oimf",
+            "text": "Read about cognitive biases.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1seg1",
+            "text": "Study how habits form.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3mqtj",
+            "text": "Learn the principles of negotiation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bm2q9",
+            "text": "Study why content goes viral.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp7mu",
+            "text": "Study how attention economics work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "63e4j",
+            "text": "Don't just copy what other creators do. Understand the principles so you can come up with your own moves (and actually understand why you're taking that action).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3de5p",
+            "text": "Beyond that, I believe the best way to study the true principles is by studying reality itself. Because strategy is just the application of reality's principles to human goals.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7q3ac",
+            "text": "I want to leave you with a list of areas you can study and leave it up to you to go down a few rabbit holes and start making connections.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6k7g7",
+            "text": "I'll leave a few links at the end so you can start reading immediately.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "hpom",
+            "text": "Formal systems:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "evkur",
+            "text": "Cybernetics - The study of feedback loops, control, and self-regulation in any system (mechanical, biological, or social).",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6mvir",
+            "text": "Systems theory - The study of wholes, interconnections, stocks and flows, emergence, and leverage points.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ctrok",
+            "text": "Thermodynamics - Especially the Second Law, entropy always increases. Every ordered system requires energy input to resist decay. Your habits and routines will fall apart otherwise. Clean your room.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "51hvv",
+            "text": "Philosophical traditions:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "aijc3",
+            "text": "Taoism - The Tao as the ineffable underlying principle of reality. Wu wei (action in accordance with nature, not forced action), yin yang (complementary opposites), and cultivation of effortless mastery.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8p6b",
+            "text": "Perennial Philosophy - The claim that all major wisdom traditions share a common metaphysical core. There's an ultimate reality, the human self can participate in it, and the purpose of life is to realize this.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "42n7g",
+            "text": "Intagrative meta-frameworks:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b14ki",
+            "text": "Integral Theory (Ken Wilber) - Maps reality across quadrants, levels of development, states of consciousness, and types.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fb78l",
+            "text": "Spiral dynamics - A model of value-systems development through tiers. It models how humans construct meaning at different stages, which, for a strategist, is studying reality, because it's constructed by the observer.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "a5gho",
+            "text": "The esoteric / symbolic:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4nm2d",
+            "text": "Hermetic Principles (The Kybalion) - Mentalism, correspondence, vibration, polarity, rhythm, cause and effect, and gender. A compact set of lenses that have influences a lot of new thought traditions. “As above, so below.”",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2bokv",
+            "text": "Jungian Alchemy - Psychological and spiritual process of transformation. A framework for how deep change actually works in a person or system.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 29,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2pkrd",
+            "text": "The strategic / mathematical:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3flsa",
+            "text": "Game Theory - The mathematical study of strategic interaction. Zero sum vs positive sum games, the prisoner's dilemma, nash equilibrium.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ci7go",
+            "text": "Evolutionary Theory - Selection, adaptation, fitness landscapes, variation and retention.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7khji",
+            "text": "All of these are lenses that point at how a different facet of reality actually works.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4sktf",
+            "text": "If you were to simply study these for the next year, your understanding of almost every other skill, domain, or area of learning would rise with it. You will naturally be better at everything you do in this life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 9,
+                "offset": 47
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3d4e4",
+            "text": "If you want to continue reading, I'd recommend Human 3.0. My own synthesis of many of these frameworks, including more from flow and performance psychology.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cbjvq",
+            "text": "I hope all of that was helpful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ctngf",
+            "text": "Talk soon.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6f5tv",
+            "text": "– Dan",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 18,
+                "offset": 83
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4kgks",
+            "text": "If you want a place to save, read, and highlight articles, links, PDFs, and ePubs, try out Eden here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "anllf",
+            "text": "And if you're a creator, you can use Eden to research what's trending, study creators top posts, schedule content on all platforms (this was written and scheduled from Eden), and more.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "66qdu",
+            "text": "It is the ultimate advantage so standing out online.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "url": "https://eden.so/bootcamp"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/w/dan-s-workspace/prompts/c93eb1c2-8390-4503-afc2-15eee0d0804e"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/posts/substack/4a955ecf-7e7a-4de1-948b-3f5cbc4c6f36"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://eden.so/brand-strategy"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "af7e2e94-ad1d-46b2-af45-aba597400668",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2086197186711494656"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/w/dan-s-workspace/prompts/c93eb1c2-8390-4503-afc2-15eee0d0804e"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHPOpScVboAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2086197186711494656",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 91.54,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 5.71,
+                  "rgb": {
+                    "blue": 132,
+                    "green": 132,
+                    "red": 132
+                  }
+                },
+                {
+                  "percentage": 0.93,
+                  "rgb": {
+                    "blue": 222,
+                    "green": 194,
+                    "red": 171
+                  }
+                },
+                {
+                  "percentage": 0.78,
+                  "rgb": {
+                    "blue": 152,
+                    "green": 154,
+                    "red": 220
+                  }
+                },
+                {
+                  "percentage": 0.43,
+                  "rgb": {
+                    "blue": 67,
+                    "green": 138,
+                    "red": 66
+                  }
+                }
+              ]
+            },
+            "original_img_height": 758,
+            "original_img_url": "https://pbs.twimg.com/media/HPOpScVboAAjycH.jpg",
+            "original_img_width": 1400
+          },
+          "media_key": "3_2086197186711494656"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

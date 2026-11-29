@@ -1,0 +1,2890 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2014022520513634718",
+    "id": "2014022520513634718",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/7DfJEKExIn",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 961,
+    "retweets": 817,
+    "likes": 7025,
+    "bookmarks": 8211,
+    "quotes": 451,
+    "created_at": "Wed Jan 21 17:09:22 +0000 2026",
+    "created_timestamp": 1769015362,
+    "possibly_sensitive": false,
+    "views": 1406124,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-01-21T17:09:22.000Z",
+      "modified_at": "2026-01-21T17:09:22.000Z",
+      "id": "2014019322424020992",
+      "title": "The future of work when work is meaningless",
+      "preview_text": "Everyone is worried about whether or not AI will replace them.\nBut I can't help but think that there is something about the human experience that can't be replaced.\nI can't help but think that humans",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABG/M+mhja4AAKAAIAAAAAD0o7MAAA",
+        "media_id": "2014022289927626752",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 64.43,
+                "rgb": {
+                  "blue": 43,
+                  "green": 43,
+                  "red": 43
+                }
+              },
+              {
+                "percentage": 32.83,
+                "rgb": {
+                  "blue": 116,
+                  "green": 116,
+                  "red": 117
+                }
+              },
+              {
+                "percentage": 2.74,
+                "rgb": {
+                  "blue": 201,
+                  "green": 201,
+                  "red": 201
+                }
+              }
+            ]
+          },
+          "original_img_height": 768,
+          "original_img_url": "https://pbs.twimg.com/media/G_M-mhja4AAIbwP.jpg",
+          "original_img_width": 1920
+        },
+        "media_key": "3_2014022289927626752"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3bogt",
+            "text": "Everyone is worried about whether or not AI will replace them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6kr7f",
+            "text": "But I can't help but think that there is something about the human experience that can't be replaced.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7n8id",
+            "text": "I can't help but think that humans will still want to work. That is, they will still want to create something, share it with another, and be recognized for their contribution by receiving some form of currency in return. This is a fundamental aspect of human nature, but it's unfortunate that \"work\" has become a dirty word stripped of meaning as productivity has become our God.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5q031",
+            "text": "I am less concerned with industrial factory-style work being automated. We all know what that soulless pit does to a person.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "28l5b",
+            "text": "I am much more concerned with creative work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bsij5",
+            "text": "What will that future look like?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8m54g",
+            "text": "Will money become obsolete?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4hk0",
+            "text": "Will AGI write all prose and create all art?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "crqc1",
+            "text": "If struggle, status, and curiosity are the generators of meaning, and AGI promises to rid us of such, what do we do?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bmd6r",
+            "text": "What is the one thing that AGI can't replace, if anything?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 35,
+                "style": "Italic"
+              }
+            ],
+            "key": "aun3d",
+            "text": "In a world without scarcity, how do you become the scarce good?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dvt4d",
+            "text": "I want to share 6 ideas on the future of work, the skills and traits you must optimize for as a creative, and ultimately how to live a meaningful life in a future that feels daunting. I'll share both my own thoughts and theories that I believe hold relevant weight.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "201op",
+            "text": "And if you are a creative who wants to know if AI will ever replace your work, this is for you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "84ti7",
+            "text": "(By the way, my articles are long. If you don't have time right now, bookmark it, but I don't expect this to please those with goldfish attention spans. My goal with these is for you to understand rather than collect a bunch of bullet points that sound nice but do nothing for you.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "30u0o",
+            "text": "I – The meaning crisis makes meaning worth paying for",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3c7fm",
+            "text": "Meaning has become a scarce good.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5f6dd",
+            "text": "It's not hard to see that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e8gq8",
+            "text": "But to understand how we got into this mess, a little history lesson helps.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f1f56",
+            "text": "You see, reality develops toward greater complexity over time. When things become too complex or chaotic, a new ordered structure (or a new whole to envelop the parts) must emerge.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9s42a",
+            "text": "A few simple examples:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9jqk",
+            "text": "Letter → Word → Sentence → Paragraph",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "24oeu",
+            "text": "Atom → Cell → Molecule → Organism",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "931dd",
+            "text": "Matter → Life → Mind → Spirit",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4r50i",
+            "text": "This is how reality is structured.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fr5re",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8vd4b",
+            "text": "When it comes to meaning, I want to focus on how societies have evolved, which can be seen in two ways:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 2,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 105,
+                "offset": 3,
+                "style": "Bold"
+              }
+            ],
+            "key": "c7qoo",
+            "text": "1) The techno-economic base (or dominant mode of production) of past societies and specific technology used.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 102,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "7o83s",
+            "text": "Foraging → Horticultural → Agrarian → Industrial → Informational → Whatever comes next (Intelligence?)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 2,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 106,
+                "offset": 3,
+                "style": "Bold"
+              }
+            ],
+            "key": "edm7r",
+            "text": "2) The dominant worldview and value structure of people within those societies (their meaning-making system).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 67,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "fb044",
+            "text": "Premodern → Modern → Postmodern → Whatever comes next (Metamodern?)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "369ok",
+            "text": "For brevity, we can speedrun the first few.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "batip",
+            "text": "Foraging societies were hunter-gatherers. Easy. In horticultural societies, men were the hunters and women tended small plots. In agrarian societies, food came from large scale farming, enabling massive surpluses, allowing men to work less so they could use their new time to explore, discover, and conquer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d98ol",
+            "text": "The technologies of these societies developed from:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 103,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "4v6sn",
+            "text": "Axes, spears, and fire → Hoe and digging sticks → Animal drawn plow (from human labor to animal labor).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 47,
+                "style": "Bold"
+              }
+            ],
+            "key": "ukor",
+            "text": "All of these societies fell largely within the premodern worldview.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3qv2t",
+            "text": "In other words, meaning is given by a higher power (elders, scriptures, kings, priests). You were told what to believe. You conformed. Agency was a trait that could get you killed or cast out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 14,
+                "style": "Bold"
+              },
+              {
+                "length": 44,
+                "offset": 194,
+                "style": "Italic"
+              }
+            ],
+            "key": "4a1v",
+            "text": "Then came the Industrial Age, where food production came from mechanized agriculture. Fewer farmers fed more people, food became a commodity. The primary technologies were steam, coal, and oil. Human and animal labor were needed far less.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "633ac",
+            "text": "One key insight here is that the techno-economic base of a society creates the conditions for a new level of worldview and value system to be possible at scale.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 38,
+                "style": "Bold"
+              }
+            ],
+            "key": "24k3g",
+            "text": "An industrial society allowed for the modern worldview to take hold that valued rationality. Meaning was discovered through reason, science, and evidence rather than inherited by tradition. Nature became disenchanted, progress replaced the divine, and merit replaced birthright.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dksvt",
+            "text": "That's where things started to go wrong.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ddt4e",
+            "text": "First, productivity became overemphasized at a young age. The second you were born, you were already expected to go to school, get a job, and become a cog in the machine. You were programmed like a robot since the start.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ig4q",
+            "text": "Second, we disconnected from the tribe, village, and community. We are alone in a big digital world of artificial connection.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6spa6",
+            "text": "Third, religious and spiritual frameworks were replaced with the mechanical model of the universe. Meaning was no longer given by the divine.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6hls3",
+            "text": "Fourth, we began outsourcing our agency to institutions and forgot the value of self-directed work. 9-5 jobs replaced the work of artisans and farmers.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 38,
+                "style": "Italic"
+              }
+            ],
+            "key": "55g5u",
+            "text": "These have all led to a corruption in what we do and how we work. Work was broken into simple, repetitive tasks that kept workers dumb to the entire process so they couldn't replicate it on their own (why generalists always beat specialists, as we've discussed in previous articles).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4tbh6",
+            "text": "In other words, meaningless work became our sole focus and means of survival. So much so that we can't see it any other way, and many people are in for a rude awakening when AI does remove this cancer from us.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 18,
+                "style": "Bold"
+              }
+            ],
+            "key": "1qqdo",
+            "text": "That leads to the Information Age, where the invention of the computer led to a further abstraction from labor. We now sit at desks to work rather than tending fields - for the most part - and allow machines to do the heavy lifting.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 30,
+                "style": "Bold"
+              }
+            ],
+            "key": "ds812",
+            "text": "The dominant worldview now is Postmodern, where we have begun to deconstruct everything prior.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5q7mr",
+            "text": "(By the way, I promise this is relevant to the future of work).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 36,
+                "style": "Italic"
+              },
+              {
+                "length": 8,
+                "offset": 195,
+                "style": "Italic"
+              }
+            ],
+            "key": "5n3s9",
+            "text": "The key insight of postmodernism is aperspectivalism, or that no perspective is privileged. All views are situated, partial, and contextual. This is a great achievement, because we now know that one view is not the one true and absolute view (religiously, politically, etc) that everyone must conform to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4g5p",
+            "text": "This achievement, however, has only accelerated the meaning crisis even further. So much so that we are waking up to the fact that something has to change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3i8hb",
+            "text": "It also leads to a contradiction that must be solved in the next stage of development (the age of intelligence) we are entering:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 123,
+                "style": "Italic"
+              }
+            ],
+            "key": "f6b2o",
+            "text": "If no perspective is better, truer, or more developed than another, then the claim that all perspectives are equally valid is a perspective you are claiming is better. It is a value ranking. You deconstruct all hierarchies by creating your own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bu1cg",
+            "text": "Postmodernism correctly saw that no perspective is absolute, but then incorrectly concluded that no perspective is better.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ojct",
+            "text": "Some perspectives are, in fact, better.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aictu",
+            "text": "Why does this matter?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 7,
+                "style": "Italic"
+              }
+            ],
+            "key": "57gg1",
+            "text": "First, meaning effectively evolved as so:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6jh3q",
+            "text": "Meaning from \"Up There\" (the Gods) → Meaning from \"Out There\" (productivity and progress) → Meaning From \"Nowhere\" (supposed equality) → What comes next (Meaning From \"In Here?\")",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 8,
+                "style": "Italic"
+              }
+            ],
+            "key": "6kand",
+            "text": "Second, taste is a core skill that will matter going into the future, demanding that you say one thing is better than another. It demands exclusion.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 7,
+                "style": "Italic"
+              }
+            ],
+            "key": "a5vh6",
+            "text": "Third, agency is also becoming a core survival skill. Very few people of the past consciously embodied it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 24,
+                "style": "Italic"
+              }
+            ],
+            "key": "drink",
+            "text": "Fourth, your individual perspective may just be the one thing that AGI can't replace. It may just be your competitive edge in your creative work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6igr6",
+            "text": "Fifth, creatives are the meaning-architects of a society, and if the baby is thrown out with the bathwater (jobs), the result could be catastrophic.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fnp69",
+            "text": "And last, we're smack in the middle of chaos, demanding a new structure to emerge. We get to play a role in how the future is formed. This is one massive reason why I write so much.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5b9qs",
+            "text": "Further, productivity is no longer a reliable identity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "briqj",
+            "text": "Nobody knows what path to take or what skill to learn.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8eqjs",
+            "text": "Meaning is at an all time low, but so is certainty and security.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "37mah",
+            "text": "So what's the next stage?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 5,
+                "style": "Italic"
+              }
+            ],
+            "key": "619d4",
+            "text": "What can we learn to ensure that we don't enter this new world at a massive disadvantage?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 205,
+                "style": "Italic"
+              }
+            ],
+            "key": "faran",
+            "text": "To understand that, we must understand the emerging techno-economic base (artificial intelligence), because that creates the conditions for the next worldview, and thus what we value, and even further what we do.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5uu6n",
+            "text": "Important stuff.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4qua",
+            "text": "II – The acceleration of AI (and meaninglessness)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "31vrn",
+            "text": "AI promises to remove us of all labor.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "462sh",
+            "text": "At least that's what the hype is all about and what everyone is focused on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "avo7c",
+            "text": "It promises to provide the necessities so that we no longer live in scarcity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 54,
+                "style": "Italic"
+              }
+            ],
+            "key": "engu7",
+            "text": "But by all measures, the way in which it does so only increases the scarcity of meaning. Many people, including myself, derive meaning from a certain type of labor. I am not anti-AI in slightest, but I do not see a world where AI removes the craft from the creative.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5q9tn",
+            "text": "But why?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "490kn",
+            "text": "Why will work disappear?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c934q",
+            "text": "And what replaces the economic function of jobs?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 20,
+                "offset": 39
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d5vg2",
+            "text": "To get a full picture, David Shapiro's Post Labor Economics is a useful theory for what the future could look like.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fr0um",
+            "text": "The problem that's on everyone's mind is this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80mj9",
+            "text": "Since jobs have been a thing (working for a wage), companies pay the workers, workers spend the money, companies make the money, and the cycle continues.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3n3bo",
+            "text": "But then AI comes along and threatens it all.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bkvu9",
+            "text": "As a company, the thought of having a machine do all your work is enticing. Humans are expensive, complicated, emotional, and legally risky. Up until now, the only option was to hire humans.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d3gn0",
+            "text": "Once AI and robots cross the \"better, faster, cheaper, safer\" threshold for given job (let's assume they actually do reach that point, we can only guess for now), it becomes economically irrational to keep humans doing the work. Irrational does not mean immoral or optional. I'm not here to take a stab at the morality of doing this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "96rj9",
+            "text": "It's irrational because the hoe replaced the digging stick. The animal drawn plow replaced the hoe (and allowed a new class of explorers and conquerers to emerge). Industrial machines replaced the plow. With each evolution, the power and potential of an individual who utilized the tools increased. In today's world, an individual can run a more lean and profitable business than many corporations could in the past. You can learn anything and build anything, but even with that power, most people will do nothing, and those who do will be in endless competition with each other, making us all ask where one's competitive advantage lies.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e3l4b",
+            "text": "But of course, there's a huge problem with AI replacing all jobs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 132,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "ehuju",
+            "text": "If everyone gets fired, no one has money. If no one has money, no one buys anything. If no one buys anything, the economy collapses.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "16rlf",
+            "text": "As we'll find, the above sentence applies to people with jobs, not people with companies, and I can't help but think about this quote from Naval:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "97iiv",
+            "text": "There are almost 7B people on this planet. Someday, I hope, there will be almost 7B companies.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4l71u",
+            "text": "Right now, most people are worried about how they'll get paid if they don't have a job. The only three ways households get money is as so:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5lbro",
+            "text": "Wages – Someone pays you for your labor (employer, customer, self-employment)",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2c9vq",
+            "text": "Transfers – Government pays you (UBI, Social Security, SNAP, Medicare)",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6lqhf",
+            "text": "Capital Income – Your assets pay you (dividends, rent, interest, appreciation)",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "flmf5",
+            "text": "If the first collapses, the second and third have to carry the weight. But transfers alone create political instability and lose price signals. It just won't work as an overall solution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9hogb",
+            "text": "Meaning, one potential solution would be broadening capital participation. Regular people would own income-generating assets.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bpp98",
+            "text": "To keep this brief, I will not list all of the proposed mechanisms for this. Because the truth is that some people, especially creatives, will still want to work and be acknowledged for their work. That's what we're here to talk about.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 270,
+                "style": "Italic"
+              }
+            ],
+            "key": "4bcb6",
+            "text": "Personally, I do not want to sit around and collect a baseline level of cash. Much of the meaning in my life comes from growing personally and professionally across various domains of life, and growth requires agency, and if money shifts from a productivity metric to a way to express agency, that is the path I would want to pursue.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 15,
+                "offset": 39
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "57rjl",
+            "text": "I would recommend digging further into Shapiro's ideas and folllowing him for when his comprehensive book on this topic, Labor Zero, comes out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ccagb",
+            "text": "Fortunately, there are jobs that may persist even when automation is superior. These jobs are based on humans specifically demanding other humans:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bacga",
+            "text": "High-liability roles (where there's someone to blame)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7tu8v",
+            "text": "Statutory positions (legally required humans)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4an6q",
+            "text": "Experience economy (bartenders, boutiques, art)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "60c0i",
+            "text": "Meaning makers (helping people navigate the human experience)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5blda",
+            "text": "Relationship/trust jobs (sales, diplomacy, negotiation)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dqcln",
+            "text": "As an everyday creative, I want to focus on the third and fourth option.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "1dul5",
+            "text": "That is what humans will pay a premium for.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f0m9o",
+            "text": "But before we talk about how to join the new meaning economy or what high-level skills are required, we've missed something critical, which is how meaning is generated in the first place.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "823ti",
+            "text": "III – The evolution and anatomy of meaning (robots vs humans)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8is74",
+            "text": "The elegance of the future is not in man versus machine but in their division of labor: silicon sanding the rough edges of necessity so carbon can ascend to meaning. We will abolish baristas and canonize chefs, silence agents and encore actors. It is the same selfish instinct in both arenas—purge friction, preserve narrative—driving a world where the driest chores are done by circuits and the juiciest stories are told by people who bleed.\n\n– Chris Paik",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9mg1a",
+            "text": "For most of history, humans found meaning - or a reason to live - by looking up to the sky.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ih3",
+            "text": "\"Up there.\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 12,
+                "style": "Italic"
+              }
+            ],
+            "key": "49ju5",
+            "text": "Meaning was given.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "46amc",
+            "text": "Then, we got smarter, supposedly. We made productivity our God. We looked to science and reason for meaning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fkp74",
+            "text": "\"Out there.\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 12,
+                "style": "Italic"
+              }
+            ],
+            "key": "9jner",
+            "text": "Meaning was earned.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "mtjb",
+            "text": "Now, we've become too smart for our own good. We looked for meaning in relativity and couldn't find it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "39g2g",
+            "text": "\"Nowhere.\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 12,
+                "style": "Italic"
+              }
+            ],
+            "key": "6ruaa",
+            "text": "Meaning was deconstructed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3q2b8",
+            "text": "Going into the future, it is your job to pick up the pieces. You must accept your role as the creator you are. The tool builder. The explorer. The problem solver. If you outsource too much of your agency to the machines, they will be just fine having you hooked up to a collective dopamine IV.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bnore",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 21,
+                "style": "Italic"
+              }
+            ],
+            "key": "1vk8l",
+            "text": "Now, meaning must be generated.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2igok",
+            "text": "How do you generate meaning?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "93jmi",
+            "text": "Well, it helps to look at what creates meaninglessness.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4llsg",
+            "text": "First, meaninglessness stems from stagnation. If you do nothing with your life - like many will once jobs are gone and they have just enough to stay afloat - you do not stay the same. You slowly fall into chaos. Entropy can be observed in the mind, too.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cov7k",
+            "text": "Second, meaninglessness is amplified by isolation. Without tribes and villages, we are the loneliest we've ever been. Screen in face waiting for the next paycheck so you can buy buy buy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 84,
+                "offset": 54,
+                "style": "Italic"
+              }
+            ],
+            "key": "464pl",
+            "text": "We could then say that the two pillars of meaning are the feeling of forward movement and a connection to something greater than yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e73sh",
+            "text": "Progress and contribution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9sk8v",
+            "text": "For the longest time, we outsourced both. Progress was given by an employer and connection was given by a divine authority. Now, both are in your hands, and that will not sit well with a lot of people.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "213h6",
+            "text": "Progress and contribution are activated through creative problem-solving. You have an aim for the future, you identify a problem preventing you from moving forward, you create a solution through experimentation, and you pass that on to someone else in a similar position, and if that person deems it valuable enough, they will exchange another form of value back with you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7dtgu",
+            "text": "Of course, that doesn't help with understanding how creatives will survive if all jobs are gone. We're getting to that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "nhuc",
+            "text": "What I am arguing is that you must become a creator. You must build your own thing. You must take your own path. You must express your agency. Do not, by any means, sit around waiting for the day when the world promises to solve all your problems, because I promise that it won't.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77pv5",
+            "text": "Beyond the two pillars of meaning, there are three generators:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "99vp3",
+            "text": "Struggle – The engine of progress. What you choose to struggle for (or care about) is your purpose.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6bfum",
+            "text": "Curiosity – The direction of progress. The non-linear choice of attention to solve problems.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8tr06",
+            "text": "Status – The proof of contribution. The recognition that completes the loop.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 43,
+                "style": "Italic"
+              }
+            ],
+            "key": "7h1c5",
+            "text": "When you put all those together, you get a story.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 69,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "2s8ev",
+            "text": "Stories, authentic stories, are what will demand a premium price tag.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8d77p",
+            "text": "Because the human brain is a story engine.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7dmhj",
+            "text": "That's how we make sense of the world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dim06",
+            "text": "We hate when something is slow when it should be fast.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e5f89",
+            "text": "We hate long lines at the DMV. We hate the small-talking Uber Driver that's late. We hate sitting for 30 minutes on hold to ask what should be a simple support question. We hate when our fast food order is wrong.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ege0b",
+            "text": "But we will pay top dollar to fly across the world to dine at a five-star restaurant.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bdivq",
+            "text": "We sit on the edge of our seats while watching a tear-jerking play at the theatre.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eton",
+            "text": "When the task is about speed, accuracy, or utility, leave it to the machines. But when our mind leave the state of needing to do something just to get it done (when we engage in leisure, which there will be plenty of in the future) we crave something entirely different.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5k38b",
+            "text": "We crave the potential for failure.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cbh55",
+            "text": "We crave the lesson of the man who bleeds.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d7ccd",
+            "text": "We crave the story, drama, novelty, myth and meaning, and we pay good money for it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3oh98",
+            "text": "An entire economy will be built around this, and the construction has already started.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 46,
+                "style": "Italic"
+              }
+            ],
+            "key": "54ugf",
+            "text": "The question then is, what is so unique about you? And how can we be sure this won't be replaced by machines?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ieb3",
+            "text": "IV – The creator economy = the meaning economy",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3lvrt",
+            "text": "If you are not paid from a job, and you do not find meaning in collecting just enough passive income to cover your necessities, what's left?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 98,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "57lue",
+            "text": "To get paid from people who believe in what you are doing and want to see more of it in the world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 20,
+                "style": "Italic"
+              }
+            ],
+            "key": "3vca4",
+            "text": "You pursue what you care about and inspire people to care about it too.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1usfb",
+            "text": "Attention, then, is the scarce resource that creatives will be competing for.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "luk9",
+            "text": "We've already been seeing this play out in the creator economy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ellcj",
+            "text": "Elon Musk, as an obvious example, understands the raw power of attention. He can quite literally shape the future with it. He can marshal capital, talent, and networks. He resource of all resources to ensure that his life's work of becoming interplanetary is carried out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "g738",
+            "text": "Mr. Beast is another. He is a master of attention capture, reinvests that back into production, which leads to more attention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "87hdb",
+            "text": "Think about how you get your education, news, and knowledge today. Most of it is on social media from creators who have taken it on as their job to provide their point of view. Centralized education and information is still at large, but not for long.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abb6l",
+            "text": "However, I don't want to be the next Mr. Beast. You probably don't want the risk and criticism of Musk. You simply want to pursue your interests and share it with a tribe of people who care about your vision just as much as you do, just like your brain is wired for. You want to generate and share meaning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "43n8e",
+            "text": "The biggest misconception of the creator economy is that it's a winner takes all battleground. That couldn't be any further from the truth.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8cdg8",
+            "text": "Justin Welsh, a friend in the space, is known for wanting a quiet life. He wants meaningful work, ample family time, and the ability to do what he wants without financial stress. He does quite well for himself and has full control over how long he \"works.\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ari3h",
+            "text": "But you don't even have to go that big. There are plenty of people with small followings that make more than enough to live well. They don't grind 16 hours a day. They don't care about becoming billionaires. They just have something they deem meaningful and share it (while pairing it with the specific skills that allow them to garner attention, as we will discuss). You see these people every day. And by the way, if you want to become a billionaire or work extreme hours, be my guest, some people love that way of life and I'm not here to tell you how to live.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b30h5",
+            "text": "\"But Dan, what about the dead internet? Isn't AI just going to flood the space with brain rot and slop?\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dl3p1",
+            "text": "Yes, actually.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "764fj",
+            "text": "How is that not a good thing?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e3j7r",
+            "text": "You're telling me that everyone is flooding the space with mediocre content so it's never been easier to stand out? I think most of the worry about AI slop stems from a lack of understanding how attention works.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 66,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "c693g",
+            "text": "Once everyone can do it instantly, it becomes instantly worthless.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f29sp",
+            "text": "Sure, anyone can have AI write 1000 posts or 10 articles to play the algorithm lottery, but how often do you see \"slop\" actually go viral? And if it did, doesn't that mean it's not slop?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b2f6c",
+            "text": "Slop lives on a spectrum. When I went mega viral last week, I had people reducing my article to \"just a bunch of self-help cliches\" when, if you actually read the article, you know that is a bit of a stretch - considering the sections on psychology, epistemology, and human behavior. There is no AI prompt that could produce that exact same article, or even this same article. Not to say that it was the deepest writing on Earth, but it makes me question why a bit of self-help sends certain people into a blind rage - could self-help not help you there? Smart people are often biased to the domains they are smart in, which is quite an unproductive way of thinking. And frankly, once a piece of content becomes \"popular,\" people who identify as anti-mainstream immediately find a reason to hate it. One mans slop is another mans treasure and vice versa.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 30,
+                "offset": 47,
+                "style": "Italic"
+              },
+              {
+                "length": 4,
+                "offset": 207,
+                "style": "Italic"
+              }
+            ],
+            "key": "72u6b",
+            "text": "Slop aside, you have access to ChatGPT, right? Then why are you reading this? Is it because you didn't know what to type into the chatbot? Is it because there's more to life than answering the questions you know to ask? Do you think ChatGPT is just going to deliver this exact article to you on a silver platter one day? Seriously, think about those questions before you start going on about how everything is doomed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eaifb",
+            "text": "The truth is that skills are being abstracted up a layer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 141,
+                "style": "Italic"
+              }
+            ],
+            "key": "d1l2v",
+            "text": "The manual task of typing words on a page or adding brush strokes to a painting still matter, because compiling everything into a chat input removes agency for work that demands a personal touch, but they don't matter as much as the mind of the artist doing that thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "472cj",
+            "text": "Skills like marketing, persuasion, writing, digital art, programming, and more still matter, but the people who are able to get the most results are operating from a higher level.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3165v",
+            "text": "They're operating at the human level.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 31,
+                "style": "Italic"
+              }
+            ],
+            "key": "bld4p",
+            "text": "V – The last defensible moat is you",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cd97u",
+            "text": "As a writer, I've been thinking about this a lot over the past few years.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9rir1",
+            "text": "Will AI ever be able to fully replace creatives and artists? That seems kind of bleak no matter which way you spin it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9e6s3",
+            "text": "Can AI ever write what I write?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bnn52",
+            "text": "Can AI ever create the music of a famous musician?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "barrt",
+            "text": "Can AI ever produce a Spielberg level film?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "hrkq",
+            "text": "Can AI ever build a company like Steve Jobs could with Apple?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fun2i",
+            "text": "The answer I came to was... yes, but no.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abgrs",
+            "text": "Many will argue that AI can generate a beautiful essay or film, especially as the models get better, but they're missing something crucial.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 15,
+                "style": "Bold"
+              }
+            ],
+            "key": "eirh7",
+            "text": "Let's call this The Swap Test:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 97,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "et8q3",
+            "text": "If you could swap the creator and the creation would be just as valuable, then AI can replace it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 35,
+                "style": "Italic"
+              }
+            ],
+            "key": "cc6bn",
+            "text": "If the creation only works because you made it, then that's your edge. It carries your perspective, your situation, and your taste.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 16,
+                "style": "Italic"
+              }
+            ],
+            "key": "95qs1",
+            "text": "You see, certain types of work have an objective floor.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3doie",
+            "text": "When it comes to writing, it's perfectly fine if AI writes documentation, summarizes multiple sources of information, or makes instructions clearer. Hell, I would even argue that AI can take a brain dump of your original thoughts and structure them into something publishable, but some people may have a style they want to get across as well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3el1p",
+            "text": "In other words, if speed and efficiency matter over voice, you can hand off control to AI.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "br1nf",
+            "text": "But when it comes to writing a personal essay about grief after losing a parent, or writing an article arguing why minimalism is a trap for creatives, there's something different at play.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 5,
+                "style": "Italic"
+              }
+            ],
+            "key": "69e2b",
+            "text": "Your point of view is at play.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6t5bl",
+            "text": "You know, the most unique thing on this planet that nobody else has access to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 33,
+                "offset": 56,
+                "style": "Italic"
+              }
+            ],
+            "key": "gjc1",
+            "text": "The culmination of beliefs, ideas, and experiences that can't be reversed or resimulated that has been forming since the day you were born.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 121,
+                "style": "Italic"
+              }
+            ],
+            "key": "6d6mc",
+            "text": "So that begs the question, if anyone can copy your writing, product, music, or art with a single prompt, when should you not hand over control to AI?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3d38o",
+            "text": "It lies in what AI cannot access.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 16,
+                "style": "Italic"
+              }
+            ],
+            "key": "3rn06",
+            "text": "AI cannot think from your perspective. It can only think about your perspective or in the style of your perspective.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 99,
+                "style": "Italic"
+              }
+            ],
+            "key": "9lfrm",
+            "text": "AI cannot replicate your energy signature. It cannot select what to focus on and why it matters to you right now.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bji5m",
+            "text": "AI cannot perform genuine sensemaking. It cannot decide what information means, what's important, or how to frame it.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 19,
+                "style": "Italic"
+              }
+            ],
+            "key": "e3evl",
+            "text": "AI does not have a trajectory. It does not have the stakes of death. And even if mortality becomes a solved problem, once a moment passes for humans, it's over. AI can simulate stories, but time does not serve as a natural compression algorithm like it does for us.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e3bbg",
+            "text": "AI does not have evolving taste. It does not look back on its writing from a year ago and disagree with it. It does not grow.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7mseh",
+            "text": "In other words, AI can copy anything, but it cannot copy what happens next until it has already happened.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "59s5o",
+            "text": "You, as a creative, have a perspective that is always evolving. AI is always chasing where you were but not where you are now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "emn0o",
+            "text": "By the time AI copies you, which could be instantly, you have already moved on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "botji",
+            "text": "What is considered \"great work\" is a moving target that evolves with society and culture. For creatives, the act of discovering what they think is the process.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 171,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "f0a8o",
+            "text": "If AI could perfectly write like me, right now, then I, being a stubborn human being, would not want to write about that anymore. What I care about would instantly change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 29,
+                "offset": 76,
+                "style": "Italic"
+              }
+            ],
+            "key": "64j6m",
+            "text": "When I try to get AI to write like me, I immediately dislike it. Therefore, I would not write that thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "43roe",
+            "text": "So what's changed going into the future of work?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dhfik",
+            "text": "Nothing, really. We're finally just uncovering what mattered in the first place. People are so worried about the onslaught of AI slop without realizing that goods in high supply become commodities. The human perspective cannot be commoditized, therefore it will always demand a premium.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "logh",
+            "text": "All of that makes sense and sounds nice, but it's not very practical.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "acavg",
+            "text": "So what can you start doing, right now, to ensure that you create a perspective worth paying for?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "qjmg",
+            "text": "VI – The post-labor skill stack",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ed512",
+            "text": "The skill stack of the future cannot be pinned down to career specific skills.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5vvh0",
+            "text": "We all know that AI can write content, code, and music.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c24mv",
+            "text": "What's much more important is developing the skills that make those things human.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "33m6n",
+            "text": "Since this letter is getting long, I'm going to keep this brief. I already have and will continue to expand on these skills in my future writing. For now, this list is just for awareness so you can begin noticing opportunities to refine acquire and refine them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "djtho",
+            "text": "The skill stack, which is more of a skill hierarchy, looks like so:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 61,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5f6en",
+            "text": "1) Agency – The meta skill that creates a story worth telling",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bajgg",
+            "text": "Agency is the ability to act without permission or outside prompting.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 332,
+                "style": "Italic"
+              }
+            ],
+            "key": "4k1nk",
+            "text": "In other words, it's your ability to create a unique story. It's your ability to set a trajectory for your life and make the billions of small and large decisions that move you forward, backward, and side to side. Within each of those decisions lies an opportunity to acquire pieces of knowledge that are then deposited in what you choose to create.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "69ctc",
+            "text": "Agency is practiced through the 3 generators of meaning we discussed prior: struggle, status, and curiosity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8cc2",
+            "text": "Struggle requires you to make deliberate choices, reject conformity, step into the arena, create the potential for failure, and develop a character arc. Staying on the default path society wants you on is a surefire way to get replaced.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "95usc",
+            "text": "Status, in the future, will still revolve around money, but money will shift from a productivity metric to a tool to express agency. The more money you acquire (not that you need to get uber rich) the more options you have, and the more unique your decision making can be. The complexity of your story increases with money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fc962",
+            "text": "Curiosity is how you, specifically, filter signal from noise. The more distracted and numb you become, the less you can notice your core pulling you toward a novel path in life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6i3h0",
+            "text": "2) Taste – The skill of discernment",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fafhm",
+            "text": "AI right now is creating the infinite library problem.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4bvk6",
+            "text": "If a library contained every possible book with every permutation of characters, it would contain all truths, all falsehoods, and all gibberish.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fvfnn",
+            "text": "The library is effectively useless because finding meaningful text is statistically impossible.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 51,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "19v2h",
+            "text": "Information without curation or structure is noise.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "i9su",
+            "text": "The curation and structure come from your taste.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "51pg6",
+            "text": "Further, AI also creates the infinite monkey problem.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4ens",
+            "text": "Given infinite time, a bunch of monkeys typing randomly could produce Shakespeare, but the output is meaningless because there's no intention or selection behind it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "m6fb",
+            "text": "To develop taste you must build something of your own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "k7ls",
+            "text": "Because if taste is the ability to discern what's worth keeping vs what's not, and you do not have full control over that process, you are being molded by the taste of another.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8u9q",
+            "text": "As a creative, curation is a far more important skill than creation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3i1ad",
+            "text": "3) Perspective – Increasing your human capacity",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6e4no",
+            "text": "Developmental psychology illustrates that human values and worldviews evolve through predictable stages over time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99i89",
+            "text": "We learned this back up at the top of this letter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ffpms",
+            "text": "Typically, these stages follow a simple pattern: your mind becomes less conformist, ideological, and dogmatic - as long as you do not get stuck.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "88fm8",
+            "text": "In other words, your mind expands. You're able to make sense of higher level systems and constructs. You're able to house greater complexity of thought without labeling it as \"wrong\" as a defense mechanism for a lack of understanding.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8v5n",
+            "text": "In other other words, you collect more perspective. You do not see the world from a narrow lens, which hinders your ability to curate, which limits the value of your taste.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2vgo7",
+            "text": "The problem, as we see very clearly on social media, is that most of the population (documented at around 50%) lives in a highly conformist stage of development.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ehi30",
+            "text": "Meaning, most people don't have the cognitive capacity for genuine agency. They simply here that they should become high agency and conform to that idea, which is a low agency behavior.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "alpei",
+            "text": "We've talked about ego development theory plenty of times before, and I will continue talking about it, but here's the 80/20 of what actually increases your capacity for greater perspective:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c5nuf",
+            "text": "You do not try to \"level up.\" You simply allow yourself to become disoriented or knocked out of equilibrium and let that become your new normal with time (and without rejecting it).",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 114,
+                "style": "Italic"
+              }
+            ],
+            "key": "3ubku",
+            "text": "Example: When you get a new job and feel like you can't do it, because your current mind can't metabolize it, you learn. Same goes for new relationships or exposing yourself to new cultures.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8djit",
+            "text": "The worst thing you can do is double down on your current perspective, because that's how you close yourself off to growth.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "90ouv",
+            "text": "People try to resolve pain or dissonance to quickly because in today's world, everything is quick.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1ntph",
+            "text": "They take the political opinion as law and now everyone else is wrong.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 47,
+                "style": "Italic"
+              }
+            ],
+            "key": "536k7",
+            "text": "Or, they experience a false transformation and act like the higher stage without actually embodying it. We see this all the time in hippies. They use spirituality as a status symbol to mask their massive ego.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 49,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "e01j8",
+            "text": "4) Persuasion – The ability to get people to care",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "did2q",
+            "text": "You have something you've created.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2kff1",
+            "text": "Something you care about.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9qvjq",
+            "text": "But most creatives stop there. They simply think they can post, write, produce and somehow people will magically find it. Or, they think that sounding intelligent or clever in their writing is enough to signal that their ideas are worth following. In reality, nobody cares unless you can persuade them as to how it's beneficial to their lives.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "em8g7",
+            "text": "When we lived in villages in tribes, you were assigned a role. You produced what was necessary and others benefited from it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9m9d",
+            "text": "In today's world, you're seemingly all alone. You must put in effort to get your work spread.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "caca4",
+            "text": "Because you can have the best book, product, painting, or music in the world, but if you don't understand the attention mechanisms (marketing, sales, social media, advertising) nobody is going to see it, and nobody is going to care enough to pay you. Art must merge with business.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "15hrm",
+            "text": "We don't need to go into \"how\" to learn these skills, because they are lower in this skill hierarchy for a reason.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "19j2",
+            "text": "You learn them automatically by building your own thing, making mistakes, and correcting those mistakes, and only a person of higher development can do that effectively.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2quiv",
+            "text": "In a nutshell: if you aren't getting the results you want, you need to experiment, learn, and iterate until you do. That's how you become effective at anything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "94dij",
+            "text": "5) Technical Know-How – Utilizing AI and tools",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "btlac",
+            "text": "This letter may seem like it's against AI, but I can assure you that is not the case.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "40o19",
+            "text": "You don't need to pick a team.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "t324",
+            "text": "And c'mon, we just talked about that with developing perspective.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "s2o4",
+            "text": "The truth is, everyone is going to be working with AI in some capacity, even the creatives who swear against it (while posting on X about how much they hate AI, feeding straight into Grok's algorithm, well done.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eh5r7",
+            "text": "The best advice I can give, as always, is to experiment.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "901ha",
+            "text": "Try to use AI for the next project you build.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "62aei",
+            "text": "Ask the AI how you can pass off tasks that don't demand a personal touch.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 176,
+                "style": "Italic"
+              }
+            ],
+            "key": "e1dsj",
+            "text": "Feed it this letter if you want, give a description about what you are trying to create, and start playing around. See if it can provide some cognitive offload so your mind is more free to focus on what matters.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "52iv4",
+            "text": "I will leave it there, because I'm as tired of writing as I'm sure you are reading this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d2kac",
+            "text": "Thank you for your attention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4578i",
+            "text": "– Dan",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "9d1a17b0-7234-4ea8-a44f-1dc9fc091ee6",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2014019586115641347"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://x.com/DaveShapi/status/1996579651704013266?s=20"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://x.com/DaveShapi"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "261a2367-01da-4831-a9b4-beb5c1c03277",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2014020273939554308"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABG/M8JJEaIAMKAAIAAAAAD0o7MAAA",
+          "media_id": "2014019586115641347",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97.29,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 2.7,
+                  "rgb": {
+                    "blue": 142,
+                    "green": 135,
+                    "red": 136
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1916,
+            "original_img_url": "https://pbs.twimg.com/media/G_M8JJEaIAMnXpW.jpg",
+            "original_img_width": 2000
+          },
+          "media_key": "3_2014019586115641347"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABG/M8xLaaIAQKAAIAAAAAD0o7MAAA",
+          "media_id": "2014020273939554308",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 20.5,
+                  "rgb": {
+                    "blue": 52,
+                    "green": 54,
+                    "red": 71
+                  }
+                },
+                {
+                  "percentage": 16.91,
+                  "rgb": {
+                    "blue": 13,
+                    "green": 9,
+                    "red": 91
+                  }
+                },
+                {
+                  "percentage": 10.52,
+                  "rgb": {
+                    "blue": 173,
+                    "green": 167,
+                    "red": 171
+                  }
+                },
+                {
+                  "percentage": 10.16,
+                  "rgb": {
+                    "blue": 214,
+                    "green": 161,
+                    "red": 131
+                  }
+                },
+                {
+                  "percentage": 4.85,
+                  "rgb": {
+                    "blue": 29,
+                    "green": 39,
+                    "red": 191
+                  }
+                }
+              ]
+            },
+            "original_img_height": 709,
+            "original_img_url": "https://pbs.twimg.com/media/G_M8xLaaIAQDXqj.jpg",
+            "original_img_width": 1680
+          },
+          "media_key": "3_2014020273939554308"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

@@ -1,0 +1,1875 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2117664712532123680",
+    "id": "2117664712532123680",
+    "text": "https://x.com/i/article/2117661803769659392",
+    "raw_text": {
+      "text": "https://t.co/aOjXzzvlv8",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/aOjXzzvlv8",
+          "replacement": "https://x.com/i/article/2117661803769659392",
+          "display": "x.com/i/article/2117…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 428,
+    "retweets": 1767,
+    "likes": 13295,
+    "bookmarks": 31447,
+    "quotes": 688,
+    "created_at": "Tue Nov 03 17:06:26 +0000 2026",
+    "created_timestamp": 1793725586,
+    "possibly_sensitive": false,
+    "views": 3103204,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-11-03T17:06:26.000Z",
+      "modified_at": "2026-11-03T17:06:26.000Z",
+      "id": "2117661803769659392",
+      "title": "The most lucrative AI business to start in 2027",
+      "preview_text": "The most lucrative skill has always been capturing attention.\nIt’s obvious why.\nIf your goal is making more money, it doesn’t matter how good a software you build. It doesn’t matter if it took you 3",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHWNySA0bkAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2117661903577387008",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 80.74,
+                "rgb": {
+                  "blue": 7,
+                  "green": 7,
+                  "red": 7
+                }
+              },
+              {
+                "percentage": 11.26,
+                "rgb": {
+                  "blue": 129,
+                  "green": 127,
+                  "red": 126
+                }
+              },
+              {
+                "percentage": 10.25,
+                "rgb": {
+                  "blue": 211,
+                  "green": 210,
+                  "red": 210
+                }
+              }
+            ]
+          },
+          "original_img_height": 1165,
+          "original_img_url": "https://pbs.twimg.com/media/HWNySA0bkAAMYZd.jpg",
+          "original_img_width": 2912
+        },
+        "media_key": "3_2117661903577387008"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5j2cn",
+            "text": "The most lucrative skill has always been capturing attention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e76k2",
+            "text": "It’s obvious why.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1mq4q",
+            "text": "If your goal is making more money, it doesn’t matter how good a software you build. It doesn’t matter if it took you 3 years and endless scrapped drafts to write a book. It doesn’t matter if you work hard and improve yourself to increase your career opportunities.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5p2ks",
+            "text": "If nobody knows who you are or what you offer, how in the world are they going to pay you?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7dpcu",
+            "text": "Meaning, whatever your work is or whatever business you build, capturing attention and acquiring customers will be the primary thing that determines your success.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 62,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "c16c3",
+            "text": "This applies to both your own business and others’ businesses.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 63,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "bgdbl",
+            "text": "And other people will pay top dollar for you to do it for them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ftbvr",
+            "text": "As job security goes down, people are met with 3 options:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8p38n",
+            "text": "Complain about how life is unfair and do nothing",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7170v",
+            "text": "Upskill and reeducate to find a better job opportunity",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "376aq",
+            "text": "Start building the business you’ve always wanted to build",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77u5a",
+            "text": "An absurd amount of people will choose option 3.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e62st",
+            "text": "As you could guess, and as everyone is screaming about on social media, the way they will build that business is by starting a personal brand.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ebck",
+            "text": "Why?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f4r4t",
+            "text": "Because attention is a finite resource, and it’s only becoming more scarce. People can make more money, but they will never get back the attention they spent.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3nr0d",
+            "text": "In this letter, I will show you how to master attention capture on social media. That way, at least for the next few years, you won’t have an issue making money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "14v9m",
+            "text": "With what you learn, you can start your own business using social media to fuel it, or become a “one person creative team” for other companies that will pay top dollar for your skill set.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7krbf",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1de1d",
+            "text": "Promo - Workshops for the Second Renaissance:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8do5",
+            "text": "I’m teaming up with Hussain Ibarra (grew from 2,600 to 20,100 Substack subs) to teach newsletter and article writing that people actually want to read.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 12,
+                "offset": 78
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9bi6k",
+            "text": "If you’ve considered building a Substack, or want to write better X articles, sign up here, it’s $49 but will teach you the skills to make far more than that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2jgvq",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ckd72",
+            "text": "I – You will either become a creator, pay a creator, or get paid to work for a creator.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "26qo2",
+            "text": "The data is almost too hard to ignore.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dalmf",
+            "text": "Goldman Sachs predicts the creator economy will nearly double, from $250 billion in 2023 to $480 billion by 2027.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 44,
+                "offset": 68,
+                "style": "Italic"
+              }
+            ],
+            "key": "6rgbm",
+            "text": "In 2025, creators earned about $185 billion in ad revenue, which is the first year they passed traditional media.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6dj5g",
+            "text": "US brands spent $13.9 billion on creators in 2021, and the IAB expects that to reach $43.9 billion in 2026, which is about 3x in 5 years.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "emal",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "akb2k",
+            "text": "Absurd.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "81nsv",
+            "text": "And as someone who both is a creator, has worked for creators, and pays creators, the prices people charge are crazy. There is an absurd amount of VC money being thrown around, paying thousands of dollars for a single reel or 60-second YouTube time slot (that don’t even bring results 90% of the time).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9dck3",
+            "text": "The point is that social media is where the attention is. Not the radio, TV, or news anymore. When you want to start any kind of business - from lifestyle business talking about your interests to the next unicorn startup, posting content is almost a given at this point for how you attract an audience that pays you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 2,
+                "offset": 241,
+                "style": "Italic"
+              }
+            ],
+            "key": "ahrro",
+            "text": "When companies want to expand, they put millions of dollars into affiliate and partnership campaigns. I keep getting ads from Hormozi saying they pay over a million a month to creators to promote Skool. And that’s aside the fact the Hormozi is a creator, which massively helps grow Skool.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 4,
+                "offset": 295
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "femt4",
+            "text": "“Founder-led marketing” is now a buzzword in the startup space, which essentially means that the latest and greatest way to grow your startup is... you guessed it, starting a personal brand and posting content (and most of them are horrible at it by the way, and you should probably start using Eden to research, differentiate yourself, and post).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0ofo",
+            "text": "What does this mean for you?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 303,
+                "offset": 0,
+                "style": "Italic"
+              },
+              {
+                "length": 31,
+                "offset": 271,
+                "style": "Bold"
+              }
+            ],
+            "key": "ft980",
+            "text": "It doesn’t matter if you plan to work for yourself, have a business already, or want to work for another business - the most lucrative skill to learn is capturing attention. When you translate that to the digital landscape, the most lucrative skill is creating content - good content, not infinite slop.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f08ng",
+            "text": "Unfortunately, you can master capturing attention, but that doesn’t mean you’ve actually captured it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8qa6l",
+            "text": "Getting a million views on one tweet or reel is useless if the rest of your posts get a thousand views a pop. That signals that your content is decent, but your brand is non-existent. We need both.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5r2iu",
+            "text": "You can try to go viral all the time, which is what most people do (and why most people fail abysmally), or you can build a world of content that people can’t help but explore.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a76ss",
+            "text": "I’ll teach you how to do that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4snve",
+            "text": "II – The One-Person Creative Team",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "v5q4",
+            "text": "There is a massive shift happening in the content space right now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9il6c",
+            "text": "I’m the founder of Eden, a tool where creators and digital businesses research viral ideas, plan and schedule their content, sell digital products, and run their email list.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 111,
+                "style": "Italic"
+              }
+            ],
+            "key": "3ghic",
+            "text": "That’s not meant to be a pitch. It’s to point out that we have data about this that almost nobody else has. We know what topics, hooks, and content styles work across billions of posts.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 8,
+                "offset": 28
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cp4ii",
+            "text": "Aside that, freelancers and agencies use it to run their clients’ personal brand, from content to email marketing to digital product launches and building funnels.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ji0j",
+            "text": "We talk with these content agencies and media teams, and they are all saying the same things (paraphrasing):",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 133,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "7pfin",
+            "text": "“We’re not firing people yet, but we can take on so much more work without expanding the team because everyone’s output has gone up.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 353,
+                "offset": 0,
+                "style": "Italic"
+              },
+              {
+                "length": 17,
+                "offset": 252,
+                "style": "Bold"
+              }
+            ],
+            "key": "1fe3g",
+            "text": "“The reason creators and founders hire us is because they don’t even have time to think about content. They have a team to manage and a business to run, which requires focus. AI can write content for them, but they still know they need a strategist or creative director who leverages AI better than they would. It still requires creativity and thought.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 276,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "5ba4u",
+            "text": "“AI still can’t write the best posts, and I don’t think it ever will, but it can research what’s performing, understand the strategy, and draft posts that are almost there. My entire job nowadays is reviewing and rewriting drafts. It takes me 4 hours a day instead of 12 now.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9km2q",
+            "text": "The most lucrative AI business to start (as one person), in my eyes, is two-fold.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "57rma",
+            "text": "One - you can become your own creative team. Start a personal brand. Build an audience. Create digital products. Build an email list. All that stuff. And that is your sole focus. Trust me when I say it is a full-time job, even with AI. If you are a creator, you probably aren’t going to build software without a team.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 49,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1ra46",
+            "text": "Two - you can become someone else’s creative team. Help companies, founders, and even creators who don’t have the creative bandwidth to put out irreplaceable content. Most founders still create “announcement” style content and have no idea what it takes to build influence online.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1a6a1",
+            "text": "In other words, you become the creative director of your own brand or someone else’s.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7cdmg",
+            "text": "If you can pull this off, I don’t see why you wouldn’t be able to demand a price that is a fraction of what a full team costs. $10-$75k a month for 1-3 clients isn’t that far out of reach (if you’re good at this and practice - don’t let your mind convince you this is your next opportunity to get rich quick). And business owners who pour millions into marketing won’t bat an eye at that price.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dob94",
+            "text": "What does this one person creative team look like?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4t2lj",
+            "text": "What skills do you need to learn?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 19,
+                "offset": 4,
+                "style": "Bold"
+              }
+            ],
+            "key": "an8tg",
+            "text": "Job 1) Brand Strategist",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7288j",
+            "text": "A brand strategist is in charge of positioning and perception.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 47,
+                "style": "Italic"
+              }
+            ],
+            "key": "aa5u0",
+            "text": "They are going to be the first to say that you shouldn’t just follow trends and try to go viral with every post. Growth and engagement are important, but not at the expense of trust and authority.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "70q3o",
+            "text": "I’m going to show you how to do all of this below, by the way.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3naaf",
+            "text": "2) Content Strategist",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ut3j",
+            "text": "Not the same as a brand strategist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ggvn",
+            "text": "The content strategist is someone who scouts what content is performing in various topics and niches and proposes what the creator’s next posts should be. They deeply study post formats, YouTube thumbnail and title structures, retention, and virality.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "85h7k",
+            "text": "They are good at growing accounts, but without accounting for brand strategy, if the creator were to stop posting, nobody would ask where they went.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 40,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4rou3",
+            "text": "3) Content Writer / Social Media Manager",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "amlmo",
+            "text": "The person who drafts the tweets, YouTube or Reels scripts, X articles, and Substack newsletters, plans them, and posts them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b9cuq",
+            "text": "They take the content strategists ideas and brand strategists direction and make sure the content aligns with that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f4gj1",
+            "text": "You can probably tell why most people are failing to build anything lasting with AI. They still treat it as a get rich quick scheme. They think that if they just have Claude pump out scripts without direction or data they’re going to magically build a connection with their audience.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3v74t",
+            "text": "Almost nobody accounts for brand strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "egcth",
+            "text": "Some people account for content strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dcjmo",
+            "text": "Most people just turn random ideas into posts and pray that they’ll do well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "704hr",
+            "text": "This is your competition, and it’s not hard to stand out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3sola",
+            "text": "III – If You Were My Client, Here’s Exactly How I’d Build an Irreplaceable Personal Brand",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2vgkr",
+            "text": "Let’s have some fun with this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fe3oq",
+            "text": "I’m going to act like I’m onboarding you as a client.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 25,
+                "style": "Italic"
+              }
+            ],
+            "key": "deiev",
+            "text": "That way, if you want to become a creator, you can implement the process yourself. And if you want to start a content business for others (ghostwriting tweets, writing Substack articles for brands, etc), this is how you would bring them on as a client (I’ll give you one of the best strategies for landing your first client later).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 62,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6nf7q",
+            "text": "Step 1) Onboarding Call To Create Their Intellectual Signature",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "75n13",
+            "text": "To make their brand and content unique, you need quite a bit of context from them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7gnpo",
+            "text": "After you land them as a client, schedule a call with them so you can interview them for everything you need. Record the call so you’re able to store the transcript somewhere and reference it with AI.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 12,
+                "offset": 244
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8hfqb",
+            "text": "If you’re doing this for your own brand, I already have a quiz / prompt you can use. It also comes with a 30 day creator sprint course. It builds your strategy for you based off of what’s going viral right now mixed with what makes you unique. Try it here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9mq87",
+            "text": "This is what you would ask your client, or you can ask yourself. You could also paste this into Claude and have it pull the info out of you and save it as a brand document you can reference with AI at any point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eff3j",
+            "text": "All of these questions shape your brand.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6jk5k",
+            "text": "They can spin off into content topics, and are something you post about over 6-12 months. People see this and ask “How do I get this all across in one post?”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cechi",
+            "text": "You don’t. This is a long term game, and is why most people fail miserably. Because they want quick attention and authority. Good luck with that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 41,
+                "offset": 84
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4msp0",
+            "text": "Since this is long, I put all of this and more into a comprehensive prompt for you, save it or duplicate it to your workspace.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8j4c4",
+            "text": "Who you help\n\nWho do you most want to help? Describe one real person.\n\nWhat does a bad day look like for them right now?\n\nWhat do they say when they complain to a friend? Use their exact words.\n\nWhat have they already tried that didn’t work?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2u50r",
+            "text": "Your story\n\nWhat have you lived through that your audience is living through now?\n\nWhat was the moment things changed for you (no matter how small)?\n\nWhat have you built, tried, failed at, or figured out? List them from biggest to smallest, they are all worthy.\n\nWhat results can you point to, for you or for people you’ve helped?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5bur",
+            "text": "Who shaped your mind\nWhose books, posts, or videos do you never skip? Name real people and titles.\nWhich idea from them do you keep coming back to, and why?\nWho changed how you think, even if you disagree with them now?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 40,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2gdvq",
+            "text": "Content pillars and unique perspective\n\nWhat could you talk about for hours? List everything, even things that seem unrelated.\n\nOf those, which 2 or 3 matter most to you?\n\nHow do you come at each one differently from others? (For example “through psychology” or “as a former nurse”)\n\nWhat do people ask you for advice on most?\n\nWhat do you keep explaining to people over and over?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b9g7k",
+            "text": "Mission and beliefs\n\nIn one sentence, what do you want to help people do?\n\nWhat do you believe that most people in your space don’t?\n\nWhat common advice in your field do you think is wrong?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6lleu",
+            "text": "What you’re against\n\nWhat way of living is hurting the people you want to help?\n\nWhat life do you want to help them escape? Answer in your own words.\n\nWhat myth or habit would you get rid of if you could? (A habit or idea, not a person or company.)",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "824nl",
+            "text": "Why it matters right now\n\nWhat just changed in the world that most people haven’t noticed yet?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ebqq7",
+            "text": "Where you’re taking them\n\nWhat does their day-to-day life look like five years after following you?\n\nWhat would they proudly call themselves in their own bio?\n\nWho are you in their story? (Their guide, someone documenting the journey, or someone who got out and came back with a map.)",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "34kiu",
+            "text": "Rules and words\n\nWhat does your ideal reader believe and do every day? List 5 to 12 rules.\n\nDo you have names for your own ideas, methods, or problems? Write each name with what it means.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "af9vm",
+            "text": "Keep all of this information somewhere safe, like a brand board in Eden so you can reference it whenever you are ideating post ideas.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "79db9",
+            "text": "Step 2) Scrape Their Best Content If They Are Posting",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c2bnm",
+            "text": "I think we can all agree AI can’t replicate someone’s voice.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ce7o1",
+            "text": "Even if it gets close, there’s always going to be one little thing that feels off about it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fi9rn",
+            "text": "That’s not our goal with this. AI can handle company voices just fine, but a personal brand is personal for a reason. It needs that hit of uniqueness.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9gs8i",
+            "text": "The reason we interview them and pull in their best content isn’t to automate the entire process. Instead, you’re building a knowledge base of everything that is unique or noteworthy about that person. When you use AI to brainstorm, draft, or ideate, it becomes so much easier than starting from scratch.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dh9m8",
+            "text": "To pull in their best content on all platforms, connect Eden to Claude or ChatGPT with the MCP so it can pull in their posts or others posts that are going viral, give it their social handles, and use a prompt like this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 28,
+                  "text": "handles",
+                  "toIndex": 36
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5m959",
+            "text": "Pull the best content from [@handles]. 10-20 posts from each platform they are on. Then, I want you to note down the core ideas that make them unique, the aspects of their voice that have personality, and a guess at what their worldview or philosophy is that could rally other people behind it. In essence, note down everything that led to their growth, and compile it into a document.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cmohs",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "41hp6",
+            "text": "It’s also worth just looking at their top posts on all platforms so you can spot patterns that are replicable.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 52,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4nj8p",
+            "text": "Step 2.5) If You Haven’t Started Posting Content Yet",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1a7e7",
+            "text": "As a beginner, this is arguably the best thing you can do.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bk3n9",
+            "text": "You must understand that your mind has been shaped by those who have impacted you the most. Your best ideas - the ones that will lead to your growth - are how you interpret the ideas you’ve adopted from others.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "64qif",
+            "text": "Similar to “steal like an artist,” except it’s just how the mind works.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6j618",
+            "text": "It’s a core sign of intelligence to swap the beliefs and ideas running your mind when you are exposed to a new one. It is a sign of stupidity to never let go of beliefs or ideas that do not lead to advantageous outcomes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bnmaa",
+            "text": "My mind is largely composed of ideas that have been mashed together from Naval, Leo Gura, Mihaly C, Steven Kotler, Ken Wilber, and more. The interaction of those ideas in my head, plus my own life experience, is what makes my ideas mine.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pgon",
+            "text": "So, if you aren’t posting content, create a list of 5-10 people who have impacted you the most.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 9,
+                "offset": 44
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4lni",
+            "text": "If they are creators, even better. Put them in a list so you can see all of their content or chat with it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 50,
+                "style": "Italic"
+              }
+            ],
+            "key": "bqpjt",
+            "text": "Then use the same prompt mentioned above, but for their social handles. If they don’t have social media, ask AI to pull their best ideas from across the web and their books. Save it as a document somewhere safe.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 44,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5tipg",
+            "text": "Step 3) Create A Research-Backed Content Map",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b8qof",
+            "text": "So far we have:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7f4h4",
+            "text": "Gotten enough brand context to create something unique",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5nr2j",
+            "text": "Documented the best ideas that we can reuse, reposition, and replicate",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "hf7m",
+            "text": "Now, we need to put on our marketing hat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eeka3",
+            "text": "And it’s not even a marketing hat. It’s an artists hat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6nq88",
+            "text": "Most “creatives” hate the thought of researching viral posts, or top performing YouTube titles, or basing your content off of what is more likely to perform... but you’re just looking at it from an angle that hides what you’re actually doing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ek024",
+            "text": "You’re collecting references.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 78,
+                "style": "Italic"
+              }
+            ],
+            "key": "98lvf",
+            "text": "That’s what artists do. They have inspiration boards and references that help shape their work. They don’t copy it 1-1, but they pull patterns and principles so that their own work is likely to perform better.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5abqt",
+            "text": "Because let’s face it, you want your work to be a success. You just think looking at data feels icky and somehow isn’t a part of the creative process. Snap out of it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1mier",
+            "text": "Here’s what you do.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 306,
+                "style": "Italic"
+              }
+            ],
+            "key": "6cv7o",
+            "text": "(Disclaimer: I’m mentioning Eden a lot in this letter, because frankly there isn’t anything else that can do the job. Social scrapers can’t see what’s performing across more than one account, and apps like GrokBot are incredible, but only work on X, and you’re better off researching platforms that you’re not posting on to get unique ideas).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8mukh",
+            "text": "It’s as simple as using this prompt, and plugging the 2 documents you’ve made so far into it:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2pgpv",
+            "text": "I want you to create a research backed content map: 3-4 unique and broad content pillars that branch into 5-7 topics that are both based on ideas that are working, through my own unique lens based on [@ brand document] and [@ content document]. Branching off each topic should be 5-10 ideas that are likely to perform well, with 4-5 angles branching off of each of those ideas.\n\nLook over my brand and content docs, pull potential pillars and my lens out of it, then use Eden to research what’s performing across platforms in those topics. We want a unique content map, but we want to merge it with patterns that have been proven to perform over the past 6-12 months.\n\nPut the output in an easy to read document.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "df8e5",
+            "text": "Now you have about 6 months of content ideas that you can work with. You can ask Eve or AI to draft them using the previous context we made, and validate the structure of the post based on what’s performing as well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "62l44",
+            "text": "I think it’s hard to deny that you wouldn’t see results with this process, and that it puts you miles upon miles ahead of those who are not doing this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 28,
+                "offset": 23
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3jjh0",
+            "text": "As mentioned, here’s a doc/prompt you can duplicate with the entire process in it. It may take a bit to get through, but it is comprehensive.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2gqnh",
+            "text": "IV – How to land your first client",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fi24e",
+            "text": "A few years ago, my friend JK Molina (the guy who essentially started the trend of becoming a twitter ghostwriter), send me a DM.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fkes3",
+            "text": "It went something like this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp3so",
+            "text": "“Dan, I know you don’t want anyone to write for you, but I wrote 10 posts for you anyway. Try posting them, if you like them, then let me write more, or just give me a testimonial.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a48gd",
+            "text": "Before I was doing social media stuff, I was a freelancer, and cold outreach was pure hell. I hated it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "74f8e",
+            "text": "But when I got this DM, I realized this has to be one of the best strategies anyone could use to land a content client for $2500 to $5000 a month. You could target current busy creators, founders, or people just struggling to grow.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 61,
+                "style": "Italic"
+              }
+            ],
+            "key": "4v2om",
+            "text": "You could do everything we mentioned above in one prompt for them, have it draft 10 posts, polish them up, and send 10 DMs a day.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6bin6",
+            "text": "If you actually did that, I’d find it hard to believe that you wouldn’t land atleast one client in a month.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0qaj",
+            "text": "This is the “Permissionless Apprentice” approach.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7klhp",
+            "text": "You do free work for a dream client, then get it in front of them however you can.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cit9a",
+            "text": "If DMs don’t work, do it in public like this - can work on X, Substack, or any other platform really:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2elpa",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5lmgd",
+            "text": "In that reel, he hooked them in with “Grant Cardone needs a new creative director and this is my application. It seems like his content is stuck in 2016.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dcp7h",
+            "text": "I think Grant Cardone responding saying “Hit me I’m stuck” and the engagement on this post prove most of what I’ve said in this letter. It is a massive opportunity right now. And you have all the tools to land these clients, onboard them, and create incredible content for them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5r723",
+            "text": "Hope this was helpful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5et12",
+            "text": "– Dan",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 9,
+                "offset": 106
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dp524",
+            "text": "Again, workshop on how to write newsletters / articles people can’t help but read happens on November 10. Join here if you want to learn to create long-form content as a skill.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "url": "https://eden.so/workshop"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "entityKey": "b6e8b597-d7de-431e-ab96-a1ee34d9c2dc",
+                "mediaItems": [
+                  {
+                    "localMediaId": "4",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2117663292491694080"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "entityKey": "5f6f7e51-b4a9-4857-b62e-6a0987531fcd",
+                "mediaItems": [
+                  {
+                    "localMediaId": "6",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2117663481117962240"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "url": "https://eden.so/features/creators/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "url": "https://eden.so/agencies"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/w/dan-s-workspace/notes/bd8c9594-8ce6-4ae5-95a3-86fed3da148b?via=eden-f136db14df6d"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://eden.so/sprint"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://eden.so/workshop"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/w/dan-s-workspace/notes/bd8c9594-8ce6-4ae5-95a3-86fed3da148b?via=eden-f136db14df6d"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "a40926c2-c3f2-4273-9ed0-b76b9e156ae6",
+                "mediaItems": [
+                  {
+                    "localMediaId": "2",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2117662084133756928"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWNychcbIAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2117662084133756928",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.55,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.45,
+                  "rgb": {
+                    "blue": 114,
+                    "green": 114,
+                    "red": 114
+                  }
+                }
+              ]
+            },
+            "original_img_height": 819,
+            "original_img_url": "https://pbs.twimg.com/media/HWNychcbIAAqos5.jpg",
+            "original_img_width": 1456
+          },
+          "media_key": "3_2117662084133756928"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWNzi27aAAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2117663292491694080",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 86.63,
+                  "rgb": {
+                    "blue": 36,
+                    "green": 36,
+                    "red": 36
+                  }
+                },
+                {
+                  "percentage": 6.17,
+                  "rgb": {
+                    "blue": 180,
+                    "green": 178,
+                    "red": 178
+                  }
+                },
+                {
+                  "percentage": 0.43,
+                  "rgb": {
+                    "blue": 98,
+                    "green": 98,
+                    "red": 131
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HWNzi27aAAAQ8cH.jpg",
+            "original_img_width": 1456
+          },
+          "media_key": "3_2117663292491694080"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWNzt1nacAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2117663481117962240",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 45.41,
+                  "rgb": {
+                    "blue": 113,
+                    "green": 113,
+                    "red": 128
+                  }
+                },
+                {
+                  "percentage": 36.43,
+                  "rgb": {
+                    "blue": 191,
+                    "green": 191,
+                    "red": 197
+                  }
+                },
+                {
+                  "percentage": 22.94,
+                  "rgb": {
+                    "blue": 55,
+                    "green": 51,
+                    "red": 57
+                  }
+                },
+                {
+                  "percentage": 1.36,
+                  "rgb": {
+                    "blue": 155,
+                    "green": 170,
+                    "red": 207
+                  }
+                },
+                {
+                  "percentage": 0.51,
+                  "rgb": {
+                    "blue": 44,
+                    "green": 48,
+                    "red": 85
+                  }
+                }
+              ]
+            },
+            "original_img_height": 2268,
+            "original_img_url": "https://pbs.twimg.com/media/HWNzt1nacAAYZ64.jpg",
+            "original_img_width": 1260
+          },
+          "media_key": "3_2117663481117962240"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

@@ -1,0 +1,1583 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2048462348676124766",
+    "id": "2048462348676124766",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/oBvzZZKGUm",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 185,
+    "retweets": 869,
+    "likes": 5914,
+    "bookmarks": 9597,
+    "quotes": 138,
+    "created_at": "Sun Apr 26 18:00:57 +0000 2026",
+    "created_timestamp": 1777226457,
+    "possibly_sensitive": false,
+    "views": 882669,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-04-26T18:00:57.000Z",
+      "modified_at": "2026-04-26T18:00:57.000Z",
+      "id": "2048461779337195520",
+      "title": "Life is a mind game. Here's how you win.",
+      "preview_text": "At some point, usually in your 20s, you’ll notice that the people around you stop believing in themselves. And no matter how hard you try, you can’t save them. By all means, do not let it infect your",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHG2ZdyrbYAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2048462142622621696",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 43.54,
+                "rgb": {
+                  "blue": 8,
+                  "green": 8,
+                  "red": 8
+                }
+              },
+              {
+                "percentage": 41.85,
+                "rgb": {
+                  "blue": 209,
+                  "green": 208,
+                  "red": 208
+                }
+              },
+              {
+                "percentage": 19.81,
+                "rgb": {
+                  "blue": 116,
+                  "green": 114,
+                  "red": 114
+                }
+              }
+            ]
+          },
+          "original_img_height": 1165,
+          "original_img_url": "https://pbs.twimg.com/media/HG2ZdyrbYAAvMtm.jpg",
+          "original_img_width": 2912
+        },
+        "media_key": "3_2048462142622621696"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2bgl8",
+            "text": "At some point, usually in your 20s, you’ll notice that the people around you stop believing in themselves. And no matter how hard you try, you can’t save them. By all means, do not let it infect your mind. Stay on your path.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3juud",
+            "text": "I was mulling over that thought a few days ago.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1equj",
+            "text": "And the more I think about it, the deeper the problem goes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "64dv0",
+            "text": "I can’t help but notice that too many people between the ages of 20 and 35 fall into the blatantly obvious vicious cycle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b7mj3",
+            "text": "You get motivated by some external source.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ooq3",
+            "text": "A video, a book, a conversation, whatever.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f9ens",
+            "text": "You feel like this is your moment. You go all in.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp898",
+            "text": "You start the business.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f848q",
+            "text": "You start working out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dpdlg",
+            "text": "You start learning the skill.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "56al8",
+            "text": "But then like clockwork, 2 days, a week, 2 weeks later... you fall off.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ocib",
+            "text": "You so easily go back to the life you swore you despised.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 41,
+                "style": "Italic"
+              }
+            ],
+            "key": "fsdl8",
+            "text": "As if you were addicted to it. As if you preferred it over the life you just said you wanted. As if the desire to change your life was just another form of cheap dopamine that you couldn’t resist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dm682",
+            "text": "Life goes on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c4i07",
+            "text": "You get another hit of motivation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5gj9",
+            "text": "You start again, from zero.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d4hma",
+            "text": "The cycle repeats. You get frustrated, but not enough to solidify the change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1vvuo",
+            "text": "Then you wake up. One, two, ten years later.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5c188",
+            "text": "What’s going on?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "84cne",
+            "text": "Why is this such a common thing?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5splp",
+            "text": "Why is it so damn hard to change your life?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9mn0j",
+            "text": "I’ll tell you why, and it’s not anything you’ve heard before. Another video about productivity, motivation, discipline, or dopamine doesn’t even solve half the equation. You’ve watched enough of those, and nothing’s changed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "75e0u",
+            "text": "We need to dig much, much deeper into the mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8kp5d",
+            "text": "By the end of this letter, I hope you will have what you need to adopt the traits of a wildly successful person.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "44mt7",
+            "text": "Specifically, a person with this admirable quality:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 55,
+                "offset": 91,
+                "style": "Italic"
+              }
+            ],
+            "key": "5h2sg",
+            "text": "To work with tremendous intensity on things that matter to you, and more importantly, to be strangely unbothered when those things don’t work out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77oam",
+            "text": "If you actually attempt to understand this letter rather than just read it to horde knowledge, your life will look drastically different in 3-6 months.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bln22",
+            "text": "Your mind is a collection of survival strategies, that’s why it’s so hard to change",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7emvs",
+            "text": "Survival is the mechanical, often unconscious, engine behind every thought, emotion, and action.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5l3a4",
+            "text": "Everything you think, feel, or do is rooted in survival.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 174,
+                "style": "Italic"
+              }
+            ],
+            "key": "acaak",
+            "text": "I repeat, your entire human experience, right now, is directed by survival. This is one of the most important topics you can understand to change your life, because it’s the root of what’s keeping you the same.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "59l6q",
+            "text": "There are two types of survival.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1r73q",
+            "text": "People tend to only think of the first one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4vmu4",
+            "text": "Physical survival – Like animals, we attempt to reproduce the information in our genes. This is largely solved in today’s world. Most reading this aren’t worried about getting eaten or dying from starvation.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 33,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dc9vn",
+            "text": "Psychological/conceptual survival – We also attempt to reproduce the information in our consciousness. We feel the drive to preserve our non-physical identity. The ideas, beliefs, practices, and worldview that shape our mind.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80scl",
+            "text": "To understand this, we need to understand the gist of evolution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b9ucp",
+            "text": "Billions of years ago, some self-replicating molecules existed. Some replicated more successfully than others. The ones that happened to build protective structures around themselves (cell walls, then cells, then multicellular bodies) replicated more than the ones that didn’t.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7mrum",
+            "text": "Over billions of iterations, you end up with a world full of genes that are really good at building physical bodies that are able to survive.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2rfh5",
+            "text": "Then, human consciousness became a thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fc26i",
+            "text": "Don’t ask me how. I don’t know.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cpv9b",
+            "text": "But the same process continued.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ct2l",
+            "text": "We have genes that selected and self-replicated.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 13,
+                "style": "Italic"
+              }
+            ],
+            "key": "ke6g",
+            "text": "Then we have memes. You can think of them as genes for the mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "51cjp",
+            "text": "I’m not talking about memes that you find on Instagram and send to your friend. I’m talking about the original meaning, coined by Richard Dawkins, which is defined as “units of culture that spread from mind to mind.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1qnc5",
+            "text": "Memes are the fabric of the social world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "98hnp",
+            "text": "Memes are the ideas, words, language, concepts, beliefs, and worldviews that allow you to make sense of and survive in the world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 215,
+                "style": "Italic"
+              }
+            ],
+            "key": "bagvo",
+            "text": "When you were a child, your parents spread their memes to you. Their beliefs, their ideas of what success means, their ideas of what failure means, and the language they speak that allowed you to communicate within your culture. Most of these were installed in your head before you even had the time to question them. You just think “this is how life is” when it’s really been a process of natural selection that has led to how we speak, relate, and communicate today.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9m020",
+            "text": "Then you went to school. You were rewarded for good performance, solidifying certain memes that benefited the survival goals of society, and punished for bad performance so you didn’t pose a threat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 38,
+                "offset": 57,
+                "style": "Italic"
+              }
+            ],
+            "key": "erte5",
+            "text": "The most dangerous set of memes right now is the classic go to school, get a job, retire at 65 which represent the pinnacle of success. Anything less is considered failure by those who have not evolved beyond the industrial set of memes. In today’s world of rapid advancement and AI, those are no longer beneficial to success and survival. Culture is evolving.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4b4us",
+            "text": "One important survival mechanism of memes are institutions and ideologies. We create larger structures like religions, nations, political parties, and corporations that have the goal of protecting, perpetuating, and replicating the beliefs and values they were founded on. They try to spread their memes to you, and if they are successful, you’re more likely to attempt to spread them to others, because they are now a part of who you are. They are something you’ve identified with and hold as a part of your “self” (a composition of memes that create a psychological structure/body). Religions want more members, nations want more control, corporations want more customers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4c1q6",
+            "text": "A religion that tells its adherents to have many children and convert outsiders will spread faster than a religion that tells its adherents to remain celibate and keep quiet, obviously.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bqt6j",
+            "text": "Same with political ideologies, brands, conspiracy theories, jokes, fashions, video games, coffee, alcohol, team Apple, team Android, team Claude, team ChatGPT, team anti-AI, keto, carnivore, vegan, your morning routine, and really anything else. Understanding this is largely a key to get what you want in life be it money, fame, or success.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "drscq",
+            "text": "Everything is a religion. Your morning routine is a religion. Your political opinions are a religion. Your identity as a gamer, a lifter, a minimalist, a stoic, a craft beer enthusiast... all religions. With social media and global access to information, we’re experiencing the religionization of everything. Very few people actually do things because they want to anymore. Almost everyone’s life is built around actions that allows them to fit into the digital tribe.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e5hmd",
+            "text": "The point:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3df1e",
+            "text": "Genes have gotten really good at survival.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 18,
+                "style": "Italic"
+              }
+            ],
+            "key": "c7kf4",
+            "text": "Memes have gotten really really good at survival.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5udqd",
+            "text": "They’re primary goal is to persist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "852uc",
+            "text": "I think you get it. How does this relate to the vicious cycle of trying to achieve your goals and quickly going back to your old ways?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6t4a1",
+            "text": "Because the mind is a self-deception machine.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dcr2e",
+            "text": "When you try to pursue a goal that would fundamentally change who you are, it’s very difficult to notice, because your mind doesn’t want you to notice, but your ego starts throwing out defensive reactions left and right. Your mind is threatened. Your identity is threatened. Your memes want to survive, and their goal is to persist. Your mind floods with anxiety, fear of failure, irrational thinking, and the closest distraction that will give you a hit of quick comfort. Like an addict going through withdrawals.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7og4u",
+            "text": "When you are physically attacked, your body goes into fight or flight. You do anything and everything you can to survive.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5u32m",
+            "text": "When you are psychologically attacked, the same thing happens. Your mind reacts as if you were just shoved, punched, shot, or stabbed depending on the severity of the threat to your ego/identity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 200,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "9dq9p",
+            "text": "If you were to deeply observe your reactions, you would realize that they are all dictated by survival. Every single thought you have or action you take centers around the survival of your self-image.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "asi24",
+            "text": "Now, imagine if you were able to reprogram this process so that the opposite happened.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8lr8i",
+            "text": "What if you felt threatened when you stopped pursuing your meaningful goal? So much so that achieving the goal didn’t require much discipline, because it’s just a part of who you are?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "29r7l",
+            "text": "You can’t escape the mind game, but you can master it",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bl4tf",
+            "text": "Effortless self discipline happens when the desire to become the highest version of yourself outweighs the desires of the lowest version of yourself.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "666dr",
+            "text": "The core difference between “winners” and “losers” is that losers are afraid of success while winners are afraid of mediocrity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 196,
+                "style": "Italic"
+              }
+            ],
+            "key": "207hs",
+            "text": "The person who does not identify as a fit person will feel threatened when they make the commitment to be healthy. You may not consciously identify as an “unfit person,” but you identify with the preferences, habits, and abilities (the properties of the self) that an unfit person would have.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5gpaj",
+            "text": "So your mind starts sending warning signals.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3nhci",
+            "text": "What happens to going out and partying with friends?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1pstu",
+            "text": "What happens to the late-night snacks while watching Netflix?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1jc47",
+            "text": "What happens to relaxing on the couch instead of going for a walk?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eetda",
+            "text": "Even the little things... what happens to adding a slab of butter to your favorite meal? I really have to give up that extra flavor?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 126,
+                "style": "Italic"
+              }
+            ],
+            "key": "fiqhc",
+            "text": "And when the opportunity does come to go out, indulge at night, or relax on the couch, are you going to be able to break that deeply ingrained pattern?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4858",
+            "text": "These are four out of thousands of thoughts that would enter the unfit person’s mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "94p0u",
+            "text": "However, the fit person would feel threatened by the opposite.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3867i",
+            "text": "This baffles the unfit person. They don’t understand it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pkc9",
+            "text": "If the fit person travels to a place that doesn’t have readily available clean food and a gym, they feel like all of their gains are going to disappear. They feel like if they eat McDonalds once, they’ll spontaneously combust.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5uc6v",
+            "text": "This is largely the secret of successful individuals.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dcri4",
+            "text": "The businessman would feel like a failure if their business started losing revenue, so much so that they would obsess over tactics, strategies, and plugging holes in their business until revenue started to increase. They wouldn’t be able to sleep at night until that problem is solved.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "70tdi",
+            "text": "How did you get to this point?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fog9n",
+            "text": "We’ve discussed it briefly, but when you were young, people expected you to act, think, and behave a certain way.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7080g",
+            "text": "Your parents were influenced by their parents and culture.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1a0t6",
+            "text": "Your parents' worldview was passed on to you as a child.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fmi6e",
+            "text": "You started growing up, maybe you rebelled, but you couldn’t escape the subtle programming from your teachers, peers, and, even worse in today’s world, social media. You could effectively search up any information on the internet and program yourself into being a part of a tribe whose general actions aren’t beneficial to a meaningful and useful future.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2m4l3",
+            "text": "The good thing is, if we want to flip the script from being the person who is threatened by “success” goal to becoming the person who is threatened by a “failure” goal, we can consciously use this process to reprogram our own minds.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dofr8",
+            "text": "I want to teach you how to weaponize your survival mechanism. That way, you can intentionally identify with things that trigger threat responses that push you in a positive direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3rqvg",
+            "text": "You’ll get results, but you’ll still suffer, just more impressively. The third section is about what to do about that. Don’t skip to it. You can’t transcend a game you haven’t learned to play.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "s0b0",
+            "text": "With that said, this won’t happen overnight.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9407c",
+            "text": "You will have withdrawals. You will have relapses.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4gkr2",
+            "text": "But these are what I’ve found the most potent for recreating yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "622ce",
+            "text": "All of these overlap in some way and synergize with each other.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1k19u",
+            "text": "1 – You need a reason with extremely high gravitational pull, and when that one fades, you must find another.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1ibq3",
+            "text": "The most intense periods of my life came after I stumbled across a reason to change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bujq4",
+            "text": "A reason with such an intense pull that I couldn’t focus on anything else but actualizing the positive trajectory of my life. The thing is, this reason doesn’t last forever. You can quickly find yourself back in a rut months later because you let autopilot take over.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f23q",
+            "text": "It’s difficult to force this reason.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 57,
+                "offset": 156,
+                "style": "Italic"
+              }
+            ],
+            "key": "bh11p",
+            "text": "You have to find it in a book, conversation, or experience that happens at such a perfect moment that everything clicks for you. You have to discover it by breaking out of the familiar past and predictable future.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6qs6q",
+            "text": "For most people, right when they wake up, they are met with a thought that triggers a behavior, and they start the day as their old self.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3hoh9",
+            "text": "You think about the commute to work, which was stressful for you in the past, so you bring that feeling into the present, and now you are stressed and narrow-minded. Then the cascade continues. You experience the feelings and behaviors of your past, which create a predictable future that you don’t want.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f7etd",
+            "text": "Only in the unknown will you find a novel insight that will launch you into the next phase of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6902",
+            "text": "How do you start to live in the unknown?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5maaq",
+            "text": "2 – You need to become brutally aware of who you don’t want to become.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ss5l",
+            "text": "The most powerful visualization exercise you can do is this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4vcf8",
+            "text": "For the next day, look at all of your current actions. Look at them all. What you do when you wake up, what you do throughout the day, what you do at night.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ph8t",
+            "text": "Now, sit with a pen and paper and write down exactly where your life is going to end up if you keep doing the same thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1deja",
+            "text": "If you’re honest with yourself, the answer will probably disgust you. And that disgust can be used as an ultrapotent fuel to slingshot in a positive direction for quite a long time, until you need a new reason.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 70,
+                "style": "Italic"
+              }
+            ],
+            "key": "b6gs7",
+            "text": "The problem here is that most people are dishonest. It doesn’t really hit them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 64,
+                "offset": 5,
+                "style": "Italic"
+              }
+            ],
+            "key": "70q41",
+            "text": "Why? Because the self doing the exercise is the self being evaluated.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 145,
+                "style": "Italic"
+              }
+            ],
+            "key": "34nvp",
+            "text": "You’re asking the current identity to honestly assess where the current identity is heading, but the current identity has a survival interest in not seeing this clearly, because seeing it clearly would mean death.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7qlan",
+            "text": "You soften the blow. You rationalize it. You imagine future variables that may rescue you, so changing right now doesn’t really matter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aheej",
+            "text": "For this exercise to work, you have to be able to receive the honest answer. You have to observe people in your real life so that you can actually see what your future looks like. And, you need something that has already created a crack. So when you do this exercise, it splits you right open.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "89pjg",
+            "text": "What creates the crack?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "85a2u",
+            "text": "For most people, something catastrophic and real has to happen before they change. Their car has to break down, or they have a health scare, or a parent dies, or a relationship ends that makes you want to get super jacked. That’s what creates the crack. You can’t be living mindlessly.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2v7uf",
+            "text": "Let’s solve that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6lrh9",
+            "text": "3 – You need to change your environment faster than the identity can recalibrate.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "97fj9",
+            "text": "Your old self is partly stored in your surroundings.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "61vi3",
+            "text": "The people you follow online. Your bed. Your routine. The people you hang out with. That’s a big one and points to why so many people aren’t where they want to be in life. Your identity is often programmed socially. The same person in two different friend groups will behave like two different people. Moreso, when you log on to social media, you also become a different person.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bmi4m",
+            "text": "The simplest move here is to wipe your phone or get a new one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aim2o",
+            "text": "And once you do, only download what’s necessary. Don’t go back to the same social media platforms, accounts, and websites you used to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dpe99",
+            "text": "The most difficult move that many successful individuals make is to spend a week somewhere new, even if it’s only a few hours away from you in an Airbnb. You just have to break the cycle of repeating the same day over and over again by removing the triggers that keep that cycle going.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cu873",
+            "text": "Beyond that:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2io2m",
+            "text": "If you want to change your life fast, the most useful thing you can do is immerse your mind in the environment of your future self. Bathe your psyche in the opinions, beliefs, and education that person would have without judgement.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5r250",
+            "text": "At first, I was curious about starting a business.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ceqt",
+            "text": "I searched for courses and took a few, but it wasn’t until everything I read, every video I watched on a walk, everyone I followed on social media, and all of the conversations I had were about business. I would pick up tips and tricks, but more importantly, I felt like if I wasn’t building a business, I didn’t fit into the environment I was in.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9maks",
+            "text": "Identity is created through learning. You can’t learn if you react all the time or think you know everything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ej95h",
+            "text": "You must willingly expose yourself to perspectives you disagree with, and try to understand them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e77nq",
+            "text": "4 – You need to increase the gap between impulse and response.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "89s03",
+            "text": "Break the pattern today, or you will repeat the loop tomorrow.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 57,
+                "style": "Italic"
+              }
+            ],
+            "key": "4j1l",
+            "text": "The way you start detaching from your old patterns is to do nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80ai3",
+            "text": "Correct, nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1fjd2",
+            "text": "This is the only way you can interrupt the survival mechanism in real time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 77,
+                "style": "Italic"
+              }
+            ],
+            "key": "eoqnf",
+            "text": "Everything else, from finding a reason to changing your environment, happens outside the moment of the urge to remain your past self. They create better conditions, but they don’t help you in the 3 seconds when your hand is reaching for your phone.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4t5ho",
+            "text": "Your job is to starve the old self that is trying to survive of the normal feedback it receives. This is a difficult practice, but you must observe and examine yourself throughout the day. Are you just repeating yesterday on autopilot? When you read an opinion or belief, are you going to solidify your own stance further by arguing with them in your head and saying how wrong they are?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fb49t",
+            "text": "When you sit with this uncomfortable feeling without making a decision, you train your nervous system to tolerate the gap between impulse and action. From that neutral state, it’s much easier to make a conscious choice in the right direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "filcl",
+            "text": "Now, there are plenty of ways to “train” his gap. They’re very popular right now. Meditation, cold exposure, fasting, etc. Anything that helps you delay gratification is useful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5p55f",
+            "text": "But in my opinion, the most impactful thing you can do is practice somewhat of a 24/7 meditation. You become the observer. You operate from a higher level. You attempt to get really good at expanding and contracting your mind like you would when you’re training a muscle. You zoom out to think clearly, and zoom in to act.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3025u",
+            "text": "The problem is that people live in a perpetually zoomed-in state.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "acaun",
+            "text": "Survival mode.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ga1g",
+            "text": "Notice it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aej3l",
+            "text": "Do nothing about it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "guk",
+            "text": "Neutralize the impulse and choose your own direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pa91",
+            "text": "Winning the game is how you discover it’s the wrong game",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "datip",
+            "text": "The greatest trait you can acquire is to work with tremendous intensity on things that matter to you, and more importantly, be strangely unbothered when those things don’t work out.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7uhgs",
+            "text": "If you’re smart, you’ve noticed something.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7p37",
+            "text": "We replaced one survival game with another.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7dr14",
+            "text": "Meaning, we replaced one source of suffering with another.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "409pd",
+            "text": "Sure, learning how to stress yourself into building a hyper successful business or aesthetic physique is better (in my opinion) than stressing yourself into a hole of being overweight and broke, but the problem is this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ql0",
+            "text": "The business owner will be unhappy until they hit a certain level of money, like $100m dollars, but even once they hit that number, they still have the same identity. If they don’t increase the amount and continue working, they will remain unhappy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "icol",
+            "text": "The same happens for the bodybuilder. They won’t be happy until they win their pro card, but unless they have a shift in who they are, they will continue moving the goal post until they have an existential crisis and are forced to change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6kodg",
+            "text": "This is the crucial piece that so many are missing. I’m sure you know of many business or fitness influencers who represent this archetype of drowning out their lack of fulfillment with more work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7rq05",
+            "text": "The goal, then, is to play the survival game, because there is a great deal of fulfillment that comes from continuous growth (and life is a bitch if you stagnate), but you must also transcend the game. You remain largely unbothered when things don’t work out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ckvqc",
+            "text": "The question then is, how does one become unbothered?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7944k",
+            "text": "Well, you can’t try to achieve that, because the bothered self attempting to become the unbothered self is just another survival strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4vjmm",
+            "text": "The person who says “I am going to detach from outcomes” has just made not being attached to outcomes the outcome they’re attached to. So it becomes the axis of their suffering. The snake eats its tail.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1uocb",
+            "text": "That’s a big trap here... premature transcendence. You read about detachment or spirituality and immediately identify with it because it sounds like a “higher” operating mode. It’s a status game of who’s more enlightened. In reality, this is avoidance. I was hesitant to put this section in the letter, because most people have to spend years deeply attached before their attachment becomes visible enough to see through.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f3dqq",
+            "text": "I know content is supposed to provide something immediately actionable so you can get your cheap dopamine hit disguised as learning and success, but this is a decade-long project.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3tu18",
+            "text": "What you can do, however, is this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3vu7c",
+            "text": "First, continue increasing the gap between impulse and response. Work your psychic muscle. Expand and contract the mind, and be aware of it. Become very familiar with what those states of consciousness feel like.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 107,
+                "style": "Italic"
+              }
+            ],
+            "key": "9q068",
+            "text": "Second, distinguish pain from suffering. Pain is a feature of life. Suffering is the identity’s refusal to accept the event. Becoming more conscious and open-minded doesn’t remove pain, but it removes the second layer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80vlf",
+            "text": "The businessman whose revenue drops still feels the punch, but he doesn’t have to feel the subsequent spiral of “this shouldn’t be happening to me, I’m a failure, my life is ruined.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "739fk",
+            "text": "The intense and unbothered personality is powerful.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bgg88",
+            "text": "It is near the pinnacle of human development across both material and spiritual planes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ts74",
+            "text": "They are a walking contradiction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f28cd",
+            "text": "They fear mediocrity enough to work hard, and they’re unbothered enough to not collapse when things don’t work out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c6gbu",
+            "text": "It is the mark of a mature mind to be able to hold two opposing forces at once.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7s8u4",
+            "text": "I hope that you are able to one day master that state.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fj7n3",
+            "text": "Until then, thank you for reading.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4o4cc",
+            "text": "– Dan",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": []
+      },
+      "media_entities": []
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

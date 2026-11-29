@@ -1,0 +1,1756 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2016200242690195509",
+    "id": "2016200242690195509",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/2b9xu8HBXY",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 502,
+    "retweets": 1326,
+    "likes": 10498,
+    "bookmarks": 22600,
+    "quotes": 226,
+    "created_at": "Tue Jan 27 17:22:51 +0000 2026",
+    "created_timestamp": 1769534571,
+    "possibly_sensitive": false,
+    "views": 2302663,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-01-27T17:22:51.000Z",
+      "modified_at": "2026-01-27T17:22:51.000Z",
+      "id": "2016198124310806528",
+      "title": "How to think like a strategic genius (5d thinking)",
+      "preview_text": "Your ability to think determines the outcome of your life.\nThat is not an exaggeration, and learning to think has never been more important.\nEspecially if you consider yourself a smart person, because",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABG/r7QC6bAAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2016200036280107008",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 94.1,
+                "rgb": {
+                  "blue": 0,
+                  "green": 0,
+                  "red": 0
+                }
+              },
+              {
+                "percentage": 3.77,
+                "rgb": {
+                  "blue": 231,
+                  "green": 231,
+                  "red": 231
+                }
+              },
+              {
+                "percentage": 2.79,
+                "rgb": {
+                  "blue": 126,
+                  "green": 126,
+                  "red": 126
+                }
+              }
+            ]
+          },
+          "original_img_height": 1152,
+          "original_img_url": "https://pbs.twimg.com/media/G_r7QC6bAAAXA1T.jpg",
+          "original_img_width": 2880
+        },
+        "media_key": "3_2016200036280107008"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bni9p",
+            "text": "Your ability to think determines the outcome of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "82mut",
+            "text": "That is not an exaggeration, and learning to think has never been more important.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1vd12",
+            "text": "Especially if you consider yourself a smart person, because you are the most likely to think like an idiot.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f0pfe",
+            "text": "I mean, it's all over social media. There isn't a day that goes by where you see a person with a verifiably high IQ fall into obvious traps.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fnv0f",
+            "text": "There are plenty of smart people who live in their moms basement who are one french fry away from a heart attack, and there are plenty of dumb people who are abnormally happy, healthy, and wealthy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "93npa",
+            "text": "Rather than talking about first-principles thinking, systems thinking, meta cognition, or anything else that you can ask ChatGPT to teach you about, I want to give you something different.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9fqns",
+            "text": "We're going to start with one-dimensional thinking and slowly work our way towards 5d thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "558eg",
+            "text": "If you read carefully, you will experience what it's like to think on a new level.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "es6h7",
+            "text": "If you're so smart, why are you broke?",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1rsft",
+            "text": "Faith is much better than belief. Belief is when someone else does the thinking.\n\n– Buckminster Fuller",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "325tt",
+            "text": "Thinking tip number one:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a2ak2",
+            "text": "If you want to understand what something is, like genius level thinking, then it helps to understand what it is not.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 30,
+                "style": "Italic"
+              }
+            ],
+            "key": "86cgv",
+            "text": "That way, we can identify and avoid stupid thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "45ju0",
+            "text": "When we observe what stupid thinking looks like, we come to a few insights:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3qea7",
+            "text": "Stupid thinking is one-dimensional. People try to jam everything into their own perspective and have difficulty seeing outside of it.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "20j10",
+            "text": "Stupid thinking is reductionistic. Experts in one domain, like business, try to reduce everything to a \"strategy\" problem, as an example.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "48gi5",
+            "text": "Stupid thinking is tribal. You only trust your group, party, or tribe and consider everyone else wrong because they don't conform.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "83cta",
+            "text": "Stupid thinking does not question. Your justification is \"that's just how it's done.\"",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 70,
+                "offset": 37,
+                "style": "Italic"
+              }
+            ],
+            "key": "75k78",
+            "text": "As a whole, stupid thinking is about closing your mind off once you've reached the limits of what you know.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 22,
+                "style": "Italic"
+              }
+            ],
+            "key": "6d5so",
+            "text": "Stupid thinking is to stop thinking too early. To reach a point where you react with your pre-programmed thoughts and fail to reach any novel insight.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1vfng",
+            "text": "With that, we can start to guess at a worthy definition of genius thinking, which could be:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ead4",
+            "text": "The ability to hold threatening ideas in the realm of possibility, paired with the intention to understand rather than just know. The mark of genius thinking is illustrated by the width, depth, and height at which you can think without being cut off from venturing further, often due to holding an idea as absolute. It's your ability to traverse the full, universal web of ideas (reality, all potential knowledge) and pull them together into something coherent or useful, if not something entirely new.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cb919",
+            "text": "The question then is, what's the difference between knowing and understanding? And how do you develop width, depth, and height of thought? What if you can take it even further than that?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f94h4",
+            "text": "Knowing is horizontal. You learn a lot and memorize facts about a specific domain until you become competent. People who know a lot are \"experts,\" but we don't need more experts in today's world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "70kfq",
+            "text": "Understanding is vertical. It's about how sophisticated your entire cognitive operating system is. One can understand a lot while knowing very little and use that insight to take an action that leads to a more worthwhile result.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5jbj1",
+            "text": "The \"smart but dumb\" phenomenon stems from being horizontally advanced but vertically stuck. A businessman who has all the money in the world but finds himself unhappy. A creative with beautiful work that can't make a living. A meathead that can't hold a steady relationship. They know a lot in their respective domain, but can't see outside of their bubble of knowledge, and that bubble of knowledge does not provide enough surface area to identify and solve problems that lead to suffering.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1r622",
+            "text": "That's why learning how to think is so important.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2lojh",
+            "text": "Because your mind is how you interact with reality.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4sehh",
+            "text": "You process information → make sense of it (thinking) → make a choice → receive information as feedback → respond to that feedback and repeat the cycle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6uq5c",
+            "text": "Thinking, then, determines the outcome of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c6tq1",
+            "text": "Every passing moment where you engage in stupid thinking contributes to a compounding effect, digging you into a rut so deep you can't even access the idea that would lead you out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "edl4r",
+            "text": "Altitudes, levels, and lines of thinking",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "mdg5",
+            "text": "You can't solve a problem from the same level of consciousness that created it.\n\n– Albert Einstein",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8q8vd",
+            "text": "Let's work from the ground up.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fo17d",
+            "text": "Lines of thinking are domains you can know a lot about.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "60dsm",
+            "text": "Lines represent horizontal development (width).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "85a9",
+            "text": "These can be anything. Marketing, astrophysics, politics, social dynamics, religion, etc. When you attempt to learn domain specific knowledge, you are increasing the width of that line of thinking. It's like gaining experience in a video game.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8a91q",
+            "text": "(By the way, if you've studied Ken Wilber at all, you can see what I'm getting at here, just applied to thinking).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1ntga",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7a0u8",
+            "text": "Levels of thinking are how you think about each line.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ebu1",
+            "text": "Levels represent vertical development (depth).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3pmtm",
+            "text": "When we observe how cognitive development evolves in collectives and individuals over time, we can notice 5 core patterns:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5qpdq",
+            "text": "Instinctual (Level 0) – You are born act out of the need for pure survival. You react to stimuli with little thinking in between.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 29,
+                "offset": 106,
+                "style": "Italic"
+              }
+            ],
+            "key": "asi90",
+            "text": "Conformist (Level 1) – Black and white thinking. You follow rules and obey authority without questioning. You adopt others perspective.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 31,
+                "offset": 86,
+                "style": "Italic"
+              }
+            ],
+            "key": "dgka",
+            "text": "Individualist (Level 2) – Critical thinking emerges and you construct your own model. You build your own perspective.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3lkt4",
+            "text": "Synthesist (Level 3) – You see your model as one among many. You hold contradictions and use perspectives as tools rather than law or some unquestionable truth.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "an24q",
+            "text": "Generative (Level 4) – You create original perspectives that didn't exist before, or you come to ideas without outside influence.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2mv16",
+            "text": "Levels 1 and 2 can be considered \"first tier\" thinking, which is overly dogmatic. I'm right you're wrong.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3kc9m",
+            "text": "Levels 3 and 4 can be considered \"second tier\" thinking, which reject dogma and seek the ultimate truth that lies in the middle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "65kv6",
+            "text": "In the domain of meaning, you are often indoctrinated into one belief system, then you question that belief system and come to your own conclusions (often rejecting the prior), then you start to see truths in all belief systems, and finally you have the ability to create a more expansive one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a2sih",
+            "text": "In politics, much of the fighting and violence we see is do to the general population operating within levels 1 and 2. My group vs yours. Neither side can think beyond their bubble.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ap2gv",
+            "text": "Again, and I want to make this exceedingly clear because it is such an easy trap to fall into:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "42u2s",
+            "text": "Genius thinking is the ability to continue thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 144,
+                "style": "Italic"
+              },
+              {
+                "length": 10,
+                "offset": 263,
+                "style": "Italic"
+              },
+              {
+                "length": 5,
+                "offset": 349,
+                "style": "Italic"
+              },
+              {
+                "length": 28,
+                "offset": 437,
+                "style": "Italic"
+              }
+            ],
+            "key": "3v3b9",
+            "text": "At each level of thinking, your ability to navigate that space of both known and unknown ideas continues to expand. When you are born, you don't really think. When you are a conformist, you think until you reach a point where you have \"the\" answer, then you start defending that answer. When you are an individualist, you do the same thing, but with your answer. When you reach synthesist, you can think far and wide, but your ability to create new lines of thought is not fully developed yet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 120,
+                "offset": 147,
+                "style": "Italic"
+              }
+            ],
+            "key": "66vfg",
+            "text": "Reaching your highest ability to think, and thus providing the runway for your highest potential in this life, boils down to the simple practice of noticing when your mind feels threatened, being honest with yourself, and at minimum, staying open to new perspectives.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9hds0",
+            "text": "Altitude of thinking is the average of all your levels.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dq2fi",
+            "text": "Altitude represents cross-dimensional development (height).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2g7m9",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 32,
+                "style": "Italic"
+              }
+            ],
+            "key": "2jgra",
+            "text": "To best understand this, and to almost complete the thinking puzzle, it helps to visualize thinking as a skill tree.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "deird",
+            "text": "In a video game, you can put \"points\" into certain traits that allow you to do more inside the game. You can take on higher challenges, have more fun, and continue playing. The same holds true with the mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7afqj",
+            "text": "The thing is, higher level traits can only be unlocked once you meet a specific requirement of lower level traits. You can't access \"level 3\" of dexterity without reaching \"level 4\" of strength, as an example.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4ph8",
+            "text": "In the real world, imagine you started a business. You learned everything about marketing, sales, and product. You're verifiably smart. You make a good amount of money. But then you try to take it further, and you hit an invisible road block. You can't identify what's wrong and then blame it on what you know: \"the market just isn't big enough,\" or some permutation of that. Your mind is closed and there is no way forward.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5akus",
+            "text": "Further, business isn't all there is to life, obviously. If the rest of your life is falling apart, you, as a business person, will try to jam a circle into a square hole. You may relieve the issue temporarily, but you never understand the root cause.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "549j6",
+            "text": "This is mostly why the domains of politics, religion, and others like nutrition are so hostile and polarizing. It's a bunch of smart but dumb people calling each other idiots because they've stopped thinking and only defend what they believe is the one right way.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ada9",
+            "text": "Back to business, the problem is that you can't see the actual problem. It could be that you don't know how to lead a team. It could be a time management issue. It could even be a spiritual issue, but you're too business minded to even entertain that possibility. At a minimum, that perspective could birth the insight that leads to further progress. This is why generalists and polymaths win.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ei60",
+            "text": "In other words, you can't reach Level 3 of business because you haven't \"put points\" into the other required domains that would unlock that level.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7odoh",
+            "text": "How to unlock 4-dimensional thinking",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77g85",
+            "text": "There is a fourth dimension to thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6d2p3",
+            "text": "Well, it's not really a fourth dimension like time, but it does increase your ability to think by the power of four.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ilma",
+            "text": "You see, there are 4 \"dimensions\" of reality.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9kbl6",
+            "text": "These dimensions are perspectives. You can change how you look at a belief, idea, situation, or problem in 4 major ways.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d0ljp",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "el0g5",
+            "text": "There's the inner world and the outer world, and there's collective and individual segments of both.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 4,
+                "style": "Bold"
+              },
+              {
+                "length": 10,
+                "offset": 75,
+                "style": "Italic"
+              },
+              {
+                "length": 10,
+                "offset": 169,
+                "style": "Italic"
+              }
+            ],
+            "key": "akam8",
+            "text": "The inner world is mental. By that I mean psychological and cultural. Your individual inner psychology contains your thoughts, emotions, beliefs, and consciousness. The collective inner world, or culture, contains group beliefs, value systems, and ideologies.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 4,
+                "style": "Bold"
+              },
+              {
+                "length": 10,
+                "offset": 157,
+                "style": "Italic"
+              },
+              {
+                "length": 10,
+                "offset": 266,
+                "style": "Italic"
+              }
+            ],
+            "key": "5aph3",
+            "text": "The outer world is physical, which sounds less woo-woo, but you can't deny that you can think about the mental, which is what we're here to talk about. Your individual outer world is your visible appearance, behaviors, and physical brain states or measurements. The collective outer world is composed of systems, structures, and social institutions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f4vkl",
+            "text": "To illustrate the power of understanding this, let's walk through a thinking progression.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bjbrt",
+            "text": "I learn a lot about marketing and use that knowledge (line of thinking)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5afcr",
+            "text": "I practice, fail, and experience enough to understand that there isn't \"one proven framework,\" but I have such an understanding that I can create outperforming marketing campaigns of my own (levels of thinking)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2j9m3",
+            "text": "I pursue interests like psychology, fitness, and personal development which gives me deeper pattern recognition that further removes me from dogmatic frameworks (altitude of thinking)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "737ln",
+            "text": "From there, things start to get interesting, and it can go in so many different ways.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b8ueu",
+            "text": "One thing we forgot to mention is that thinking is usually done for the sake of solving a problem. That's what humans do. That's how we grow. That's what we find fulfillment in. And the minute you stop growing (and thus thinking), problems multiply and life becomes ever more chaotic.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dlne3",
+            "text": "So, if we identify a problem like \"the world is becoming corrupt and meaningless,\" we can continue our thinking in that direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2cuar",
+            "text": "How does society control attention and market their ideas to the masses? (collective inner world)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8b6uv",
+            "text": "How can your behavior change, more than it already has during this process, to have a positive impact on society? What would be the steps to reaching such a point of influence that you can leave your mark? (individual outer world)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9kvb5",
+            "text": "What does the current job market look like? Is a job an actual path to achieving such a thing? What about AI? Can I utilize the technology available to me to have that impact? (collective outer world)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f2hlb",
+            "text": "Am I thinking about this the right way? Or is there more? What am I missing, and how does this make me feel? Motivated? Inspired? Hateful? (individual inner world)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ps82",
+            "text": "We could go on and on, but I think you get the point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7eujc",
+            "text": "Genius thinking is the ability to direct attention in a useful direction. You gradually encourage your mind to zoom further and further out, and from there you have a more enlightened vantage point to zoom in on the original problem you sought to solve.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5g1kf",
+            "text": "How to tap into the 5th dimension",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1n8he",
+            "text": "It is no measure of health to be well‑adjusted to a profoundly sick society.\n\n– Krishnamurti",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "em7co",
+            "text": "Yes, I know, this isn't actually the 5th dimension.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ang6b",
+            "text": "It's the fourth dimension (time), but I'm trying to practice my thinking here by making things up, and when you apply time to all four dimensions of reality we just talked about, your ability to think continues to rocket upward.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 182,
+                "style": "Italic"
+              }
+            ],
+            "key": "edp3g",
+            "text": "In all previous examples, we never tapped into the power of history. And if you understand history, specifically the evolutionary patterns rather than memorizing the events, you can aim your thinking in a more accurate direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8rh0",
+            "text": "This illustrates the difference between knowing and understanding. You can know a lot of facts about specific moments in history, and that's a great thing, but if you can't zoom out to see the essence of what that moment represents, you may fail to spot that pattern across different domains.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7tmc0",
+            "text": "There are 5 things you need to know to begin thinking effectively about history. These aren't exhaustive, and there is far more to it, but this is a good enough starting point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7uflk",
+            "text": "1) The master pattern is Transcend and Include",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a37vi",
+            "text": "A materialist would say that reality is composed of atoms, and they'd be correct.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cnlej",
+            "text": "A mentalist would say that reality is composed of qualia, and they'd be correct.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 35,
+                "style": "Italic"
+              }
+            ],
+            "key": "enu6p",
+            "text": "But if we zoom out for the sake of understanding, the pattern is clear that reality is composed of whole parts (wholes that are also parts of a greater whole).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e6j8j",
+            "text": "Matter → Life → Mind",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eshpj",
+            "text": "Word → Sentence → Paragraph",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2hegu",
+            "text": "Machine → Computer → Artificial Intelligence",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a68vp",
+            "text": "Human → House → City → State → Country → Continent → Planet → Solar system → Galaxy",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f91tt",
+            "text": "Each is a whole that transcends and includes the one before it. Meaning, if you remove the thing that allows another thing to exist, the entire chain self-destructs (which is why environmentalists are so worried about climate change. If the biosphere collapses, humans go down with it).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6akq",
+            "text": "This will make sense with examples.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 36,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dtlq6",
+            "text": "2) How individuals evolve physically",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7236c",
+            "text": "This one is simple since most people can see it, touch it, smell it, etc.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b3qcg",
+            "text": "Atoms → Cells → Molecules → Organs → Organism",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "33arg",
+            "text": "You can think about the physical world by how individual things develop, not just humans.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4q04k",
+            "text": "3) How individuals evolve mentally",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "sob1",
+            "text": "Humans develop through an increasing circle of care.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "993i6",
+            "text": "First, we care about ourselves and our survival (egocentric).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2vdni",
+            "text": "Then, we care about our tribe, group, or culture (ethnocentric).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 105,
+                "style": "Italic"
+              }
+            ],
+            "key": "39t73",
+            "text": "Next, we care about all groups regardless of differences (worldcentric), but since the master pattern is transcend and include, we still care about ourselves and our tribe, and that must be accounted for in our thinking. We do not sacrifice ourselves or our values simply because caring about others sounds virtuous. This is usually where the arguments between most groups happen, because some use \"caring about the equality of everyone\" as a moral high ground that can often be self-destructive, which is counterproductive to caring about everyone.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d69on",
+            "text": "At the most developed levels, we care about reality as a the ultimate whole. This clearly requires one to be able to think through vast amounts of complexity to come away with anything practical.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7dtqs",
+            "text": "4) How societies evolve physically",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ro3g",
+            "text": "Social structures follow technology.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "375al",
+            "text": "We went from tribes to villages with the invention of the hoe that enabled small scale farming.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d9g5k",
+            "text": "We went from villages to empires with the invention of the horse-drawn plow (because a surplus of food allowed people to focus less on farming and more on exploring, discovering and conquering.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5l9rt",
+            "text": "We went from empires to nation-states with the invention of machine agriculture.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fo57t",
+            "text": "Now, with computers in our pockets and AI at our doorstep, I'll let you think about where things could go.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "80s0o",
+            "text": "5) How societies evolve mentally",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "75eg0",
+            "text": "Since individuals compose the collective, societies evolve through a similar pattern of egocentric, ethnocentric, and worldcentric.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ec76s",
+            "text": "Collectives have an identity too.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6de79",
+            "text": "The tribe can only care about itself and it's survival. Then, it can expand into a larger empire or nation-state, holding multiple sub-groups within it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ieki",
+            "text": "In this case, we call these worldviews pre-rational, rational, and post-rational. First we conformed to authority, then we sought progress through science (the enlightenment), then we began to realize the blind spots of both while integrating the good parts.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7nc7e",
+            "text": "But how would you actually use this knowledge to \"think?\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 25,
+                "style": "Italic"
+              }
+            ],
+            "key": "e8idf",
+            "text": "Here's a few ways out of many:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8erim",
+            "text": "Identify where individuals are when you encounter an idea, movement, or conflict. Who do you want as a politician when entering the age of AI?",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "481mq",
+            "text": "When engaging in debate (political, business, personal) notice the level people are operating from. Individuals at higher levels of development often need to meet people where they are.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4oadg",
+            "text": "Look at the technology of societies and organizations. A business still operating on industrial era methods (and are too dogmatic to adapt) will probably fail.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eav91",
+            "text": "The most useful application is to locate where your own center of gravity is. I would encourage you to reread this letter at another time while thinking about your own development.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "15q38",
+            "text": "We missed something important",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4uvfk",
+            "text": "Stupid thinking is when you stop thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0u0u",
+            "text": "We know that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6u93",
+            "text": "But what makes a person stop thinking? What makes them turn from open to defensive, closing themselves off to further learning and growth?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b4bls",
+            "text": "The answer is identity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cpqbu",
+            "text": "Specifically, latching onto ideas, beliefs, or constructs and making them a part of who you are.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d8vv4",
+            "text": "Because if you are a diehard republican or democrat, you will never be able to think outside of that bubble. Therefore, you will never be able to find the truth of the situation. That doesn't mean that you can't adopt certain values from either side, it simply means that you don't need to feel threatened when someone else disagrees with you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8jksi",
+            "text": "The same applies to identifying with a specific religion, group, vocation, or anything else we've discussed prior.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "563rc",
+            "text": "You must also consider how you came to those beliefs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f1vva",
+            "text": "Most people, in today's world, have never thought for themselves a single day in their life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "edeif",
+            "text": "They were born into a specific part of the world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "avhj8",
+            "text": "That part of the world was at a specific level of development.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f1umm",
+            "text": "They were told what to believe by parents who probably hadn't questioned their own beliefs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1f1mj",
+            "text": "Those beliefs shaped how far you could think, which probably wasn't very far.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9v6ks",
+            "text": "And remember, your mind is how you interact with reality.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "83er0",
+            "text": "You process information → make sense of it (thinking) → make a choice → receive information as feedback → respond to that feedback and repeat the cycle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "25cfd",
+            "text": "The space in which you can think determines the outcome of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "574ma",
+            "text": "If you only think within the confines set by your parents, teachers, employer, and peers on social media, the outcome of your life may not be that pretty. Just observe where the average person ends up and it's not hard to see.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6mare",
+            "text": "So, the next time you feel threatened, do not collapse in on yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "70edp",
+            "text": "Sit with it. Question it. Realize that your mind wants to feel safe, because that's how it's wired.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ak5ba",
+            "text": "Our brain is still wired like our hunter-gatherer ancestors, but we do not live in that world anymore, and the world will only change faster.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a21f2",
+            "text": "Those who practice thinking will win.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3obo6",
+            "text": "– Dan",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "c2275bc2-0c1e-48e1-bbdc-2fc3fb083917",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2016198452817149952"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "790f6c3f-016f-4bef-a12d-e72f616688de",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2016198560522342400"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "69fd3cc4-4165-46ef-965f-ad6df2d46034",
+                "mediaItems": [
+                  {
+                    "localMediaId": "7",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2016198706618630147"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABG/r5z4DbwAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2016198452817149952",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 90.78,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 8.36,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 1.21,
+                  "rgb": {
+                    "blue": 134,
+                    "green": 134,
+                    "red": 134
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/G_r5z4DbwAAoZOS.png",
+            "original_img_width": 1000
+          },
+          "media_key": "3_2016198452817149952"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABG/r56JSWkAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2016198560522342400",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 93.8,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 5.1,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/G_r56JSWkAAgRxI.png",
+            "original_img_width": 1000
+          },
+          "media_key": "3_2016198560522342400"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABG/r6CpibAAMKAAIAAAAAD0o7MAAA",
+          "media_id": "2016198706618630147",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 96.39,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 2.39,
+                  "rgb": {
+                    "blue": 229,
+                    "green": 229,
+                    "red": 229
+                  }
+                },
+                {
+                  "percentage": 1.65,
+                  "rgb": {
+                    "blue": 119,
+                    "green": 119,
+                    "red": 119
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/G_r6CpibAAMHR-3.png",
+            "original_img_width": 1000
+          },
+          "media_key": "3_2016198706618630147"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

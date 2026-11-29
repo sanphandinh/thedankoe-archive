@@ -1,0 +1,1619 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2036824811712942576",
+    "id": "2036824811712942576",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/tXCgwBIopZ",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 264,
+    "retweets": 870,
+    "likes": 7415,
+    "bookmarks": 15721,
+    "quotes": 266,
+    "created_at": "Wed Mar 25 15:17:32 +0000 2026",
+    "created_timestamp": 1774451852,
+    "possibly_sensitive": false,
+    "views": 4333854,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-03-25T15:17:32.000Z",
+      "modified_at": "2026-03-25T15:17:32.000Z",
+      "id": "2036821104418029568",
+      "title": "How to become so creative it feels illegal",
+      "preview_text": "These past few weeks, I’ve felt completely brain-fried.\nYou know that feeling. The one where you're thinking about nothing and everything at the same time.\nThat feeling when you try to think,",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHERAg88bcAEKAAIAAAAAD0o7MAAA",
+        "media_id": "2036823866337882113",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 66.77,
+                "rgb": {
+                  "blue": 5,
+                  "green": 5,
+                  "red": 5
+                }
+              },
+              {
+                "percentage": 14.48,
+                "rgb": {
+                  "blue": 181,
+                  "green": 179,
+                  "red": 179
+                }
+              }
+            ]
+          },
+          "original_img_height": 768,
+          "original_img_url": "https://pbs.twimg.com/media/HERAg88bcAEvbCE.jpg",
+          "original_img_width": 1920
+        },
+        "media_key": "3_2036823866337882113"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "rnnc",
+            "text": "These past few weeks, I’ve felt completely brain-fried.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9n9mi",
+            "text": "You know that feeling. The one where you're thinking about nothing and everything at the same time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "95rki",
+            "text": "That feeling when you try to think, brainstorm, or come up with a great idea, and nothing comes to mind, no matter how hard you try.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ji3l",
+            "text": "It’s more of a cognitive burnout than an emotional one. I can keep working, sure, but I don’t feel very human.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3u0r4",
+            "text": "It could be stress.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ee58",
+            "text": "It could be too much AI (I’ve been playing the vibe coding slot machine quite a bit recently).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dcb9o",
+            "text": "It could be falling out of my writing routine (which stems from shifting focus to other company problems, which leads to more stress).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 106,
+                "style": "Italic"
+              }
+            ],
+            "key": "9fhkg",
+            "text": "Great ideas and writing were a breeze for me just last month. I could sit down and write my heart out and feel like it was quality and close-to-original thinking.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bu77f",
+            "text": "The longer this went on, the more the feeling compounded.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 46,
+                "style": "Italic"
+              }
+            ],
+            "key": "a3bpu",
+            "text": "Why can’t I write? Where did all my ideas go? How can I get back?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1j3n3",
+            "text": "That’s my primary goal with this letter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ea3q",
+            "text": "I want to provide both you and me with a guide that helps us return to our most creative state, and that’s very important, as you’ll find.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a7hc5",
+            "text": "My secondary goal is to show you that, even if you don’t think you’re a “creative person,” you can enter an incredibly enjoyable state of consciousness. Similar to the flow state, but potentially more potent. You aren’t focused on breezing through a set of tasks. Instead, you’re seeing the world in a completely different way, like a dog who sees grass for the first time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "baq8n",
+            "text": "My tertiary goal is to give you a 7-day protocol. If you follow it to a T, you will go from feeling brain-fried to alive. It is very simple. You may scoff at it. But I recommend you try it, because most won't. While it's simple, it will be difficult to do, but the quality of your work will improve drastically.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1q32k",
+            "text": "Because in today’s world, your creativity is the most scarce resource.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "anunf",
+            "text": "Anyone can build anything. Anyone can think anything. Anyone can write anything. The people who will win in business, writing, art, and general quality of life, as always, will be those who can take the most creative path. The path that nobody else considered to take.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ojnr",
+            "text": "I – You don’t have ideas because there’s too much interference.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a0sfk",
+            "text": "“I’m not a creative person.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "engj5",
+            "text": "That unfortunate and often unthought-through statement makes creativity seem like it’s some sort of talent or skill.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 160,
+                "style": "Italic"
+              }
+            ],
+            "key": "5qle7",
+            "text": "In some ways, it is, but at its core, creativity is a natural way of being. It’s a state of consciousness. It’s a capacity that everyone has, but that capacity gets buried as time goes on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fpfqt",
+            "text": "How does it get buried?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 183,
+                "style": "Italic"
+              }
+            ],
+            "key": "dqrjh",
+            "text": "With anything that narrows your mind. Creativity is a very open, relaxed state where you see connections, patterns, and possibilities that aren’t immediately obvious. It’s the act of noticing the unnoticed, which is not the same as what most think creativity is: creating something from nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "12ocv",
+            "text": "In my eyes, there are Three Narrowers of the Mind:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 1,
+                "offset": 15,
+                "style": "Italic"
+              }
+            ],
+            "key": "477uh",
+            "text": "1) Conditioning is the enemy of wonder.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7drov",
+            "text": "When you think of creativity, you think of children.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dvcrm",
+            "text": "They see the world through such fresh eyes. If a child asked ChatGPT to build a teleportation device so they can take their friends to another galaxy, nobody would bat an eye, but if you did that, people would think you’re just an idiot who doesn’t understand “how the world works.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 137,
+                "style": "Italic"
+              }
+            ],
+            "key": "179ep",
+            "text": "Kids haven’t yet received the compounding negative feedback from their parents, teachers, and peers. They haven’t internalized that they have to act a certain way to fit into a broken and boring society.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "2s8gd",
+            "text": "You must go to school.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "en2k8",
+            "text": "You must do your best to get a high-paying job.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 67,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "3h536",
+            "text": "You must praise this God, and if you disobey, you’re going to hell.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9lcqn",
+            "text": "By the time most people turn 20 years old, they are the same as everyone else. Same thoughts, actions, and types of beliefs. They are going down the life path assigned to them rather than the one they chose to create.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7vp9q",
+            "text": "Creativity requires holding beliefs loosely and entertaining an idea without immediately rejecting or demonizing it (as everyone does on social media, where it drives engagement and facilitates groupthink).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 1,
+                "style": "Bold"
+              }
+            ],
+            "key": "bamq2",
+            "text": "2) Productivity as a priority is a losing game.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "90g7u",
+            "text": "When the 9-5 job became a thing during industrialization, productivity became the highest value. Everyone became a specialist who only learned how to place one piece of the puzzle, because if they understood how to solve the entire thing, they would be the entrepeneur not the employee.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1okkl",
+            "text": "Today, everyone feels like they’re falling behind (and if you’re being real, you’re never going to catch up in a game you didn’t create. Creativity is the only way out).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5f8mt",
+            "text": "You have this perpetual deadline that’s always looming.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6v72t",
+            "text": "A stressed mind only worries about survival, and you can’t see new connections when your nervous system is ruled by deadlines.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5pcvh",
+            "text": "If your life isn’t structured around optimization and efficiency (in other words if you aren’t a robot) everyone thinks you’re useless. But that’s exactly what creativity demands. Useless wandering. True boredom. Creating space for the right idea to emerge that will take you much further than the productivity bros stuck in the same race as everyone else.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "94t71",
+            "text": "People who schedule every hour don’t stumble onto anything",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ebi5",
+            "text": "The priorities themselves interfere with the conditions creative thought needs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "jr44",
+            "text": "3) Infinite input and zero processing time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5t7es",
+            "text": "Your metabolism can only go so fast.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e7fgs",
+            "text": "It’s obvious that if you eat too much food, you start to feel slow and look slow.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2b29n",
+            "text": "Yes, you get fat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2a5vu",
+            "text": "But most people don’t realize this applies to the mind as well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2jp3g",
+            "text": "They feel as if they don’t consume 10 podcasts a week, they won’t be able to “keep up,” even though the opposite is true. Their mental metabolism doesn’t have time to digest the information.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "102b1",
+            "text": "There’s a time for curated information that helps spark more ideas, but if it isn’t kept under tight control, it gets dangerous very quickly.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "67nua",
+            "text": "Creativity is rarely an input problem, but then again, you can only cook with what’s in the fridge. The problem is that most people’s fridges are overflowing with ice cream and soda pop.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 26,
+                "offset": 542
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 194,
+                "style": "Italic"
+              }
+            ],
+            "key": "b484n",
+            "text": "Oh, by the way, we’re doing another challenge starting in exactly 2 weeks.\n\nIt's called: Build a 2-Hour Content System In 14 Days.\n\n(It also comes with 14 prompts, one for each day, and no they don’t write content for you. We aren’t that desparate yet.)\n\nIt’s an intensive challenge that gets your creative juices flowing. By the end you’ll have your unique voice, a batch of non-slop social posts, one polished newsletter/article (if you've ever wanted to write X articles) you’re proud of, and a skill that AI won’t replace any time soon.\n\nJoin here to get in early.\n\nEarly bird pricing ends in 3 days.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fv3t1",
+            "text": "II – You’re not bored, you’re overstimulated.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 16,
+                "style": "Italic"
+              }
+            ],
+            "key": "dahkc",
+            "text": "“Dan, I’m bored all the time and I’m not creative.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "det5s",
+            "text": "Being chronically overstimulated and overcaffeinated is not boredom. You’re so fried that you’ve gone all the way off the other end and associate that with boredom because you’re so used to euphoria that it’s become boring. You quite literally can’t go any further, you must come back the other way.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "al4pp",
+            "text": "True boredom (after your withdrawal period) does a few things.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 41,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "468cs",
+            "text": "1) Boredom provides a gateway to novelty.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 56,
+                "style": "Italic"
+              }
+            ],
+            "key": "7me2k",
+            "text": "Carl Jung, OG psychologist, harped on the importance of shadow work – confronting the uncomfortable aspects of ourselves we typically avoid.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a1bij",
+            "text": "Sitting with boredom does just this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fm3el",
+            "text": "It activates breakthrough insights when the rational mind stops trying to solve everything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4i24",
+            "text": "It reveals our authentic desires beneath external conditioning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "26u20",
+            "text": "It sets the scene for 3 flow triggers, making you more likely to enter a season of intense learning and building:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "csjko",
+            "text": "Deep embodiment – being present with discomfort",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3aid7",
+            "text": "Novelty – boredom forces you to seek new, healthier stimulation",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3un4d",
+            "text": "Unpredictability – not knowing what will emerge from the void",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "22esb",
+            "text": "If you don’t know what to do in your life, maybe you should do nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 60,
+                "style": "Italic"
+              }
+            ],
+            "key": "9006q",
+            "text": "Not the default nothing that everyone falls into, but truly nothing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 61,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "aeh8e",
+            "text": "2) The brain will upregulate dopamine receptors when deprived.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "etaug",
+            "text": "Hedonic adaptation is your psychological thermostat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "21ma7",
+            "text": "No matter how high or low the temperature goes, it always tries to return to the set point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "35im1",
+            "text": "This creates what psychologists call the “hedonic treadmill.” You’re always running toward the next source of pleasure, but the satisfaction never lasts. Each experience becomes your new normal, requiring more intense stimulation to achieve the same emotional high.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9es8n",
+            "text": "But when you deprive yourself of pleasure, the opposite happens. A hedonic treadmill reversal.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 102,
+                "style": "Italic"
+              }
+            ],
+            "key": "7ld3s",
+            "text": "Slowly, then rapidly, simple pleasures become enjoyable again. You experience what Buddhists call the beginner’s mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "qusl",
+            "text": "You notice the detail in the sky when you’re on a walk outside. You notice the hint of rosemary in the well-cooked meal. Life becomes electric, as it should be.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "86i0r",
+            "text": "3) You don’t need motivation, you need clarity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3gqdk",
+            "text": "All of humanity’s problems stem from man’s inability to sit quietly in a room alone.\n\n– Naval Ravikant",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 38,
+                "offset": 48,
+                "style": "Italic"
+              }
+            ],
+            "key": "b2kcq",
+            "text": "Boredom creates space for sensemaking. That is, processing and integrating experience. The digestion that most people don’t realize as important.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9a2eo",
+            "text": "In the Information Age, modern technology creates a “context collapse.” Our brain is only capable of processing around 50 bits of information per second through our conscious attention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "k7ae",
+            "text": "When you deprive yourself to the point of boredom, you’re almost forced to confront all of the problems that you’ve suppressed over the years.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dnehl",
+            "text": "You need to sit and notice what happens in your mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cbpfs",
+            "text": "It will be painful, but if you sit with it long enough, you’ll receive a burst of clarity that launches you into a new phase of life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d5ces",
+            "text": "Through chaos, or a change in perspective of chaos, order emerges.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d5bmk",
+            "text": "III – The 7-day protocol to slow the fuck down (how to feel alive again)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bdfff",
+            "text": "Alright you get it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7gbn",
+            "text": "Creativity is an incredible thing, and you should probably prioritize it more.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3m6p7",
+            "text": "But how?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 21,
+                "style": "Italic"
+              },
+              {
+                "length": 6,
+                "offset": 97,
+                "style": "Italic"
+              }
+            ],
+            "key": "6o1i0",
+            "text": "Well, we look at the problem (being overstimulated, overcommited, mentally bloated) and design a system that results in the alleviation of those things. That’s what you do when something isn’t going well, but when you’re stuck in this narrow-minded state, it’s hard to first identify what your problem is, and even harder to change your behavior. That’s why a letter like this can be helpful. It shines a light of awareness (you can’t ask ChatGPT what you don’t think to ask).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5682f",
+            "text": "Now, we don’t need a full “dopamine detox” here, but we do need to commit.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2msc3",
+            "text": "As I said, this is very simple.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7123e",
+            "text": "That will cause people to think they're above it and not try it. I highly discourage that way of thinking. That's one reason you aren't very creative.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 30,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4p8oq",
+            "text": "Day 1-2: Reduce The Input Fast",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f7k5d",
+            "text": "This is the equivalent of doing intermittent fasting, but for the mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ekm39",
+            "text": "All of this is important, it’s okay if it doesn’t feel right.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 41,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 6,
+                "offset": 182,
+                "style": "Italic"
+              },
+              {
+                "length": 4,
+                "offset": 223,
+                "style": "Italic"
+              }
+            ],
+            "key": "bkh35",
+            "text": "Impose strict timeblocks on your workday. If you can, limit work to 4 hours a day for this week. If you can’t, that’s fine. Set an alarm that marks the end. When it goes off, you’re done. No “one last task.” Your job is to not think about work or productivity when you’re not working. You’re practicing the skill of letting something feel unfinished without anxiety.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 9,
+                "offset": 243,
+                "style": "Italic"
+              }
+            ],
+            "key": "f8c3k",
+            "text": "Cut out your primary input source. Like the junk food in the cabinet at night, pick the one source you reach for the most mindlessly. This could be the podcast on the commute, the scroll before bed, or the news in the morning. Replace it with nothing. Sit in silence. Listen for an idea.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9ogg9",
+            "text": "Go on a walk. Not because it will do anything magical, but because ideas are caught in motion. No headphones. Hell, even leave your phone at home. This walk won’t do much for you since it may be your first time, but trust the process.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b18uv",
+            "text": "That’s it. Three simple changes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4nn5",
+            "text": "Psychologically, removing constant input allows your brain’s default mode network (the brain’s “wandering” system) to fire. This is the network responsible for random insight, self-reflection, and imagining the future.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3snp6",
+            "text": "It cannot be active while you’re consuming.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 36,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "flggl",
+            "text": "Day 3-4: Digest What’s Already There",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "jn6j",
+            "text": "Now that you’ve created space, things will start surfacing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ouic",
+            "text": "Unfinished thoughts, suppressed feelings, random connections, and ideas you forgot existed. Your mind finally has time to break down what it’s been collecting but doing nothing with.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "gfqm",
+            "text": "During this phase (and while maintaining what you did in days 1 and 2), we’re going to practice noticing deeper layers of reality.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "89fru",
+            "text": "Read one chapter of a book slowly. You aren’t trying to finish it or learn something, but simply trying to notice when a sentence makes you stop and think. When it does, put the book down. Sit with why that line hit you. In my eyes, this is the best way to read. Don’t try to quickly finish a book, just get what you need and put it down. That one idea will impact you more than the entire book.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cid3b",
+            "text": "Sit with nothing for 10 minutes. You can call it meditation, sure, but I don’t want you to use a meditation app or any guided breathing technique. Just sit somewhere and let your mind do whatever it wants. It will be chaotic at first, but that’s the digestion happening. Don’t do anything with it. Just sit.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 4,
+                "offset": 99,
+                "style": "Italic"
+              }
+            ],
+            "key": "82u9s",
+            "text": "Keep going on a walk. Same rules, no headphones or any stimulation. But this time, try to actually see things. You’ve passed by these things a hundred times, but have you noticed the detail in the sidewalk, the structure of the tree’s branches, or the vastness of the sky? I bet you didn’t even look up the last walk.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cv6h5",
+            "text": "What we’re trying to do is release your grip on your subconscious (the thing responsible for working in the background and surfacing “aha” moments). Stepping away from task-oriented work is the best way to do this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 138,
+                "style": "Italic"
+              }
+            ],
+            "key": "efv4d",
+            "text": "And if those moments of insight lead to an idea that allows you to do better, higher-leverage work, then are you not getting more done by not working?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 40,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9s2qv",
+            "text": "Day 5-6: Become Interested In Life Again",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8t47t",
+            "text": "Something I think about often:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 100,
+                "style": "Italic"
+              }
+            ],
+            "key": "ehm54",
+            "text": "When people say they “don’t find anything interesting,” I wonder if they’ve actually looked around. Everything is interesting.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d99m1",
+            "text": "Your mind is just so occupied with meaningless shit that you don’t notice it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ejsj",
+            "text": "By now, your mental fog should be lifting. You feel a bit sharper, colors are more vivid, conversations are more interesting, and small things feel meaningful again. You walk outside and finally just enjoy a breath of fresh air again.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "av7oq",
+            "text": "Trust that ideas will come back. Resist the urge to take notes on everything. If it’s important, it will find its way to you. When you have an interesting thought, let it play out. Stay in that stream of consciousness. Don’t reach for your phone. In a world where people don’t trust their own minds, learn to trust yours.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 5,
+                "offset": 9,
+                "style": "Italic"
+              }
+            ],
+            "key": "4lj4v",
+            "text": "Have one real conversation. No “catching up” for 5 minutes before your next meeting. No “networking” to form a business connection. We’re trying not to perform here. Listen to other people’s perspectives and attempt to be as present as possible. Your brain may just light up.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7f8bj",
+            "text": "Extend the walk. You might find that you don’t want to stop.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4jhd5",
+            "text": "During this phase, your dopamine receptors are resensitizing. You start doing something because it’s inherently interesting, which is a massive predictor for creative output, and leads perfectly into day 7.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 33,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b8hll",
+            "text": "Day 7: Create With What’s Emerged",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "vrdi",
+            "text": "Most people try to create from a state of depletion and then wonder why everything feels forced.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "emh9p",
+            "text": "I know this feeling well. I’ve written a newsletter almost every week for the past 5 years. But this last month, I couldn’t find what to write about. It felt forced. I’d fallen out of the creative way of life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6vuub",
+            "text": "Now that we’ve spent six days making space, processing, and letting connections form, you can create from abundance rather than obligation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "874qi",
+            "text": "Make something with no plan. Write, draw, record a 20-minute voice note, or cook without a recipe. The only rule is no rules. No strategic thinking or trying to find the perfect angle. Start a thread and follow it.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "523in",
+            "text": "Don’t share it. I know this is antithetical to what I preach, but we need to remember what it’s like to not have silent opinions influencing your direction. Notice how it feels to have made something that’s yours.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2aa0g",
+            "text": "After at least 24 hours, if you want to return to it and post it somewhere, be my guest.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 35,
+                "offset": 53
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "109qs",
+            "text": "If you don’t know what to post or create, again, the writing / content system challenge starts soon.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4vrum",
+            "text": "What we are doing here is separating generative thinking (producing novel ideas) from evaluative thinking (judging and editing them). It’s typical for people to try to do both at the same time, but by doing so, you suppress the generative’s potential.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "csbm2",
+            "text": "IV – To be creative, you need something to create.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5b2g1",
+            "text": "Remember spelling tests in grade school?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7m7vf",
+            "text": "Whenever I learned a new word, I would start to hear that word everywhere.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aopbo",
+            "text": "The same happens when I see a car I’ve never seen before. I see it once, then I see it everywhere.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5t477",
+            "text": "The same happened when exposed to certain business opportunities. I didn’t even know they existed, because I was made to believe that a 9-5 was the end-all be-all, and once I started exploring, I noticed them everywhere.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6a9ng",
+            "text": "This is the single most important catalyst for creativity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dl5to",
+            "text": "It's the reticular activating system in our brains.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5bjfl",
+            "text": "It filters the millions of inputs we receive and surfaces the ones that match what you've unconsciously internalized as \"this matters.\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ae63q",
+            "text": "You need a meaningful project to work on. You need a problem to solve. You need a business to build. You need to create. An essay, a design, whatever.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 32,
+                "style": "Italic"
+              }
+            ],
+            "key": "4kl82",
+            "text": "You’re creating a lens by which you reprogram your mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "71u4",
+            "text": "Because if you are the culmination of the ideas you’ve accepted into your head, and the ideas you accept are based on what you deem important, and the only things that were important to you were the school, job, and retirement that industrial culture permeated into your parents, teachers, and peers, then the primary way to pursue a rare life is to simply question and choose what is important to you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8g9k4",
+            "text": "When you have something important - a project, design, product - even a conversation you overhear on the street becomes creative fuel. You read a book and a sentence pops out at you, but when another person reads it, they don’t get the same effect.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "evebv",
+            "text": "Without a project, your mind is a boat drifting in open water.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d0ges",
+            "text": "The 7 day protocol we went through calmed the storm, but even with a calm sea, if you don’t have a direction you’re just floating. It’s nice, but at some point you’ll want to do something.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "94nki",
+            "text": "So what makes a good frame?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "50jrp",
+            "text": "What makes a project worth creating?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3b81j",
+            "text": "It has to be something unsolved for you. It doesn’t have to be completely original or novel, but it must be a challenge. There must be something you don’t know the answer to yet, which allows your subconscious to become a magnet for relevant and useful ideas.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4go40",
+            "text": "It has to matter to you. Your pattern recognition is powered by emotional investment. A project you chose because it “looks good on paper” - like a high paying degree that you don’t actually care about - won’t activate the same radar as the one that genuinely keeps you up at night.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "73ult",
+            "text": "It has to be shareable. In other words, it has to take some form. It has to exist in reality. It can be words, visuals, code, a conversation, a business, or a meal. You have to take the abstract thoughts in your head, ground them in reality, and test their worth. We aren’t just imagining things we can’t do here.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "p1ci",
+            "text": "That begs the final question...",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4206j",
+            "text": "How do you find this meaningful project?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7np5q",
+            "text": "Well, it takes a bit of floundering, which is unpleasant, but it helps if you flip the problem on it’s head.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 34,
+                "style": "Italic"
+              }
+            ],
+            "key": "d98fh",
+            "text": "You think deeply about all of the meaningless projects, tasks, and activities you currently tolerate to fill your time, because if you aren’t engaged in something meaningful, where do you think your life will end up?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 49,
+                "style": "Italic"
+              }
+            ],
+            "key": "37fe9",
+            "text": "If you cultivate this deep awareness of what you don’t want in life, that starts to create your frame. You start to see it everywhere. And once you see it, it’s much easier to start moving in the opposite direction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d6c3m",
+            "text": "– Dan",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "url": "https://stan.store/thedankoe/p/build-a-2hour-content-ecosystem-in-30-days"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://stan.store/thedankoe/p/build-a-2hour-content-ecosystem-in-30-days"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          }
+        ]
+      },
+      "media_entities": []
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

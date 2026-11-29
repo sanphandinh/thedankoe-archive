@@ -1,0 +1,22 @@
+{
+  "created_at": "2011-02-23T14:25:39.000Z",
+  "description": "if you\u2019re a creator, you should probably be using @edendotso",
+  "id": "256523056",
+  "location": "the goods:",
+  "name": "DAN KOE",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 1099222,
+    "following_count": 960,
+    "like_count": 82106,
+    "listed_count": 7705,
+    "media_count": 1288,
+    "tweet_count": 30391
+  },
+  "url": "https://t.co/t9rHIYvRYk",
+  "username": "thedankoe",
+  "verified": true,
+  "verified_type": "blue",
+  "fetched_at": "2026-11-29T08:04:00Z"
+}

@@ -1,0 +1,2040 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2081415714636996844",
+    "id": "2081415714636996844",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/OPGS7HUKaG",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 224,
+    "retweets": 3479,
+    "likes": 23423,
+    "bookmarks": 59752,
+    "quotes": 274,
+    "created_at": "Sun Jul 26 16:25:51 +0000 2026",
+    "created_timestamp": 1785083151,
+    "possibly_sensitive": false,
+    "views": 13772124,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-07-26T16:25:51.000Z",
+      "modified_at": "2026-07-26T16:25:51.000Z",
+      "id": "2081403718071971840",
+      "title": "How to remember everything you read (stop trying)",
+      "preview_text": "If you need to remember it, it’s not important. If it’s important, you will remember it.\nFor some reason, it’s become an obsession to remember everything you read. There are hundreds of videos about",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHOKrxbfa0AAKAAIAAAAAD0o7MAAA",
+        "media_id": "2081414843480068096",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 85.19,
+                "rgb": {
+                  "blue": 47,
+                  "green": 47,
+                  "red": 47
+                }
+              },
+              {
+                "percentage": 11.96,
+                "rgb": {
+                  "blue": 113,
+                  "green": 113,
+                  "red": 113
+                }
+              },
+              {
+                "percentage": 4.79,
+                "rgb": {
+                  "blue": 197,
+                  "green": 196,
+                  "red": 196
+                }
+              }
+            ]
+          },
+          "original_img_height": 768,
+          "original_img_url": "https://pbs.twimg.com/media/HOKrxbfa0AAEcdH.jpg",
+          "original_img_width": 1920
+        },
+        "media_key": "3_2081414843480068096"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "39sgc",
+            "text": "If you need to remember it, it’s not important. If it’s important, you will remember it.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e9ooi",
+            "text": "For some reason, it’s become an obsession to remember everything you read. There are hundreds of videos about it with millions of views.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5587k",
+            "text": "People feel like if they don’t retain the knowledge from what they read, they're a failure, or they wasted your time, when that’s not the point of reading at all. ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7v02e",
+            "text": "Why would you want to memorize every word of a book in the first place?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6fumn",
+            "text": "I know why.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1tfn8",
+            "text": "You want to sound smart.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "88r96",
+            "text": "It’s an unconscious status symbol for you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 121,
+                "style": "Italic"
+              }
+            ],
+            "key": "4cl57",
+            "text": "You want to impress others with your articulation and intelligence, but you don’t realize that sounding smart comes from understanding, not memorization, and understanding requires a much different approach to learning. It also doesn’t help that schools tested you on your ability to memorize. You studied for hours just so you could pencil in the right answer. That’s not how life works.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6vclj",
+            "text": "I get it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7rcg5",
+            "text": "You want to acquire knowledge so that you can make better decisions and work yourself into a more advantageous life situation with more money and power so you don't have to worry about your day-to-day survival. Everyone wants that, but memorizing facts is the least effective way to get there.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ahrvl",
+            "text": "That’s what we’ll talk about first - how to acquire knowledge in a way that actually sticks, so you can create a better future for yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1b31i",
+            "text": "Then, we’ll talk about why your note-taking system, bookmarks, and even your precious “second brain” (the sex doll for mental masturbators) are largely useless.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dss2p",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cncf9",
+            "text": "Skip to the rest of the article if you're allergic to self-promotion:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "46j6b",
+            "text": "Speaking of second brain, we just added Library, Reader, and Highlights to Eden. Now, not only can you research creators’ top content and find your next viral topic (and schedule posts to be published), but you can build an interconnected library of posts, links, and ideas that Eden organizes for you - and allows you to search based on meaning rather than just keywords.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "vktd",
+            "text": "And, you can save any Substack article, X article, or YouTube video, read the transcript, and highlight so you never lose an idea.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80cvd",
+            "text": "We haven't fully started blasting Eden in public yet, but our users have been vocal about how much of a game-changer it is for creatives and creators.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 64,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "23caj",
+            "text": "Get 4 months and the Creator Bootcamp free (normally $499) here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "653a6",
+            "text": "How to actually learn anything fast",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "72eq2",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2o84r",
+            "text": "Most people have no idea how to learn.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7t4k1",
+            "text": "Because most people have no idea what the learning process is.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 48,
+                "style": "Italic"
+              }
+            ],
+            "key": "3go7a",
+            "text": "The reason most learning fails is that there is no negative feedback loop.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "essp4",
+            "text": "Think of it like this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 22,
+                "style": "Italic"
+              },
+              {
+                "length": 7,
+                "offset": 243,
+                "style": "Italic"
+              }
+            ],
+            "key": "56bd0",
+            "text": "If you don’t have the goal of getting in shape (and I’m talking a deep intrinsically generated goal not a superficial goal you’re pursuing to fit in, like a new years resolution) then a night of heavy drinking and partying won’t register as a problem (negative feedback), because it doesn’t impact your non-existent goal of performing on your morning run or gym session the next day. You can go to work just fine with a hangover because you don’t give a shit about how well you do at your job.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8cteg",
+            "text": "Learning is a cybernetic process.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 88,
+                "style": "Italic"
+              }
+            ],
+            "key": "fcc67",
+            "text": "Cybernetics sounds like something relating to cyborgs, but it stems from the Greek word kybernētēs, meaning steersman or helmsman. The person who steers the ship.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 124,
+                "style": "Italic"
+              },
+              {
+                "length": 15,
+                "offset": 307,
+                "style": "Italic"
+              }
+            ],
+            "key": "28mm1",
+            "text": "The word “cybernetics” was chosen because the helmsman is the perfect image of a feedback system. The helmsman doesn’t just point the ship in a direction once, he constantly reads the current state (wind, waves, heading), compares it against the intended course, and adjusts. In other words, the process of trial and error, and so few people have the direction that allows them to notice errors in their life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fablo",
+            "text": "Cybernetics illustrates the properties of intelligent systems.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9h9r6",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 27,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ckj6a",
+            "text": "Reference signal (the goal) – The system holds a target state.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fjpvk",
+            "text": "Sensor (perception) – The system reads its current state.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ag0nu",
+            "text": "Comparator (the gap) – The system computes the difference between target and current state. The difference is the error signal.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2f3u6",
+            "text": "Actuator (behavior) – The system acts to reduce the error.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8vf9r",
+            "text": "Like how a thermostat turns on the heat when it gets too cold, or how your pancreas releases insulin when blood sugar rises.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5udvm",
+            "text": "That exposes the issue nicely.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 59,
+                "style": "Italic"
+              },
+              {
+                "length": 41,
+                "offset": 185,
+                "style": "Italic"
+              },
+              {
+                "length": 5,
+                "offset": 212,
+                "style": "Bold"
+              }
+            ],
+            "key": "b90sg",
+            "text": "When most people try to learn something new, they focus on content. They hoard material and try to absorb it with spaced repetition, flashcards, courses, and learning the fundamentals. They assume learning is an input process.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "mbh1",
+            "text": "In reality, learning is an output process, because output demands input.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "biuc0",
+            "text": "A goal creates the error signal.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ojoa",
+            "text": "The error signal creates the filter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bfmuu",
+            "text": "The filter creates relevance (most people fill their mind with noise and things they will never use).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c3am6",
+            "text": "The relevance creates retention.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "j61d",
+            "text": "A person who has been conditioned their entire life to have the nearly unconscious goal of going to school and getting a job will naturally learn and behave in that direction. The destiny they were assigned will inevitably come true.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1s8h2",
+            "text": "The person who is deeply conditioned to go down the default path will not even notice money-making opportunities outside of a job, because their brain is filtering it out. The big life goals they were assigned at birth dictate their behavior and learning. They are a puppet of someone else’s ideals. They are not in control of their life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 118,
+                "offset": 49,
+                "style": "Bold"
+              }
+            ],
+            "key": "40t4t",
+            "text": "But if you consciously create your own frame, by knowing exactly what you don’t want out of life and comparing it to an evolving vision of what you do want out of life, you are only then able to sense when you are off track, notice the error, correct the direction you are heading, and learn as a byproduct.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aa9ub",
+            "text": "Makes sense, but what do you actually do?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 38,
+                "offset": 9,
+                "style": "Bold"
+              }
+            ],
+            "key": "1tf4h",
+            "text": "Step 1) Become obsessed with a meaningful goal.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7v76a",
+            "text": "The way you become obsessed is to look at your current actions and realize where your life will end up if you don’t change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "90rkm",
+            "text": "For most people, that outcome is not pretty.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ems32",
+            "text": "Sit with that image, let it fill you with potent emotion, and redirect that emotional energy toward a better direction for your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 240,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "8tdli",
+            "text": "Only then can you actually align the goals you pursue with the aim of your future. Only then does a useful learning process start, the opposite of schooling, where your learning is determined by the direction and goals society sets for you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ahbcg",
+            "text": "Being extreme changes your brain and enhances neuroplasticity. In my eyes, you’re better off making an extreme change than making a lot of small changes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 1,
+                "offset": 15,
+                "style": "Italic"
+              }
+            ],
+            "key": "c12rm",
+            "text": "Burn the boats. Change your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1h94o",
+            "text": "2) Don’t start learning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "97ka2",
+            "text": "The life you want lies at the end of a series of meaningful projects.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 127,
+                "offset": 238,
+                "style": "Italic"
+              }
+            ],
+            "key": "8vkvu",
+            "text": "Your mind is to be treated as a project. As is your body, relationships, and financial situation. A project is simply a structured set of goals and milestones. A project creates a frame for your learning (by filtering unimportant noise). Anything that does not directly move the project forward is not worth learning (right now), because you won’t retain it anyway.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5mhgo",
+            "text": "In other words, when you want to learn something new, don’t start learning, take the first step toward the goal instead.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 3,
+                "style": "Bold"
+              }
+            ],
+            "key": "d2n7b",
+            "text": "3) Seek specific knowledge.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4q1e0",
+            "text": "I ultimately think that everyone should be figuring out what it is that they uniquely do best—that aligns with who they are fundamentally, and that gives them authenticity, that brings them specific knowledge, that gives them competitive advantage, that makes them irreplaceable. And they should just lean into that. And sometimes you don’t know what that is until you do it.\n\n– Naval",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ddjkg",
+            "text": "Schools teach general knowledge, or knowledge required to do a job.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "86d1k",
+            "text": "They do not teach how to navigate your own path. They narrow you into one area of study, which by nature does not prepare you to direct your own work through the path of entrepreneurship - or simply doing what you want to do.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 132,
+                "style": "Italic"
+              }
+            ],
+            "key": "apqlr",
+            "text": "Self-education is the process of learning what’s necessary to achieve self-generated goals. Again, no hoarding general knowledge to feel like you’re learning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d7fb6",
+            "text": "As an example, let’s say I want to learn After Effects - the animation software.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d65la",
+            "text": "It would be stupid to go and watch a bunch of general After Effects tutorials and learn every little thing about the software.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "862d9",
+            "text": "Instead, you need a vision for the project you want to build.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8t16n",
+            "text": "You start the project with the knowledge you have, and if you don’t have knowledge, then you find a specific tutorial that is as similar to the project you want to create as it can be.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4gvl9",
+            "text": "Now, since you have a filter (what you want to create), most of the tutorial will be useless, but you will find one little technique that allows you to at least start the project.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7c1nf",
+            "text": "You apply that and then repeat until you’ve stacked so many techniques that when you go to create your next project, then the next, it becomes easier and easier.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4u7nl",
+            "text": "Same with learning the guitar or an instrument.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9jstf",
+            "text": "You don’t go and study music theory.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 4,
+                "style": "Italic"
+              }
+            ],
+            "key": "bagtv",
+            "text": "You choose a song you want to play.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp1bs",
+            "text": "Then you learn the first chord of the song. Then the second. Then the third. And eventually you learn to tune it a specific way, and you pick up little hacks that allow you to play better.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 65,
+                "style": "Italic"
+              }
+            ],
+            "key": "2d76e",
+            "text": "After learning a few songs, you feel as if you could then create your own simple song.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7qvmp",
+            "text": "That is how you learn.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5d8tf",
+            "text": "The Second Subconscious (Delete Your Note-Taking System)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "642c1",
+            "text": "I’ve tried all the systems before, and I loved them. I started with Roam Research, and it completely changed how I write. I built a knowledge base of potent ideas, and pulled from those every time I sat down to put words on a screen.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "blei6",
+            "text": "A few years ago, I even built Kortex, which wasn’t meant to be second-brain software, but that’s what it ended up being before it inevitably failed. Well, it didn’t really fail, but it painfully evolved into Eden, which has become the best tool on the market to find what’s trending on social media (for creators), and capture ideas from anywhere (for creatives).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3umct",
+            "text": "So, I’m not here to say that second brains are useless.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 23,
+                "style": "Italic"
+              }
+            ],
+            "key": "f6uer",
+            "text": "I simply think they’re misused.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "sart",
+            "text": "You bookmark and take notes just for them to never be seen again. You quite literally wasted your time thinking you were learning when you could have been actually learning, as we discussed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 91,
+                "style": "Italic"
+              }
+            ],
+            "key": "7maou",
+            "text": "In the past, people didn’t have a popularized “second brain” that markets well. They had a commonplace book.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "16ojr",
+            "text": "Marcus Aurelius’ book, Meditations, is essentially a private commonplace book with notes to himself and digested philosophy. It was never meant to be published.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "79jul",
+            "text": "Leonardo da Vinci filled thousands of notebook pages with sketches, observations, questions, and borrowed ideas.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5k7b7",
+            "text": "Mark Twain, H.P. Lovecraft, Thomas Jefferson, Ronald Reagan, Montaigne, Rick Rubin, and many more each had some variation of this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fvi9b",
+            "text": "But there is one major difference between the everyday second brain stan and them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 31,
+                "style": "Italic"
+              }
+            ],
+            "key": "atikh",
+            "text": "Their collection of ideas were fuel for their creations.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7cqvn",
+            "text": "Their inventions, writing, and music would not be what they are today, and I would go as far as saying you wouldn’t even know who those famous people are if they didn’t have some variation of a commonplace book.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2i2mf",
+            "text": "When you create something, your subconscious spits out relevant ideas that contribute to the quality of the creation, but it’s still limited in processing power, and sometimes it decides to not help you at all, leaving you in a creative rut.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2oir3",
+            "text": "A metaphor that Seneca used was to gather pollen from many flowers, then digest it into your own honey.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8evsm",
+            "text": "In modern terms, steal like an artist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8rq6s",
+            "text": "This is the antidote to writers block. You don’t have ideas for your writing, content, or videos because you don’t have a repository of ideas to pull from. Every single thing I’ve written in this letter is from articles, videos, social posts, random ideas, and highlights I’ve saved before.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cb7fj",
+            "text": "I think you get it, but how do we actually build this?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "19kqf",
+            "text": "How do we create a digital commonplace book, or second subconscious, that we can build throughout our lives that doesn’t turn into a cluttered note-taking app where your ideas go to die?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 63,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "vc0h",
+            "text": "Step 1) Choose The Right Software, Or Create Your Own AI System",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b4v99",
+            "text": "Don’t get breathless about how “smart” AI is. It’s dumber than a sack of wet hammers.\n\nLeverage, instead, its ability to do rapid input and output for simple tasks on large datasets.\n\n– Devon Eriksen",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "et4ec",
+            "text": "Most note-taking and “second brain” software still require manual upkeep.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a0f2l",
+            "text": "Some of them have an AI chat tacked on, which is absolutely useful, but they’re missing the most useful application of them all: making it so your ideas don’t disappear into the void - because your creative work depends on your ability to resurface them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ahk51",
+            "text": "You have 2 options here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 80,
+                "style": "Italic"
+              }
+            ],
+            "key": "ajd4o",
+            "text": "Our goal is to have somewhere to drop ideas and easily be able to resurface the right ones for our project.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "be45j",
+            "text": "Option 1 - Use a combination like Claude Code + Obsidian to store your knowledge in one place and retrieve ideas with AI",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1f5li",
+            "text": "Option 2 - Use a software like MyMind or Eden, which auto-tags, categorizes, and embeds your knowledge in “meaning space” so it can connect seemingly unrelated ideas to birth novel insights",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9fdi4",
+            "text": "There are plenty of tutorials on the internet for option 1. It’s very popular right now because people swapped their precious collection of Notion templates for a collection of Claude skills (a fad that will fade as they all do), but here’s the 80/20 of how to do it yourself:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2pktc",
+            "text": "Download Obsidian and Claude",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "i7rg",
+            "text": "Open Claude Code or Claude Cowork and select your Obsidian vault folder on your computer as the folder you’re working in",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ej4t5",
+            "text": "Create a “save an idea” skill - ask claude to create a skill that creates a note in an inbox folder with a clear title",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5q9uk",
+            "text": "Create a “process my inbox” skill - ask claude to create a skill that goes through your inbox folder, add tags, move it to the right folder, and add backlinks to other related notes within the vault",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1djsa",
+            "text": "Ask Claude to help you define your taxonomy so it knows what tags/categories to use",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ma9p",
+            "text": "That allows you to capture ideas, notes, and knowledge into a time-tested note-taking tool.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b87qi",
+            "text": "Then, you can ask Claude at anytime to “Search my vault for everything related to [idea I’m writing about].”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e8ecs",
+            "text": "That works for finding most ideas, but good writing and creative work come from novel connections, not keyword search or the AI brainstorming synonyms to find related matches.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "35ils",
+            "text": "If you don’t want to do all of that manually, then you can use a software like MyMind, which allows you to save any link or idea to one big and searchable library.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eog38",
+            "text": "Eden does the same thing (you can capture anything fast into your library), but takes it a step further. When you save a link, like a Substack article or YouTube video, it transcribes it, and allows you to highlight it. Plus, you can integrate with Kindle to pull all previous highlights in - which are potent creative fuel.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "at1o1",
+            "text": "The way MyMind and Eden differ from Obsidian and Claude is that everything you add to your library is automatically tagged, categorized, and embedded. So you can do the same search that Claude allows you to do, without wasting precious AI usage (Eden also has an MCP if you do want to build and access your knowledge base with Claude.) Plus, if you’re a writer or creator, Eden has an outlier search feed where you can find what social posts are performing in your niche and save them straight to your library.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 106,
+                "style": "Italic"
+              }
+            ],
+            "key": "88gmi",
+            "text": "I am not entirely sure if MyMind does this, but with Eden, it also differs in that it can search based on meaning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "12jbc",
+            "text": "Obsidian can show you “what’s related,” Eden can show you “what’s nearby” because each idea is embedded with ~1500 numbers that act as GPS coordinates for an idea. They can be found even if they share zero of the same words. This is what allows you to just drop an idea in and forget about it, because you know you will find it exactly when you need it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3ef7d",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "71rdv",
+            "text": "It can pull up novel connections without re-searching through your entire knowledge base every time, costing hundreds of thousands of AI tokens.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "68j5h",
+            "text": "You probably don’t want to maintain a vector database, an embedding API, indexing scripts, re-embedding when notes change, keeping the index in sync when files are renamed or deleted, and caching so you don’t re-pay for unchanged content.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 28,
+                "offset": 150
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dmpc",
+            "text": "All of the tools do this for free, but if you want a true “second subconscious” that you can research while writing, creating, or building projects - Eden may be worth trying out.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 61,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "447pp",
+            "text": "Step 2) Capture The Ideas That Best Represent Your Ideal Mind",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "23ec8",
+            "text": "Now that you have a place to drop ideas without worrying about organization (because you only organize things if you want to find them later, which we just solved), you don’t just dump everything in their.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 61,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "26l5f",
+            "text": "When AI can create anything, curation matters more than ever.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27e3s",
+            "text": "You need a curated space for ideas that spark inspiration. The opposite of an endless fire hose of noise we call a social media feed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "325go",
+            "text": "As a writer, creator, or someone trying to do independent work (meaning you need to build an audience by attracting them to the ideas you put out), people don’t follow you for your content anymore.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5l8b2",
+            "text": "There’s Google, AI, and plenty of information that can be found at the click of a button.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9lt81",
+            "text": "They follow you for your point of view. Your opinion. Your interpretation. Your personality. Your story. And all of those things are downstream of the ideas that compose your worldview. The ideas you use to make sense of the world.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "56dpd",
+            "text": "As an example, when I get into a conversation about the nature of reality, my mind jumps to ideas about history, integral theory, spiral dynamics, and more - because I’ve deemed these the most useful lens from which I can view that conversation from. It makes the most sense out of the other ideas I’ve heard that tend to fall flat.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8v1ab",
+            "text": "Those are the ideas you capture.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3cl4g",
+            "text": "You curate a large set of knowledge that would best represent your ideal mind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f93l8",
+            "text": "Because that’s what your fancy note-taking system was meant to be, right?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77p1i",
+            "text": "You just never got around to solidifying those ideas as a part of yourself, usually through the act of thinking, writing, and sharing in public so that you can receive feedback from the market and let the best ideas win.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "51ck9",
+            "text": "How do you do this?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dqtqi",
+            "text": "You read more books. You let your curiosity guide you. You reject doomscrolling and embrace curated lists of authors and thinkers who are dedicated to producing good ideas. You make time for “research,” because as a writer or creator, that’s 80% of your job.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8pbj",
+            "text": "The rest of your job is just synthesizing that “research” into something that’s beneficial to other people.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 57,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fk24k",
+            "text": "Step 3) Build Your Ideal Mind Through The Act Of Creation",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ttk5",
+            "text": "Let’s close the loop.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "chmb0",
+            "text": "We have the system for capturing and retrieving knowledge.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80vql",
+            "text": "But now we need the project to apply it too so that it doesn’t go to waste.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 31,
+                "style": "Italic"
+              }
+            ],
+            "key": "5mqu2",
+            "text": "And, we still aren’t capturing specific knowledge because we don’t have a reason to learn. We aren’t giving our mind the frame from which it can effectively signal that ideas are important enough to capture, as we discussed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6lkub",
+            "text": "That’s the entire goal we’re after, right?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "as97j",
+            "text": "We want to be smarter. We want to retain and remember what we learn. We want to sound articulate. For superficial reasons, maybe, but also because the outcome of our lives depend on the decisions that we make, and our level of smartness and ability to articulate our own value absolutely contribute positively to that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "feiq8",
+            "text": "I can’t tell you what to create.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4if6b",
+            "text": "But if you’re interested in writing, I can give you a part of my process that recently helped someone else.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "algab",
+            "text": "For something like writing a Substack article, YouTube script, or X article, here’s what I would do:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "al8fp",
+            "text": "1) Choose a topic.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9r103",
+            "text": "Obviously.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ei9n",
+            "text": "The best topics are the ones that lie at the intersection of performance and excitement.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9a93g",
+            "text": "Performance = topics that have already proven to do well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 13,
+                "offset": 71
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7ggvj",
+            "text": "You find these by saving social posts that have gone viral, or using a research tool that allows you to find outlier content and study creator’s top posts.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9sa2v",
+            "text": "(This article I’m writing now is based on “How to remember everything you read,” a topic that has gone viral more times than I can count, but I applied my own contrarian perspective to it).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f5dtl",
+            "text": "Excitement = topics and ideas that you want to explore more out of curiosity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 88,
+                "offset": 157,
+                "style": "Italic"
+              }
+            ],
+            "key": "aato5",
+            "text": "Your job is to pair the topic you want to write about (that probably wouldn’t do well on social media) with a topic that has already proven do well, so that you can write about what you want and increase it’s potential to actually gain traction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "37dmq",
+            "text": "That’s where most beginners fail.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 30,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "db735",
+            "text": "2) Braindump → Outline → Draft",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bf39l",
+            "text": "Don’t start writing yet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ki5s",
+            "text": "Writer’s don’t just open one page and then expect all of the ideas to linearly fall into place.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5nrre",
+            "text": "Start with a braindump. Write down all potential ideas that could fit under the topic you’re writing. Look through your notes, ideas, and links and add them inside it too.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "urih",
+            "text": "Then, start to add some structure with an outline. Take all the ideas in your braindump and try to fit them into a general storytelling framework: Problem → Insight → Solution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "atilp",
+            "text": "Organize ideas under each of those sections in the outline.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d7ovd",
+            "text": "Then, have your outline, ideas, and library of knowledge open and ready to pull from as you string together the ideas in the form of an actual draft.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 48,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "etonf",
+            "text": "3) Use AI to remove friction, not write for you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "767sc",
+            "text": "I’ll write about my thoughts on AI writing in a future letter, but when I say “don’t use AI for writing,” I’m actually saying “don’t use AI to articulate your own beliefs and opinions.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aj62m",
+            "text": "Now that Substack has their AI writing estimator, people are going to start pointing out how certain accounts use AI in their writing. I’ve had a few point out that some of my articles have AI writing in them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7h8hq",
+            "text": "Don’t be dense.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "91em2",
+            "text": "Yes, I copy paste straight from AI when providing pure information - like explanations of Greuter’s 9 stages of ego development, the same information you’d get from a Google search. I’m not going to waste my breath trying to rewrite it in my own words, because that doesn’t need to happen. It’s a disservice to myself and the reader.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8h10l",
+            "text": "I think there is value in struggling to articulate your own thoughts and beliefs, which is something the anti-AI people can’t seem to do very well as they are kept narrow minded by their new religion.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dqrtb",
+            "text": "When I say “use AI to remove friction,” I am talking about using it like you would a course or mentor or editor while you are learning the skill.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f6rf4",
+            "text": "If you don’t know how to structure your article, ask for a list of structures that your ideas could fit into.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9s1tr",
+            "text": "If you don’t know what to write next, ask for a few directions the article can go.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4ke3",
+            "text": "If you don’t understand something, research it, like any writer would in the past with a less efficient method of scouring through the internet for the right information.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "646a1",
+            "text": "All in all, I trust that you have a brain.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7s9kr",
+            "text": "You are ultimately the one who decides what gets published.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5dtml",
+            "text": "If it doesn’t represent the values, ideas, and beliefs you want it to, then refine it until it does.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "elh9c",
+            "text": "I’ll leave it at that, because I have much more to say that I’ll save for another letter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ere7",
+            "text": "– Dan",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 35,
+                "offset": 120
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f737c",
+            "text": "If you want to write but don’t know where to start, what to write about, or anything about how to grow on social media, consider joining the bootcamp here.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "e3de58f2-f32e-4a71-afac-67efd99527ad",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2081414064639709184"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "url": "https://eden.so/?utm_source=thedankoe&utm_medium=social&utm_campaign=social_evergreen&utm_content=x_article"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://eden.so/?utm_source=thedankoe&utm_medium=social&utm_campaign=social_evergreen&utm_content=x_article"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "e9b75493-fe78-445a-8a53-a8114608c60f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2081412183934808064"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://eden.so/bootcamp/?utm_source=thedankoe&utm_medium=social&utm_campaign=bootcamp_evergreen&utm_content=x_article"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "6f7e8476-3a8f-4516-80d5-ff94030167ff",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2081412264578707456"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHOKpWn6asAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2081412183934808064",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97.53,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 2.27,
+                  "rgb": {
+                    "blue": 104,
+                    "green": 104,
+                    "red": 104
+                  }
+                },
+                {
+                  "percentage": 0.2,
+                  "rgb": {
+                    "blue": 225,
+                    "green": 225,
+                    "red": 225
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1500,
+            "original_img_url": "https://pbs.twimg.com/media/HOKpWn6asAAvW21.jpg",
+            "original_img_width": 1200
+          },
+          "media_key": "3_2081412183934808064"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHOKpbUVa8AAKAAIAAAAAD0o7MAAA",
+          "media_id": "2081412264578707456",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 99.1,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.9,
+                  "rgb": {
+                    "blue": 113,
+                    "green": 113,
+                    "red": 113
+                  }
+                }
+              ]
+            },
+            "original_img_height": 594,
+            "original_img_url": "https://pbs.twimg.com/media/HOKpbUVa8AAxV_N.jpg",
+            "original_img_width": 1500
+          },
+          "media_key": "3_2081412264578707456"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHOKrEGFaEAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2081414064639709184",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 93.05,
+                  "rgb": {
+                    "blue": 20,
+                    "green": 20,
+                    "red": 20
+                  }
+                },
+                {
+                  "percentage": 2.72,
+                  "rgb": {
+                    "blue": 108,
+                    "green": 82,
+                    "red": 58
+                  }
+                },
+                {
+                  "percentage": 1.54,
+                  "rgb": {
+                    "blue": 75,
+                    "green": 104,
+                    "red": 64
+                  }
+                },
+                {
+                  "percentage": 1.1,
+                  "rgb": {
+                    "blue": 38,
+                    "green": 65,
+                    "red": 71
+                  }
+                },
+                {
+                  "percentage": 0.81,
+                  "rgb": {
+                    "blue": 66,
+                    "green": 46,
+                    "red": 63
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1556,
+            "original_img_url": "https://pbs.twimg.com/media/HOKrEGFaEAAW8Zn.jpg",
+            "original_img_width": 1968
+          },
+          "media_key": "3_2081414064639709184"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

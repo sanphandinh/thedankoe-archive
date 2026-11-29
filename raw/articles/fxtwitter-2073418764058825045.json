@@ -1,0 +1,1503 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2073418764058825045",
+    "id": "2073418764058825045",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/gN9cBK7feV",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 230,
+    "retweets": 1338,
+    "likes": 9623,
+    "bookmarks": 19886,
+    "quotes": 263,
+    "created_at": "Sat Jul 04 14:48:50 +0000 2026",
+    "created_timestamp": 1783176530,
+    "possibly_sensitive": false,
+    "views": 1716981,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-07-04T14:48:50.000Z",
+      "modified_at": "2026-07-04T14:48:50.000Z",
+      "id": "2073407597307457536",
+      "title": "The most profitable skill of the 21st century (not AI)",
+      "preview_text": "Nobody knows what skill to learn right now.\nAI? Coding? Marketing? Am I wasting my time if I go to school while everyone else is vibe coding apps they’ll never get traction on? Do I start a YouTube",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHMZDI3iaEAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2073418498076971008",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 49.8,
+                "rgb": {
+                  "blue": 0,
+                  "green": 0,
+                  "red": 0
+                }
+              },
+              {
+                "percentage": 30.42,
+                "rgb": {
+                  "blue": 115,
+                  "green": 114,
+                  "red": 114
+                }
+              },
+              {
+                "percentage": 24.28,
+                "rgb": {
+                  "blue": 216,
+                  "green": 216,
+                  "red": 216
+                }
+              }
+            ]
+          },
+          "original_img_height": 1165,
+          "original_img_url": "https://pbs.twimg.com/media/HMZDI3iaEAASpw1.jpg",
+          "original_img_width": 2912
+        },
+        "media_key": "3_2073418498076971008"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2vhr",
+            "text": "Nobody knows what skill to learn right now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b9u8c",
+            "text": "AI? Coding? Marketing? Am I wasting my time if I go to school while everyone else is vibe coding apps they’ll never get traction on? Do I start a YouTube channel? What about a Substack? Should I even try getting a job? Or should I build my own thing?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8oft",
+            "text": "There is more opportunity than ever, yet that opportunity paralyzes more people than ever. There are so many options, but you feel like if you start learning one thing, it will be irrelevant in the next 1-2 years.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "j4ks",
+            "text": "However, there is one skill that will never go out of style.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ourp",
+            "text": "A meta-skill, if you will, that once you learn it, increases the power of any other skill you learn.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6537e",
+            "text": "What is that skill?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "fr4b9",
+            "text": "Human nature.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2fu1c",
+            "text": "Because if you understand how the human mind works - what makes it tick, what makes it pay attention, what makes it take action... then you can make any business successful. You can distribute the software you build and effectively market any other product. You can work your way into new opportunities. You can make friends and influence people. You can navigate through life with elegance and grace because you are no longer a slave to your mind, but a master of it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "74ul7",
+            "text": "How else are you going to succeed outside of a job? Humans are the ones with the money to pay for your independent work. Humans are the ones who have access to the resources and opportunities you want. And even if your goal is to get a job, how are you going to get your dream job if you do not understand this?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d02k5",
+            "text": "But how in the world do you “learn” something as intangible as human nature?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ah95",
+            "text": "In this letter, that’s what I hope to provide: The steps and principles that you can apply today that will give you a competitive advantage against everyone else who is racing to succeed as fast as possible because they think AI will somehow save them from their lack of experience.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fdo4o",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 24,
+                "offset": 164
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "e9de",
+            "text": "Subtle reminder: If you want to build an audience via writing on social media (to attract people who support your independent work), the bootcamp starts in 5 days. Enroll before then here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "47n1r",
+            "text": "The Anatomy Of Human Nature (And How To Exploit It)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "njiv",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8rvk5",
+            "text": "The mind is a story engine.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3dq6d",
+            "text": "That’s what humans can’t help but pay attention to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6k4m5",
+            "text": "Robots are useful for utility. Nobody would care if the DMV was completely automated and made efficient. Who in their right mind looks forward to standing in a long line for hours just to get a new picture for your driver’s license?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b4mqt",
+            "text": "Same with fast food, or riding in an Uber. Nobody likes when the cashier gets your order wrong. Nobody likes riding in a dirty back seat while someone you don’t know asks about your day simply because they want you to tip them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7riqe",
+            "text": "Let the robots solve utility, that way, humans can abstract out to meaning, purpose, and narrative.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 12,
+                "style": "Italic"
+              },
+              {
+                "length": 7,
+                "offset": 108,
+                "style": "Italic"
+              }
+            ],
+            "key": "eiefj",
+            "text": "Humans love stakes. Our chest gets tight when their team is about to lose in the final quarter. Humans love novelty. We travel across the world to dine in a 5-star restaurant.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ccbdh",
+            "text": "Mastering human nature is about mastering story.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 107,
+                "style": "Italic"
+              }
+            ],
+            "key": "dp5q",
+            "text": "But I’m not going to teach you how to write a novel. No. Instead, I’m going to teach you the principles of value creation. If you understand these, you will write better, speak better, create better products, attract more customers, make more friends, and understand how to create value for others, thus increasing the value of yourself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "38fpf",
+            "text": "These may not sound extremely tangible or hyper practical like you get with all your ChatGPT generated bullet point summaries on how to get rich that you've done absolutely nothing with, but if you let what you are about to learn marinate in your mind for the next few months, and try to spot them in your everyday life, how you see the world will change.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ducuk",
+            "text": "In essence, I am teaching you marketing, sales, and how to influence people all in one go.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bqe20",
+            "text": "The mind has three pressure points. Press any one of them, and attention is almost involuntary (if you’re speaking to a person who is prone to that specific tension). And if you press all three, you have a grip on someone that logic alone can’t break.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5acnv",
+            "text": "If you nail The Three Tensions into your head and remember them every time you write, speak, or interact with someone else - you will be surprised with how much opportunity comes your way.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8smn7",
+            "text": "1) Survival Tension",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bkspa",
+            "text": "The mind is a story engine, but it is also a set of survival strategies.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bd5hr",
+            "text": "We’re in constant, subconscious threat detection mode because we still have the same wiring as our hunter-gatherer ancestors. We don’t want to die, obviously, so we desire safety and solutions to problems (and if you can make someone aware of a problem, then provide a solution, that’s sales in a nutshell.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4kqv2",
+            "text": "But “safety” doesn’t only apply to physical life or death situations here. It lives on a spectrum. Even the smallest problems can seem like the end of the world if we let them take over our mind. Those problems can be financial, social, or even just about a missed opportunity that could put you ahead (or have better chances at survival).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "frmrj",
+            "text": "A few examples:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8bsk8",
+            "text": "You wake up at 30 and realize you’ve been living on autopilot, and the gap between who you are and who you want to be is so large that change feels impossible.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fft59",
+            "text": "You spend a decade building someone else’s dreams just to find that they don’t care about you at all.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6bk9",
+            "text": "There are people dumber than you making 10x more than you because they don’t think about the risk.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "es482",
+            "text": "As you may already be able to tell, those sound like some of my social posts, and they did really well, because they hit the psychological lever that makes people stop, think, and desire a potential solution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "e00u0",
+            "text": "2) Identity Tension",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cfef1",
+            "text": "Survival goes much deeper than physical survival.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4e48c",
+            "text": "While animals only attempt to reproduce the information in their genes, humans attempt to reproduce the information in their consciousness.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4fhjj",
+            "text": "This is why you feel threatened when your sports team is about to lose, and why you may get in a fight if someone makes fun of you for it. It’s why you choose to be “anti-AI” or “pro-AI” and argue into oblivion all day, regurgitating how “AI is rotting your brain” rather than choosing neither of those new religions, testing your theory against reality, and seeking truth over hype. Thinking in absolutes is how you get duped into being someone else's psychological puppet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "297s6",
+            "text": "Humans desire a tribe. They desire status. They desire belonging.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bep77",
+            "text": "Because if they don’t have that, their chances at survival are much lower. You unconsciously adopt your culture’s and parents’ values and beliefs because if you didn’t, everyone would think you’re a loser who didn’t go to school, get a job, and retire at 65. That’s changing, of course, but it was considered the “safe and smart” route for decades.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27rfc",
+            "text": "We’ll learn how to target this tension in the next section.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "aqcn7",
+            "text": "3) Progress Tension",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2bk8f",
+            "text": "By now, some of you can see the pattern.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "espgr",
+            "text": "Maslow's hierarchy of needs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b46m0",
+            "text": "The stages of ego development.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2q3ir",
+            "text": "Developmental psychology in general.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ff2ni",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6q99",
+            "text": "Our needs, values, and desires evolve over time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1ocaq",
+            "text": "First, people need safety and comfort.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4gr2",
+            "text": "Second, they need belonging and status.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "frinv",
+            "text": "Third, they crave deeper meaning, purpose, and experience.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 319,
+                "style": "Italic"
+              }
+            ],
+            "key": "9fl19",
+            "text": "You can desire any of these at any time, but if you aren’t in a safe environment, or you are stressed all the time, your mind will be narrow, and you can’t think beyond the problem you have. Once that need is largely solved, or kept more at bay, you start craving the higher levels of status, belonging, and eventually progress: clarity, direction, purpose, and transformation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ogmg",
+            "text": "For my creators out there who write about the deep ideas and insights, understand that 90% of people are not ready for them yet. You have to work them up the ladder and solve the lower-level problems first via your content or products.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 2,
+                "offset": 49,
+                "style": "Italic"
+              }
+            ],
+            "key": "aqbi3",
+            "text": "This all sounds great, but what can you actually do with this information?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 93,
+                "style": "Italic"
+              }
+            ],
+            "key": "ahsdv",
+            "text": "How does it make you a better writer, speaker, or businessman? How do you practice this as a skill?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cuinc",
+            "text": "How To Pull Psychological Levers To Get What You Want",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "76d81",
+            "text": "The modern information environment is breaking our ability to think, and most people don’t even notice. Essays might be one of the last forms of content that actually develops your capacity to make sense of reality.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "14dpa",
+            "text": "You can read all the books on persuasion.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dkam9",
+            "text": "You can study psychology and behavior textbooks.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 87,
+                "offset": 97,
+                "style": "Italic"
+              }
+            ],
+            "key": "8usj",
+            "text": "You can think you know a lot about why humans think and act the way they do, but if you have not tested that knowledge against reality, then you do not know what you are talking about.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8bud5",
+            "text": "You need feedback. You need to put something out into the world and see how people respond. You need to write. You need to speak. You need to create a product and sell it. You need to \"provide value,\" as they say. Entrepreneurship equals self-improvement, because the market and reality become your harsh mentor.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "avvjl",
+            "text": "For now, understand that “pulling psychological levers” and “exploiting human nature” is just a fancy way of saying “learn how to persuade.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 19,
+                "offset": 83
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4an9d",
+            "text": "It’s only as unethical as the person who wields the tool. Someone who resides at a lower level of mind who cannot see beyond their personal survival will inevitably use persuasion in unethical ways. Their sole priority is money, rather than meaning, because they do not feel comfortable financially, and will attempt to manipulate and scheme to acquire money in a way that does not stem from value exchange and mutual benefit.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cfggt",
+            "text": "With that said, know where you stand.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "80dph",
+            "text": "There are 5 psychological levers that pull one or more of the 3 tensions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4nih",
+            "text": "You create tension first (what gets people to pay attention when you write, speak, post, or sell), and then you offer a solution (that preferably changes behavior in a positive way).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6gvkb",
+            "text": "Lever 1: Name the Threat (Survival Tension)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "85so1",
+            "text": "Before anyone cares about a solution (your video, product, life's work etc) they need to be aware of the problem, and there are 5 levels of awareness (from Eugene Schwartz - these alone transform your business):",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "blvnm",
+            "text": "Unaware – They don’t know they have a problem. You make them aware of it by naming it.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3qu8a",
+            "text": "Problem aware – They know there’s a problem, but don’t know a solution exists. You name the solution here.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 97,
+                "style": "Italic"
+              }
+            ],
+            "key": "8m7hd",
+            "text": "Solution aware – They know a solution exists, but they’re comparing options and don’t know about your unique solution.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2b968",
+            "text": "Product aware – They know about your solution. They need proof, objection handling, testimonials, etc.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a3pp0",
+            "text": "Most aware – They simply haven’t implemented it and need a little nudge over the edge.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a00au",
+            "text": "When I write these letters, I always start by naming a problem. Scroll back up and look at the first sentence, “Nobody knows what skill to learn.” This allows almost anyone to read my letters and get value, then I slowly introduce an argument for a solution. This is how most of my posts start as well.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6403u",
+            "text": "Try to notice how people do this as you scroll social media and you won’t be able to unsee it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d690b",
+            "text": "The practical step here:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fvfds",
+            "text": "No matter what you’re doing, from writing a newsletter to creating a presentation to talking to convincing your wife to let you have a night with the boys, start with the problem. Frame the situation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6gk65",
+            "text": "Think of 5 problems you’ve experienced in your life → Now you have 5 content ideas that are better than just thinking from scratch.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2s4br",
+            "text": "Lever 2: Mirror the Identity (Identity Tension)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "flc97",
+            "text": "You identify with a group or tribe without realizing it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cfkum",
+            "text": "Being a “morning person.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bictq",
+            "text": "Being a “coffee drinker.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9atug",
+            "text": "Being a Christian, atheist, republican, democrat, anti-AI, pro-AI or any of the other ideologies we like to adopt as a part of ourselves and defend for no beneficial reason.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5tc0p",
+            "text": "As an example, here’s the title of a YouTube video that got 3.9 million views:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "63vmg",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "690cp",
+            "text": "It quite literally packages everything we’ve discussed into 8 words. Problem, identity, solution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5pqmf",
+            "text": "There are so many ways to pull the identity lever, but my personal go-to is just starting with, “If you’re...”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "26quh",
+            "text": "That’s it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5u6it",
+            "text": "If you’re lazy. If you’re broke. If you’re unhappy. If you’re a writer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6qjhp",
+            "text": "Boom, that’s the start of 4 attention-grabbing social posts, or the start of a public speaking gig, or the title of a YouTube video.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 24,
+                "offset": 192
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ebcqm",
+            "text": "By the way, if you have interests, skills, or knowledge that people already talk about online, I’ll teach you my system for building an audience in the content bootcamp that starts in 5 days. Enroll before then here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 52,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "67pta",
+            "text": "Lever 3: Exclude People (Identity Tension, deepened)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ne0f",
+            "text": "Explicitly name who it is not for.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bgfu7",
+            "text": "Exclusion creates a sense of belonging, and it pushes people to pick a side.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "elkff",
+            "text": "This is best done after you mirror the identity from step 2. Drawing a line filters out the wrong people who weren’t going to support you anyway.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "69a5r",
+            "text": "I.e. “This isn’t for people who want to ‘try’ to get in shape. This is for people tired of their own excuses and ready to completely change their life.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b7rm1",
+            "text": "“If you’re looking for a productivity hack or a morning routine, you’re in the wrong place.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bmp0u",
+            "text": "“This isn’t for people who want a dinky side hustle. We’re building a real business here.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6s8t1",
+            "text": "I think you get it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 52,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1rke1",
+            "text": "Lever 4: Paint the Transformation (Progress Tension)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dt5tg",
+            "text": "Essentially, mastering human nature is about changing people’s lives.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6vros",
+            "text": "At least that’s the most ethical version of it. That’s how you build a life’s work. You become a massive value creator. You hone in on a purpose, and that purpose revolves around solving a problem for as many people as you can. Persuasion is simply how you get people on board with that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 23,
+                "style": "Bold"
+              },
+              {
+                "length": 6,
+                "offset": 123,
+                "style": "Bold"
+              }
+            ],
+            "key": "csgmp",
+            "text": "So far, we’ve captured attention (name the threat) and filtered out those who don’t match (mirror identity), now we create desire by simulating the future.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1gjtf",
+            "text": "Again, you can probably see in my introduction alone to this newsletter, I hit all of these in a short amount of time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ij6m",
+            "text": "Why does this work? The same neural circuitry fires when you imagine an experience as when you actually have it. So when you paint a potential transformation (or the later chapters of someones personal story) you’re giving them a felt experience of a future they haven’t lived yet.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "as6uu",
+            "text": "If this doesn’t sound too practical, again, you need to practice. You need to see it in action.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 62,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8l06l",
+            "text": "To help with that, I turned this entire article into a prompt.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "faj0u",
+            "text": "You can use that while writing posts, newsletters, scripts, or even a sales page or promotion. It’s pretty dang helpful. It can be used in teach mode, writing mode, or coach mode.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 58,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4ctb",
+            "text": "Lever 5: Give the First Step (Progress Tension, activated)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dpurk",
+            "text": "The reason most people don’t change is that they don’t believe they can do the thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5sc4d",
+            "text": "They don’t have clarity.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fc541",
+            "text": "The comfort of their current life is more desirable than the discomfort of doing what it takes to solve the problem you’re offering them a solution to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ka8r",
+            "text": "In a tweet, this looks like, “Don’t overhaul your life overnight, just go to bed an hour earlier.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ei1t7",
+            "text": "In a product, this looks like making the first step so obvious yet so beneficial that they can’t see why they didn’t do it earlier.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a7npn",
+            "text": "Giving one small step allows the Zeigarnik effect to kick in, which is that the brain hates incomplete tasks. Once someone starts something, or even starts thinking about it, there is a tension that wants to be resolved.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5leu",
+            "text": "That’s it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7tbod",
+            "text": "The more you practice this, the more it impacts every other skill you could acquire. And when people learn the latest “high value skills,” they’re essentially just learning a more specific layer of human nature.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c20r7",
+            "text": "If you learn the meta skill itself, you can pick up almost any high-value skill that comes about in the coming years, because the people who have the money, opportunities, or resources you want are humans.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3v2t9",
+            "text": "Make it your full-time job to study them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3vftl",
+            "text": "– Dan",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 8,
+                "offset": 114
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "altkq",
+            "text": "P.S. These letters go out to my list first, and the algorithm here may not show them to you, so if you want more, go here.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "url": "https://letters.thedankoe.com"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "url": "https://letters.thedankoe.com/p/prompt-human-30-self-discovery-and?lli=1"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "entityKey": "f6342d34-5d6d-4575-9e3a-9e9fccc68b8f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2073409856976068608"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://eden.so/bootcamp"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://eden.so/bootcamp"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "4b26eeec-1354-47f3-9f01-41ea8e091e98",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2073407874618048512"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/w/dan-s-workspace/prompts/575beedd-4588-435f-9bd7-0ec9074d63a9"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "7bfde19b-0375-4820-b7e2-713a5ad2bc1c",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2073409143126515712"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHMY5egEbQAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2073407874618048512",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 99.36,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.45,
+                  "rgb": {
+                    "blue": 122,
+                    "green": 122,
+                    "red": 122
+                  }
+                },
+                {
+                  "percentage": 0.27,
+                  "rgb": {
+                    "blue": 191,
+                    "green": 191,
+                    "red": 191
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HMY5egEbQAAUibq.jpg",
+            "original_img_width": 1000
+          },
+          "media_key": "3_2073407874618048512"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHMY6oVoaYAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2073409143126515712",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.05,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.95,
+                  "rgb": {
+                    "blue": 108,
+                    "green": 108,
+                    "red": 108
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HMY6oVoaYAAapWQ.png",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2073409143126515712"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHMY7R47aIAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2073409856976068608",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 46.88,
+                  "rgb": {
+                    "blue": 15,
+                    "green": 15,
+                    "red": 15
+                  }
+                },
+                {
+                  "percentage": 36.47,
+                  "rgb": {
+                    "blue": 172,
+                    "green": 163,
+                    "red": 164
+                  }
+                },
+                {
+                  "percentage": 2.18,
+                  "rgb": {
+                    "blue": 79,
+                    "green": 79,
+                    "red": 178
+                  }
+                },
+                {
+                  "percentage": 1.86,
+                  "rgb": {
+                    "blue": 43,
+                    "green": 52,
+                    "red": 90
+                  }
+                },
+                {
+                  "percentage": 1.61,
+                  "rgb": {
+                    "blue": 134,
+                    "green": 147,
+                    "red": 197
+                  }
+                }
+              ]
+            },
+            "original_img_height": 690,
+            "original_img_url": "https://pbs.twimg.com/media/HMY7R47aIAAC_x1.png",
+            "original_img_width": 876
+          },
+          "media_key": "3_2073409856976068608"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

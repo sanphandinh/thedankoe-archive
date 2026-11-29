@@ -1,0 +1,2082 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2023779299367809063",
+    "id": "2023779299367809063",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/CdLm1xoOAb",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 467,
+    "retweets": 2277,
+    "likes": 16165,
+    "bookmarks": 44640,
+    "quotes": 407,
+    "created_at": "Tue Feb 17 15:19:19 +0000 2026",
+    "created_timestamp": 1771341559,
+    "possibly_sensitive": false,
+    "views": 5512501,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-02-17T15:19:19.000Z",
+      "modified_at": "2026-02-17T15:19:19.000Z",
+      "id": "2023439310499033089",
+      "title": "Human 3.0 – A Map To Reach The Top 1%",
+      "preview_text": "As corny as this may sound, I've always wanted to become an absolute unit of an individual.\nNot just having a nice and muscular body, but to be fully developed in every domain of life.\nI wanted to",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHBUzlGwbcAUKAAIAAAAAD0o7MAAA",
+        "media_id": "2023580320134819845",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 83.26,
+                "rgb": {
+                  "blue": 255,
+                  "green": 255,
+                  "red": 255
+                }
+              },
+              {
+                "percentage": 4.41,
+                "rgb": {
+                  "blue": 171,
+                  "green": 254,
+                  "red": 185
+                }
+              },
+              {
+                "percentage": 3.49,
+                "rgb": {
+                  "blue": 253,
+                  "green": 182,
+                  "red": 114
+                }
+              },
+              {
+                "percentage": 2.76,
+                "rgb": {
+                  "blue": 121,
+                  "green": 255,
+                  "red": 143
+                }
+              },
+              {
+                "percentage": 1.73,
+                "rgb": {
+                  "blue": 211,
+                  "green": 247,
+                  "red": 204
+                }
+              }
+            ]
+          },
+          "original_img_height": 1152,
+          "original_img_url": "https://pbs.twimg.com/media/HBUzlGwbcAUboWU.jpg",
+          "original_img_width": 2880
+        },
+        "media_key": "3_2023580320134819845"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cd850",
+            "text": "As corny as this may sound, I've always wanted to become an absolute unit of an individual.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "che5h",
+            "text": "Not just having a nice and muscular body, but to be fully developed in every domain of life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9dk5e",
+            "text": "I wanted to become multidimensionally jacked. I wanted to max out all of my stats. I didn't want to be an NPC. I wanted to be a level 100 player. All areas of the map unlocked. Maxed out physicality, intellect, and professions. Bank overflowing with gold. I wanted to do it all. Mind, body, spirit, relationships, money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "68tsh",
+            "text": "This desire has drastically influenced my life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dosb2",
+            "text": "As a teenager, I became obsessed with fitness. Then, I wanted to absorb as much knowledge as possible. Then I wanted to be free, so I failed at various business models until I finally made one work. I've had various spiritual and philosophical stints that I believe have helped me see “superficial pursuits” like money and fitness in a completely different light than the average person.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5880r",
+            "text": "Over the past 15 years, I've researched the depths of psychology, personal development, philosophy, social dynamics, technology, the internet, startups, money, religion, and meaning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4hp41",
+            "text": "After writing about my findings online for the past 6 years, I've noticed critical overlapping patterns that have begun to form a new philosophy for today's world. My personal philosophy, that is, but some may resonate with it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9p4k6",
+            "text": "That's where HUMAN 3.0 comes in.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 48,
+                "offset": 336,
+                "style": "Italic"
+              }
+            ],
+            "key": "75vlv",
+            "text": "I want to synthesize everything I've learned into one comprehensive map to navigate the modern landscape. I want to provide you with the knowledge, skills, and principles that help you escape mediocrity and actualize your highest potential. I will attempt to make this as non-dogmatic and science-backed as possible, but I also want to get the point across with clarity and conviction. I plan to write this for today's world using clear, natural language while simplifying these concepts as best I can so that this doesn't turn into a forgotten textbook. For that reason, I am going to speak how I speak and pass the nuance off to you. The nuance and critical thinking always lie with the reader.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1adma",
+            "text": "Much of it will be wrong, and I encourage you to question what I say. In fact, I hope that you can build this out with me. If you talk about HUMAN 3.0 in your own writing or content, I'd love to see it. Take these ideas and build on them. If you like the H3.0 model, use it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b719t",
+            "text": "Now, there are plenty of incredible models already out there.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5bd7a",
+            "text": "Spiral Dynamics (psychology), Buddhism & Christianity (meaning), Materialism and Mentalism (nature of reality), eCommerce & consulting (business), Red Pill & Feminism (social dynamics), and so on. Anywhere you look, you can find hundreds of models that promise you the answer to all your problems.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "45q47",
+            "text": "All have their truths, but the critical flaw is that they are often isolated to one domain or perspective of life. We learn math, English, and science as singular, siloed classes when knowledge is an infinite set of nested webs. We dissect frogs in a lab and draw conclusions without considering the entirety of the ecosystem and interconnected relationships from which they come. Beyond that, and for some this is hard to swallow, many spiritual teachers have frail bodies. Many businessmen can't maintain relationships. Many “alpha males” are emotionally unaligned. While these are incredible accomplishments in their own regard, it is rare that one is truly self-developed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8n9e",
+            "text": "Even if these models or gurus do connect multiple domains, like Ancient Greek philosophies, they were often prevalent before the internet, technology, and AI started to change everything. On a more important note, very few touch on areas such as work and money, which is surprising, as those dominate most people's minds and lives.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "don8h",
+            "text": "Today, we will lay the foundation of HUMAN 3.0.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ejp3d",
+            "text": "Over the coming months (maybe years), we will uncover what it truly means to live life to its fullest. I will not be able to cover all of the details that this model contains in this introduction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 12,
+                "offset": 262
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2ei4j",
+            "text": "Note: I have created a HUMAN 3.0 Knowledge Base with nuances of the model, civilizational impact, historical context, scientific foundations, and my personal principles weaved in. If you want a comprehensive and skimmable breakdown of the entirety of the model, read it here or paste it into AI to explore it. I’ll also link it at the end (I’d recommend reading this first).",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "adtke",
+            "text": "HUMAN 3.0 – A Model To Maximize Your Potential",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 10,
+                "offset": 13
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "acqas",
+            "text": "I created an AI Prompt to help you map your own development, find your Metatype, and identify the next core problem to solve in your life. I will include a link to it below as well. I would recommend reading this article first so you understand what’s going on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8f448",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 22,
+                "style": "Italic"
+              }
+            ],
+            "key": "5deq1",
+            "text": "This model offers the big picture. It is not a dogmatic set of actionable steps, but a set of guidelines for reaching your maximum potential and bust through mental, physical, spiritual, and vocational plateaus faster. It orients patterns found across human development and builds on top of various scientific, psychological, spiritual, and vocational models that have already done a lot of the heavy lifting.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 41,
+                "offset": 71,
+                "style": "Italic"
+              }
+            ],
+            "key": "5kksi",
+            "text": "My goal is to take the best parts of the world's greatest theories and apply them to the life of the individual.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1mug4",
+            "text": "Once you understand this model, you can begin to map where your current level of development lies within each quadrant (your Archetype) and what your overall development looks like (your Metatype). Then, you can attempt to move further toward a 3.0+ Level Metatype - one who has maximized all areas of life.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "94lcs",
+            "text": "We will discuss those later in this letter, but for now, let's understand the foundation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1lh3l",
+            "text": "1) Quadrants",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ussm",
+            "text": "The foundation of Human 3.0 is four quadrants that represent the four domains of life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4e27c",
+            "text": "Mind (Personal Mental World) – Your thoughts, emotions, beliefs, and internal world. How you interpret the world.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "85igf",
+            "text": "Body (Personal Physical World) – Your behavior and physical appearance. How the world interprets you. Includes nutrition, training, hobbies, habits, grooming, communication, apparel, etc.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c22dr",
+            "text": "Spirit (Collective Mental World) – Your relationship to your environment, community, culture, family, friends, colleagues, and reality. How you derive meaning and connection.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "eoe1p",
+            "text": "Vocation (Collective Physical World) – Your relationship to systems, structures, and social institutions like education, career, and the economy. How you fit into and contribute to society.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 83,
+                "style": "Italic"
+              }
+            ],
+            "key": "8gbsr",
+            "text": "Adapted from Ken Wilber's AQAL model, the quadrants represent the four fundamental perspectives, creating a generalized map of all knowledge and experience.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 913,
+                "style": "Bold"
+              }
+            ],
+            "key": "2cjb7",
+            "text": "This map of reality prevents partial thinking and doesn't reduce problems to one perspective. An internal mental problem may not be best solved by vocational means like getting a new job. A spiritual problem may not be best solved by bodily means like nutrition. A capitalist and Christian are developed in their respective domains, but will experience unnecessary pain when trying to apply their model to problems within other domains. Money often doesn’t solve for meaning and vice versa, but that doesn’t mean they aren’t intimately connected. All of these domains overlap, and by developing yourself in all of the above you begin to live a life where you become in control of your future.Since life, development, and evolution follow a general unfolding toward more chaos or complexity, and ordered structures are created to contain that chaos, we can call the process of life, especially your personal life, \"problem solving.\"",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 208,
+                "style": "Italic"
+              }
+            ],
+            "key": "ceih9",
+            "text": "A seed unfolds until it becomes a flower. A flower is many times more complex than a seed, and to reach that state, it needs resources from its environment to self-develop. The seed has the natural desire to grow, and through many courses of evolution, it has solved the problems that have led to many other species of plants dying off.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 161,
+                "style": "Italic"
+              },
+              {
+                "length": 90,
+                "offset": 211,
+                "style": "Bold"
+              }
+            ],
+            "key": "b88i9",
+            "text": "One may not think the seed is consciously trying to grow or solve problems. Still, through observation and connecting patterns to our personal life, that's what we would call it, since we have created language. We can start to understand that there is a natural flow of life toward greater complexity. Complexity introduces problems, and to constrain the entropy that stems from complexity, an ordered structure must emerge through creation.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ui10",
+            "text": "In your own personal evolution, you have the desire to reach your potential → you take a step into the unknown and are introduced to complexity → you acquire knowledge and skill to solve problems that prevent forward movement (or stagnate and let chaos consume you) → your identity expands and ascends to a new level → the process repeats unless you get stuck.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9c53",
+            "text": "This pattern can be noticed across all planes and domains of reality. I encourage you to think through more examples, but for the sake of brevity, let's move on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cculv",
+            "text": "2) Levels",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5t6t8",
+            "text": "Within each quadrant, there are 3 macro levels of development that represent low consciousness (1.0), mid consciousness (2.0), and high consciousness (3.0).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3snon",
+            "text": "These levels are adapted from various models in developmental psychology, such as Spiral Dynamics and the 9 Stages of Ego Development, which are already well-researched overlays of many psychological theories. In short, these have shown that our mind (our values, beliefs, and worldview that influence how we think and make decisions) evolves through predictable stages over time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1vumq",
+            "text": "Human 1.0 (The Conformist) – Values established authority and traditions. Characterized by narrow-mindedness, black and white thinking, and believing there is only \"one right way,\" which often stems from childhood conditioning.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 6,
+                "offset": 191,
+                "style": "Italic"
+              }
+            ],
+            "key": "c7mut",
+            "text": "Human 2.0 (The Individualist) – Rejects the norm and pursues their own goals. Has the desire to acquire status and be perceived as valuable. They are less narrow-minded, but now believe that their way is the one right way.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "bsssg",
+            "text": "Human 3.0 (The Synthesist) – Able to adopt multiple perspectives, connect various patterns of reality, and strategize new paths. They understand that all perspectives hold truths that can be synthesized for more holistic and mutually beneficial results. They can display what some may perceive as level 1 traits, such as narrow-mindedness, but it is an intentional choice to tune out noise.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5vk5j",
+            "text": "In a model like Spiral Dynamics, the \"spiral\" describes how individuals shift focus throughout their development between self and other (like rejecting the community of religion and embracing individual atheism). In Human 3.0, this happens when one reaches a new level in a specific quadrant. Someone can become an Individualist in Mind, which may cause a shift in focus toward Spirit, where they are still at the Conformist stage and submit to authority.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "uk9h",
+            "text": "The descriptions of each level take different shapes in each quadrant, like how a 3.0 Synthesist in the Vocation quadrant (Lower Right) can effectively leverage AI to pursue their life’s work, while a 1.0 Conformist believes AI is purely evil due to a lack of knowledge, skill, and experience.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7e4jd",
+            "text": "In the Body quadrant (Upper Right), a low consciousness individual has no understanding of the nutrition they put in their body, leading to obesity and sloth, because they haven't acquired the Traits to make better decisions, while a high consciousness individual understands how various nutrients interact with their body and can tweak their diet to help serve their goals.",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 738,
+                  "text": "perks.You",
+                  "toIndex": 747
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 104,
+                "style": "Italic"
+              },
+              {
+                "length": 7,
+                "offset": 243,
+                "style": "Italic"
+              },
+              {
+                "length": 6,
+                "offset": 755,
+                "style": "Italic"
+              },
+              {
+                "length": 12,
+                "offset": 845,
+                "style": "Italic"
+              },
+              {
+                "length": 220,
+                "offset": 305,
+                "style": "Bold"
+              }
+            ],
+            "key": "3tqjk",
+            "text": "These levels reflect your complexity of self in any given domain. The entire Human 3.0 graph represents you. The more complex you are (by cultivating perspective and expanding consciousness), the more interesting life becomes, because you can choose the challenges you wish to take on. Like a video game: Level 1 is similar to an NPC or non-player character running on a script, Level 2 is the main character choosing their storyline, and Level 3 is the programmer who can create new games that others also enjoy playing.Note: Lower or higher levels are not “bad” or “good,” they are points along someone’s individual journey. A person who is “high consciousness” is not better, just more developed, and that development has it’s obvious perks.You do not leave any given level. You transcend and include the one before it. You acquire a greater perspective that allows you to leverage the knowledge, skill, and tools that you acquired during the lower stages.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "idru",
+            "text": "We will discuss more examples in depth below.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dnu8j",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 9,
+                "offset": 25
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9ud44",
+            "text": "If you're enjoying this, join here if you want these articles sent directly to you, just in case the algorithm doesn't show you them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5papr",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8d5sp",
+            "text": "3) Phases",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cn7rt",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "epppd",
+            "text": "Within each level, there are 3 phases of development that one must go through to reach the next level. Phases represent vertical development, moving up a level or regressing back down.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bof5j",
+            "text": "There are 3 general patterns that we can observe when an individual goes through a profound change:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dic3a",
+            "text": "Dissonance (Phase 1) – Once an individual has \"gotten their taste\" of their current stage of life, and if they do not get numbed by narrow-mindedness and comfort, they will feel tired of where they are, but unsure of what kind of life comes next.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cil52",
+            "text": "Uncertainty (Phase 2) – If that individual becomes aware enough of their distaste, they take an uncertain step into the unknown and open themselves up to new knowledge and skill.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 5,
+                "offset": 139,
+                "style": "Italic"
+              }
+            ],
+            "key": "73aq9",
+            "text": "Discovery (Phase 3) – Like navigating a map, they discover the education, tools, resources, and insights that allow them to reach the next level of development.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "65pbg",
+            "text": "For terminology's sake, we can map specific areas of one's life by appending the phase they are in to the level they are in within a particular domain.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2m11r",
+            "text": "As an example, \"Vocation 2.1\" (Level 2, Phase 1) would represent the development of collective exterior consciousness (relationship to systems, structures, and social institutions). The \"2\" represents the Individualist level, and \".1\" represents that they have almost exhausted that stage and must take an uncertain step toward level 3 to discover what lies in their next chapter. For the Vocation quadrant, this could mean that they have pursued a new career, but realized they were climbing the wrong ladder, and need to make a shift toward discovering their calling.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 34,
+                "style": "Bold"
+              },
+              {
+                "length": 8,
+                "offset": 661,
+                "style": "Bold"
+              },
+              {
+                "length": 9,
+                "offset": 174,
+                "style": "Italic"
+              }
+            ],
+            "key": "apgsq",
+            "text": "Individuals can easily experience False Transformation during this process. They may feel as if they've advanced through each phase to reach a new level, but they are simply imitating what that level of development would look like without the required trait development. This is self-deception and traps people in their current stage, preventing them from progressing further until they solve the remaining problems that exist at their current level.This False Transformation can happen when one develops themself in one domain (like the domain of mind) and they assume they have advanced in another (like the domain of spirit or vocation).Individuals can also regress to a lower level during a temporary period of stress or when a problem outside their current level comes into their life. This explains why you may look back to a time where \"things felt better\" and you yearn to bring that sensation back to the present.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6t7tk",
+            "text": "An enjoyable life, as shown in flow psychology and the musings of many philosophers such as Nietzsche, resides in the progression through these phases by overcoming resistance. Profound change rarely happens by accident. When you are intentional about your vision, goals, and priorities without regressing by nature of distractions and comfort, the chaos that would consume most people during these phases becomes tolerable and often the most fulfilling parts of life that you hold close to your heart.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 74,
+                "style": "Italic"
+              }
+            ],
+            "key": "4nh5q",
+            "text": "At level 3 and beyond, individuals can pursue more complex challenges and simulate these phases for the love of the game (like a CEO who sells their company, becomes depressed, and starts another one from a more enlightened point of view), and since they create the game, it becomes infinite.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7uno2",
+            "text": "4) Traits",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6t8a8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 1,
+                "offset": 119,
+                "style": "Italic"
+              },
+              {
+                "length": 8,
+                "offset": 166,
+                "style": "Italic"
+              },
+              {
+                "length": 10,
+                "offset": 205,
+                "style": "Italic"
+              }
+            ],
+            "key": "5hsih",
+            "text": "Within each phase, there is a threshold of knowledge, experience, and skill that must be acquired before the next level reveals itself to you. While phases represent vertical development, traits represent horizontal development, or navigating the unknown until you have discovered enough to reach the next phase.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dgai8",
+            "text": "Each quadrant, level, and phase presents different challenges that demand a certain level of skill. That skill requires experimentation and education.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bsu5s",
+            "text": "One can be knowledgeable in fitness, but without practice and experience, they become the fat personal trainer archetype. Their knowledge is admirable, but few people take them seriously, which has it’s pros and cons.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c6pt",
+            "text": "The trap with both vertical (phases) and horizontal (traits) development is boredom and anxiety. If you attempt to jump to a new level of development without the skill and experience to do so, you will become anxious and fail. If you do not attempt to move up a level at all, you will grow bored and resort to comfort and distraction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c1g1m",
+            "text": "Both boredom and anxiety lead to disorder in the mind and remove you from the unfolding flow of evolution. Your life may seem okay, but everything feels dull and meaningless.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7s86b",
+            "text": "That leads us into Channels – a way to combat disorder and make substantial progress.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4v6tg",
+            "text": "5) Channels",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "72mga",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "31ffd",
+            "text": "When you reach the Dissonance Phase of any Level, you gain the ability to leverage a “Channel.”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7kdat",
+            "text": "Think of a Channel as an exciting quest in a video game. A rabbit hole of knowledge or skill. When you can’t stop researching a topic or working on a project and time passes by surprisingly quick.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 74,
+                "style": "Italic"
+              },
+              {
+                "length": 6,
+                "offset": 116,
+                "style": "Italic"
+              }
+            ],
+            "key": "1suuv",
+            "text": "On the Human 3.0 Graph, you can see that one end of the Channel is in the knowledge Trait while the other is in the skill Trait. Usually, a person becomes “obsessed” with learning or building, and that results in rapid experience gain moving them quickly toward their next Level of development within a specific quadrant.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fkaeu",
+            "text": "A few examples would be:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "e2hr0",
+            "text": "Mind – Becoming immersed in a deep meditative state (skill) or following a line of thought that keeps you up at night, resulting in a plethora of ideas that light up your brain (knowledge).",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1fhrk",
+            "text": "Body – You find a new diet, supplement, or methodology and binge-watch all possible content you can about it (knowledge). You become obsessed with running or lifting for a 3-month period, making more gains than you ever have before (skill).",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7ve8t",
+            "text": "Spirit – Mystical experiences. Honeymoon phases. Intimate moments. Finding a philosophy that “clicks” with your current phase of life. And so on.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "f6j0k",
+            "text": "Vocation – Reaching a point of maximum clarity that quickly leads into an exciting career change, product launch, or creative stint (skill). You find the perfect opportunity and can’t stop learning the required skills to start a business (knowledge).",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4q6cm",
+            "text": "The process for entering a Channel is as follows.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 249,
+                "style": "Italic"
+              },
+              {
+                "length": 11,
+                "offset": 413,
+                "style": "Italic"
+              }
+            ],
+            "key": "8lrje",
+            "text": "First, you must reach the Dissonance phase after you fully acclimate to the Level you are in. Once you grow tired of where you are, and if you don’t become numb to your problems, you use your distaste as fuel to push into the unknown. You create an aim or vision or goal within a specific quadrant (like Body). You begin acquiring knowledge and skill. You learn and do. You make mistakes and refine your aim. You experiment enough until you find the Channel that you get sucked into.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 44,
+                "style": "Italic"
+              }
+            ],
+            "key": "55mt5",
+            "text": "You can tell someone is in a Channel by how excited they are when they talk about it, like someone who has reached the point of writing a book where the words can’t stop flowing. They have vision. Their skill and knowledge provide a sense of clarity that allows them to shoot forward in progress.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "co4vf",
+            "text": "When you are in the Dissonance phase, the best advice I can give is to search for excitement and enthusiasm and pursue that without shame, because that shame signals a lower Level of Mind, and you can develop the skill of confidence during that process.",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 492,
+                  "text": "work.AI",
+                  "toIndex": 499
+                },
+                {
+                  "fromIndex": 718,
+                  "text": "perspective.Be",
+                  "toIndex": 732
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 137,
+                "offset": 497,
+                "style": "Bold"
+              },
+              {
+                "length": 16,
+                "offset": 793,
+                "style": "Bold"
+              },
+              {
+                "length": 33,
+                "offset": 635,
+                "style": "Italic"
+              }
+            ],
+            "key": "e8h99",
+            "text": "On “Glitches:”\nThere are certain tactics to force yourself into a Channel or bust through a developmental plateau that we will call “Glitches” – like a glitch in the matrix, if the matrix were the boundaries of Level 1 and 2 until you create your own in Level 3.Psychedelics can force someone into a mystical experience. PEDs can accelerate fitness progress. Moving into an apartment you can’t afford can provide a real deadline, forcing you to learn and do until you make your side business work.AI is the most recent and widely available Glitch that crosses into all domains. It can be used to self-develop or self-destruct rapidly. Taste and discerment is required. AI is only pure good or pure evil from a limited perspective.Be careful with these, as while they accelerate progress, they increase in risk at lower levels of consciousness. If you take psychedelics without prior experience to interpret that altered state, you may go insane. AI psychosis and outsourcing your mind to AI is becoming more prevalent, not because AI is bad, but because it’s like taking steroids. If you haven’t built a base, extensively studied all domains of nutrition, understood all potential interactions, and been training for 5+ years (metaphorically), the AI will have nasty side effects. Even then, many high reward mechanisms in reality come at a cost no matter how careful you are. For certain people with certain goals, one can make a conscious decision to take that risk despite the consequences. For most people, especially in Level 1, they are death sentences.Max out your “natural” potential so you have ample experience and don’t get one-shotted. Knowledge and skill decrease risk.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c91gd",
+            "text": "If you feel lost, you are probably in a Dissonance phase, and if you stick it out, you can find your next Channel and fall back in love with life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c2mt4",
+            "text": "Archetypes & Metatypes",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "es66r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "allnn",
+            "text": "In future letters and videos, we can use the Human 3.0 Graph to understand people (like Jordan Peterson, Andrew Tate, or Alan Watts), or to overcome problems in your life, like not being able to make money or find a partner.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "db4lu",
+            "text": "If you have a specific request for a problem you're facing or a person you want to understand, reply to this letter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9t00e",
+            "text": "In this model, I've included what are called Archetypes and Metatypes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8bcu9",
+            "text": "Archetypes – patterns of people that show up in specific quadrants and levels within those quadrants.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "41obj",
+            "text": "Metatypes – the synthesis of a single person's four archetypes within each quadrant.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6u0ml",
+            "text": "Think of Metatypes as a sort of personality test, but for one’s self-development.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 40,
+                "offset": 93
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "96f2j",
+            "text": "I created a prompt to identify your Metatype, map your development across all quadrants, and find the core problem in your life here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ecbi2",
+            "text": "In the example above, I am only showing 3 archetypes within each quadrant. There are many more than that, so please understand that these are not set in stone. I’m just having fun with these.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8n7tu",
+            "text": "You'll notice that there is a general progression from low consciousness to high consciousness as someone develops themself within a quadrant:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "do0i7",
+            "text": "NPC → Player → Creator in the Mind quadrant describes someone who stops living by the script they were assigned at birth, starts playing their own game, then creates new games to play (similar to \"construct-level\" awareness).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 35,
+                "offset": 24,
+                "style": "Bold"
+              }
+            ],
+            "key": "9vmdr",
+            "text": "Incel → Chad → Sigma or Beta Male → Alpha Male → Sigma Male in the Body quadrant are common archetypes we see in today's world that you can observe in one's behavior and appearance. This can correspond with other areas on the graph or have further causes within the same quadrant. Like how an Incel typically has higher estrogen levels from diet and environment, and how social structures in the Vocation quadrant have led to processed food and microplastics, which further exacerbate that problem on a mass scale.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2uhl4",
+            "text": "Job → Career → Calling is one of many progressions in the Vocation quadrant. Relating to work, this can start with anything nowadays. Some people may not even have a job, or they go into their calling early in life. The key insight about the progression through each level is that they start with low consciousness (Conformist) and have the ability to progress to high consciousness (Synthesist).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 30,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "l5s2",
+            "text": "Religion → Atheism → Mysticism in the Spirit quadrant is a common pattern (not the only pattern) that we see in those raised in a strict religious household, leading to rebellion. Then they rediscover a new perspective on God and loop back around to the truths that were contained in Level 1.",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 247,
+                  "text": "ways.One",
+                  "toIndex": 255
+                },
+                {
+                  "fromIndex": 382,
+                  "text": "thinking.In",
+                  "toIndex": 393
+                }
+              ]
+            },
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 18,
+                "offset": 659
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "59fk4",
+            "text": "Ken Wilber's \"pre-trans fallacy\" occurs when people confuse pre-rational (Conformist) states with trans-rational (Synthesist) states because both appear \"non-rational\" from a conventional rational (Individualist) perspective. This can happen both ways.One can elevate a Level 1 primitive state to Level 3 status, and some often reduce genuine Level 3 development to being primitive thinking.In other words, a \"bible thumper\" with lack of knowledge and experience beyond their childhood conditioning finds it difficult to take a mystic seriously, when the mystic often holds the same truths, but from a more comprehensive perspective.If it helps, think of the IQ bell curve meme.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8plmi",
+            "text": "Of course, this is only one minor example of how developmental progression can play out in the Spirit quadrant. There are various patterns across personal relationships, sports, families, scientific or metaphysical beliefs, and more.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 104,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "5qncc",
+            "text": "There are dozens to hundreds of archetypes within each quadrant, not just the three I displayed in each.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9skqf",
+            "text": "Now, for the example given above, when we plot points of development within each quadrant, level, phase, and trait, we gain a comprehensive understanding of where a certain individual lies. (You can see this in the opaque white shape on the map.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 46,
+                "style": "Bold"
+              }
+            ],
+            "key": "4qase",
+            "text": "This specific example of a person would be at Human 2.0.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "daac5",
+            "text": "How do we come to that?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7hgnn",
+            "text": "For every point in Level 1, they receive 1 point.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4bkfc",
+            "text": "For every point in Level 2, they receive 2.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2gbmh",
+            "text": "For every point in Level 3, they receive 3.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5c94l",
+            "text": "Then, we can divide by the total amount by 12 (the total number of developmental slices on the graph), resulting in 2.0.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4uje",
+            "text": "In this example, we can create a description for their development within each quadrant as follows:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3h2de",
+            "text": "Mind – No longer lives by a script and is close to construct level awareness.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "f5s80",
+            "text": "Body – Ungroomed and has poor habits, but occasionally exudes confidence.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3qp16",
+            "text": "Spirit – Believes in the literal interpretation of God, but is tolerant of atheist friends and peers.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9j7t8",
+            "text": "Vocation – Has a valuable set of education and skills, but is focused on a safe and fulfilling career.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ljhl",
+            "text": "If we were to map more than just 3 Archetypes per quadrant, this would become a lot more complex and comprehensive, but we will save that for future letters.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fnv3p",
+            "text": "Now, if we take those descriptions and merge them into one, we get their Metatype. I plan to use AI for this because I don't want things to be a static \"personality test\" that puts you in one of 16 generalized boxes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fl8er",
+            "text": "In this case, we can consider this person's Metatype to be \"The Outlier.\" In brief, this is someone who has drifted away from mainstream patterns without rebellion, operating from a countercultural lens. They don’t care about their appearance, but this may be False Transformation, as they lack experience in the Body quadrant.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6it7l",
+            "text": "The 3.0 Lifestyle",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4mhmn",
+            "text": "“How does one balance development in all quadrants? Especially if one quadrant exhausts a lot of time, focus, and energy?”",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 33,
+                "style": "Italic"
+              }
+            ],
+            "key": "cev2k",
+            "text": "The ultimate goal is to create a lifestyle where all quadrants are accounted for through problem-solving.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "577mk",
+            "text": "If your Vocation consumes too much of your time so that your Mind is distraught, you are too drained for your Body, and cannot entertain Spirit, that is an obvious problem that you must attempt to solve through knowledge and skill acquisition, creating the chance for a Channel. In this case, one may study business opportunities for an hour every day and make some time for practice. It may take longer than someone else, but once you begin moving through the Phases, you feel more confident that you can decrease or completely eliminate the current job that is taking up your time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d4rfo",
+            "text": "That shift may make another problem more apparent, like having low energy or not being respected by potential clients and customers. Reaching the next level of business may not require more development in business, but in solving problems related to the body, mind, or spirit. Even then, you may build an incredible business and have all the money in the world, but you can have a hole in the middle of your chest due to a lack of meaning in your Vocational pursuits.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3a20p",
+            "text": "By the simple nature of problem-solving (and staying vigilant of distractions that prevent you from noticing them), you create a lifestyle where work becomes play, health is your default state, meaning is abundant, and your mind is on your side.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4rd9q",
+            "text": "If you actually read all the way to the bottom, nice.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 9,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d7lqh",
+            "text": "Join here if you want these articles sent directly to you, just in case the algorithm doesn't feed them to you.",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "entityKey": "a4ef502e-76b0-41e2-883c-77d611fd739b",
+                "url": "https://letters.thedankoe.com"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "entityKey": "95eeb84c-bcdd-4119-bd69-c11abbbadccc",
+                "mediaItems": [
+                  {
+                    "localMediaId": "7",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2023440902182891525"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "e3a10cbf-aae5-4c2b-aa16-14db339d7746",
+                "url": "https://letters.thedankoe.com"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "entityKey": "c2c303a8-0fa6-4656-b9ba-b90a77199691",
+                "url": "https://knowyourmeme.com/memes/iq-bell-curve-midwit"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "entityKey": "cad4871e-66c2-466d-8258-332bb567ad1a",
+                "mediaItems": [
+                  {
+                    "localMediaId": "9",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2023440997284462592"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "entityKey": "6e0785e0-de7a-4c37-9695-9c876a37ddcd"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "entityKey": "6473f12e-d77b-43e0-9be4-921a6ae183ac",
+                "url": "https://letters.thedankoe.com/p/prompt-human-30-self-discovery-and"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "entityKey": "ee37c153-105f-4716-bc2d-99cf44395987",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2023440764244721664"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "7089d1cd-ce07-4ab5-86fa-7e5731c35fd6",
+                "url": "https://letters.thedankoe.com/p/prompt-human-30-self-discovery-and"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "c54b4310-70da-478d-871e-ab46ba0b74b8",
+                "url": "https://letters.thedankoe.com/p/a-complete-knowledge-base-of-human"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "b39c17d8-6356-4bdf-a872-99ad1904a624",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2023440619537100800"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "entityKey": "197a91b4-4b1c-445b-9d7f-99229997b1ce",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2023440834344218629"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "d37e71dd-9b52-4db4-9d37-e13274f335a9"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHBS03csaQAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2023440997284462592",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 77.3,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 6.56,
+                  "rgb": {
+                    "blue": 175,
+                    "green": 255,
+                    "red": 188
+                  }
+                },
+                {
+                  "percentage": 4.04,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 176,
+                    "red": 103
+                  }
+                },
+                {
+                  "percentage": 3.61,
+                  "rgb": {
+                    "blue": 90,
+                    "green": 255,
+                    "red": 118
+                  }
+                },
+                {
+                  "percentage": 1.52,
+                  "rgb": {
+                    "blue": 214,
+                    "green": 255,
+                    "red": 220
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HBS03csaQAAS2XG.jpg",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2023440997284462592"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHBS0p4jaAAAKAAIAAAAAD0o7MAAA",
+          "media_id": "2023440764244721664",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 76.27,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 6.7,
+                  "rgb": {
+                    "blue": 222,
+                    "green": 255,
+                    "red": 228
+                  }
+                },
+                {
+                  "percentage": 4.08,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 173,
+                    "red": 97
+                  }
+                },
+                {
+                  "percentage": 3.62,
+                  "rgb": {
+                    "blue": 177,
+                    "green": 255,
+                    "red": 191
+                  }
+                },
+                {
+                  "percentage": 2.26,
+                  "rgb": {
+                    "blue": 90,
+                    "green": 255,
+                    "red": 118
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HBS0p4jaAAAlVJq.jpg",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2023440764244721664"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHBS0hdea8AAKAAIAAAAAD0o7MAAA",
+          "media_id": "2023440619537100800",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 71.82,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 6.78,
+                  "rgb": {
+                    "blue": 177,
+                    "green": 255,
+                    "red": 190
+                  }
+                },
+                {
+                  "percentage": 6.03,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 183,
+                    "red": 117
+                  }
+                },
+                {
+                  "percentage": 3.23,
+                  "rgb": {
+                    "blue": 160,
+                    "green": 159,
+                    "red": 254
+                  }
+                },
+                {
+                  "percentage": 3.23,
+                  "rgb": {
+                    "blue": 91,
+                    "green": 255,
+                    "red": 118
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HBS0hdea8AA3BNH.jpg",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2023440619537100800"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHBS0t9sbcAUKAAIAAAAAD0o7MAAA",
+          "media_id": "2023440834344218629",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 52.62,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 11.92,
+                  "rgb": {
+                    "blue": 177,
+                    "green": 255,
+                    "red": 191
+                  }
+                },
+                {
+                  "percentage": 10.4,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 174,
+                    "red": 99
+                  }
+                },
+                {
+                  "percentage": 6.87,
+                  "rgb": {
+                    "blue": 89,
+                    "green": 255,
+                    "red": 116
+                  }
+                },
+                {
+                  "percentage": 6.3,
+                  "rgb": {
+                    "blue": 162,
+                    "green": 163,
+                    "red": 254
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HBS0t9sbcAUW8wX.jpg",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2023440834344218629"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHBS0x6abcAUKAAIAAAAAD0o7MAAA",
+          "media_id": "2023440902182891525",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 50.45,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 12.37,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 172,
+                    "red": 98
+                  }
+                },
+                {
+                  "percentage": 11.11,
+                  "rgb": {
+                    "blue": 177,
+                    "green": 255,
+                    "red": 191
+                  }
+                },
+                {
+                  "percentage": 6.98,
+                  "rgb": {
+                    "blue": 89,
+                    "green": 255,
+                    "red": 117
+                  }
+                },
+                {
+                  "percentage": 6.15,
+                  "rgb": {
+                    "blue": 166,
+                    "green": 166,
+                    "red": 255
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1000,
+            "original_img_url": "https://pbs.twimg.com/media/HBS0x6abcAUYi4G.jpg",
+            "original_img_width": 1277
+          },
+          "media_key": "3_2023440902182891525"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}

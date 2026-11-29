@@ -1,0 +1,1115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedankoe/status/2125643815122002300",
+    "id": "2125643815122002300",
+    "text": "https://x.com/i/article/2125643359721295872",
+    "raw_text": {
+      "text": "https://t.co/4CUYOiKEfb",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/4CUYOiKEfb",
+          "replacement": "https://x.com/i/article/2125643359721295872",
+          "display": "x.com/i/article/2125…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thedankoe",
+      "url": "https://x.com/thedankoe",
+      "id": "256523056",
+      "followers": 1099440,
+      "following": 960,
+      "likes": 82106,
+      "media_count": 1288,
+      "name": "DAN KOE",
+      "description": "if you’re a creator, you should probably be using @edendotso",
+      "raw_description": {
+        "text": "if you’re a creator, you should probably be using @edendotso",
+        "facets": []
+      },
+      "location": "the goods:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/256523056/1711767394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1845856303174037504/Q7ZZqVFa_200x200.jpg",
+      "joined": "Wed Feb 23 14:25:39 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://thedankoe.eden.so",
+        "display_url": "thedankoe.eden.so"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 281,
+    "retweets": 1516,
+    "likes": 11116,
+    "bookmarks": 21092,
+    "quotes": 411,
+    "created_at": "Wed Nov 25 17:32:32 +0000 2026",
+    "created_timestamp": 1795627952,
+    "possibly_sensitive": false,
+    "views": 1491041,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-11-25T17:32:32.000Z",
+      "modified_at": "2026-11-25T17:32:32.000Z",
+      "id": "2125643359721295872",
+      "title": "The deep work routine that changed my life (1 hour every morning)",
+      "preview_text": "If you can spend 8 hours building someone else’s dream, you can spend 1 hour building your own.\nBut how you use that 1 hour determines everything.\nIf you were to focus on the one thing that leads to",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHX/NnirbkAAKAAIAAAAAD0o7MAAA",
+        "media_id": "2125643628349722624",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 74.2,
+                "rgb": {
+                  "blue": 3,
+                  "green": 3,
+                  "red": 3
+                }
+              },
+              {
+                "percentage": 20.08,
+                "rgb": {
+                  "blue": 136,
+                  "green": 132,
+                  "red": 131
+                }
+              },
+              {
+                "percentage": 10.77,
+                "rgb": {
+                  "blue": 192,
+                  "green": 191,
+                  "red": 190
+                }
+              }
+            ]
+          },
+          "original_img_height": 1165,
+          "original_img_url": "https://pbs.twimg.com/media/HX_NnirbkAATmVX.jpg",
+          "original_img_width": 2912
+        },
+        "media_key": "3_2125643628349722624"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8euse",
+            "text": "If you can spend 8 hours building someone else’s dream, you can spend 1 hour building your own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "315t5",
+            "text": "But how you use that 1 hour determines everything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2slpr",
+            "text": "If you were to focus on the one thing that leads to the most progress toward your ideal life, for 1 hour a day, first thing in the morning when your mind is clear and distractions are minimal, for 6-12 months, that’s 365 potential hours invested in the life you want. You can do far more than you think in that amount of time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8r5gq",
+            "text": "For most of my life, I worked 2-4 hours a day.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1p8m9",
+            "text": "I feel like influencers flexing their millions put a sour taste in people’s mouth, but for the sake of results, I’ll flex a bit. Those 2-4 hours are exactly how I built an audience that’s closing in on 5 million followers across all platforms, and I’ve made just around $10m from my personal brand alone, not my other companies. That’s the time I used to put out posts, articles, newsletters, YouTube videos and podcasts. That’s also how I wrote 2 books with 2 more on the way - no AI writing involved.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cvnq4",
+            "text": "And when I had a 9-5 job, I didn’t have 12 hours a day to make my side business a success. I had 1-2 hours, and a few more on the weekend.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4rtor",
+            "text": "If you want the stupid simple deep work routine, go ahead and skip to the last section of this letter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "qt79",
+            "text": "But if you have a greater attention span than a goldfish, and understand that the “actionable advice” you crave so bad means nothing without context, I would encourage you to read every section. Bookmark this if you are short on time and set a reminder to come back to it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1jils",
+            "text": "You are free to skip to the later sections, but if you have a greater attention span than a goldfish, I would encourage you to read every section. Bookmark this if you are short on time and set a reminder to come back to it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5v7jf",
+            "text": "Let’s discuss why busy people end up on the bottom, why pursuing anything but your life’s work is a waste of time - especially as jobs go extinct slowly then all at once, and finally, how to structure your day not only for maximum productivity, but for maximum leverage.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "32nn3",
+            "text": "Enjoy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6lb74",
+            "text": "I – For most of human history, the busiest people were the lowest status.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8lcm",
+            "text": "Aristotle said we work so that we can have leisure, and that without it no one becomes wise.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fq8n2",
+            "text": "Seneca said that the busiest people were often the least accomplished, because they spent their days on everything except their own lives.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fmru4",
+            "text": "Leisure used to be a mark of status while busyness was a mark of obligation. Busyness belonged to slaves, serfs, and laborers who worked from sunrise to sundown.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cspu2",
+            "text": "At some point in the last century, that flipped.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fm6gd",
+            "text": "“I’m so busy” became a badge of honor, even when most people knew they were working on nothing meaningful, with nothing to show except time invested in someone else’s vision.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7bv9",
+            "text": "I believe that this flip will happen again.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "452r6",
+            "text": "Soon, it will be seen (more than it already is) as low status to be glued to your computer, sending messages back and forth to Claude all day. We all have big dreams and aspirations, but it requires a certain level of creativity to achieve those dreams without 12 hours of “hard work” as your main strategy.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fmqmt",
+            "text": "Time for thinking, strategizing, and creativity will be the mark of high status. In many cases, it will be reserved for the rich.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ccq2",
+            "text": "Now, when I say I worked 2-4 hours a day above, that was somewhat of a lie.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "feobq",
+            "text": "As a writer, if you were to add up the time I spend walking, reading, learning, thinking, and even sleeping... I “work” 24 hours a day. Because all of those activities fuel the quality of my writing, and one hour of writing a day can reach millions of people, and if a fraction of those people purchase from me or my business, I can make millions of dollars. Some people can’t wrap their head around this, because their income is tied to their time spent doing labor. They do not earn from the creative ability of their mind, which will only become more and more of a requirement in the future.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 4,
+                "offset": 34
+              },
+              {
+                "key": 1,
+                "length": 13,
+                "offset": 307
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cja4t",
+            "text": "This is mostly why we’re building Eden. It is where you grow your audience and build a digital business. It’s where you sell your products, save all your ideas and bookmarks, and turn those unique ideas into content. If that content gets traction, then you promote your work and get paid for it. There’s a ￼30 day sprint that walks you through all of this. It’s a measly $5.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d29so",
+            "text": "II - The historical normal is to be self-employed, working a job was a temporary glitch.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ibd1",
+            "text": "Specialization is in fact only a fancy form of slavery wherein the ‘expert’ is fooled into accepting his slavery by making him feel that in return he is in a socially and culturally preferred, ergo, highly secure, lifelong position.\n\n– Buckminster Fuller",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pm84",
+            "text": "During Industrialization, everything became a factory.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8bp36",
+            "text": "Schools included.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ani67",
+            "text": "The sole purpose of a school system is to prepare children for the jobs of its time, and the jobs at the time were factory jobs - and I can’t help but wonder how education is going to look when the jobs of our time drastically change, or just become meaningless. I believe we are heading into a Second Renaissance, but I’ll save that for later.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d67qh",
+            "text": "Bells marked the start and end of the day. Kids are grouped by age, like batches. Subjects are split up, like an assembly line. Grades and tests were quality checks. Students were rewarded for doing what they were told, on someone else’s schedule, toward someone else’s goal.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3eunm",
+            "text": "Everyone reading this likely went through this system.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "50qbc",
+            "text": "And since the mind is shaped through conditioning, and our identity latches onto that which provides us security and comfort, we are all in some way unconsciously tied to a style of work that was only an experiment.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "23tkj",
+            "text": "The modern concept of a job is only 100-200 years old. Homo sapiens are 300k years old. Working 9-5, being paid a wage, and having your worth attached to your title is not normal, and it definitely isn’t beneficial to how our brains are wired. Life quickly becomes mechanical.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 18,
+                "style": "Italic"
+              }
+            ],
+            "key": "9aln6",
+            "text": "Work used to mean owning your work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 99,
+                "style": "Italic"
+              }
+            ],
+            "key": "340t",
+            "text": "In 1800, most Americans were farmers, farm workers, or ran a family business. The word “job” meant one piece of work until the late 1700s. It did not mean 40+ years of your life.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4dgo1",
+            "text": "The Renaissance ideal was the “universal man” who did many things well. Craftsmen worked under a guild, progressing from apprentice to journeyman to master. “Masterpiece” first meant the work you made to prove you were a master.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 142,
+                "style": "Italic"
+              }
+            ],
+            "key": "23jni",
+            "text": "I believe history is repeating itself, as it always does, and we are entering the era of the craftsman. A craftsman’s worth was determined by how they used their tools. Today a laptop, the internet, and AI are cheap tools anyone can own. The craft they pursue, their vision for their work, and obsession over the details is what makes the difference. Anyone can build anything, but attention is finite, so only those who treat their work as their life’s work, pouring their heart and soul into what they do will rise above.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 3,
+                "style": "Italic"
+              }
+            ],
+            "key": "c7uud",
+            "text": "In The Third Wave, Alvin Toffler had a similar theory.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ejusd",
+            "text": "He called it the Electronic Cottage, which he saw as the third wave of work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 239,
+                "style": "Italic"
+              }
+            ],
+            "key": "6a4f6",
+            "text": "The first wave was farming, people mostly made what they used. The second wave was the factory, which split people into producers and consumers. The third wave is information and computers, where work moves back home. We once again become creators.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5c44k",
+            "text": "His argument is that a lot of work was “cottage industry,” where families spun, wove, and made goods at home. The factory pulled work out of the home and into one big building. He predicted that computers would reverse that and bring work home again (I’m sitting in my office, in my underwear, at 10:09 am, writing this, by the way).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bu10b",
+            "text": "During the First Wave most people consumed what they themselves produced. They were neither producers nor consumers in the usual sense. They were instead what might be called prosumers.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4cqhj",
+            "text": "I believe that’s what a creator is. Not a content creator per se, although social media is where a creator would find their audience in today’s world, until social media is replaced with another form of media.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f99sb",
+            "text": "A friend I have online sells cotton apparel because he is against polyester clothing. I can get my apparel from him. Another online friend teaches philosophy, I can get my education from him. Another sells software. Another sells and ships baked goods. So on and so forth. I can pursue my interests and find a wedge in a digital tribe that I can contribute best to - we call this a “niche.” The creator economy has had its ups and downs, but at the end of the day, I see it as a digital society where we can learn, earn, create, and contribute to each other’s lives. That is the modern renaissance lifestyle.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 32,
+                "style": "Italic"
+              }
+            ],
+            "key": "a84e",
+            "text": "Marshal McLuhan called this the global village where our specialist and fragmented civilization begins to retribalize.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 57,
+                "style": "Italic"
+              }
+            ],
+            "key": "6g3g1",
+            "text": "If you have any desire to pursue your interests, do what you want with your life, and become adaptable enough to not have to worry about job loss:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9bjga",
+            "text": "III – I’m begging you to go all in on your life’s work",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4uotd",
+            "text": "There are almost 7B people on this planet. Someday, I hope, there will be almost 7B companies.\n\n– Naval Ravikant",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3u90m",
+            "text": "If you are up to date with tech and AI, you’ve probably heard something like this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a2lnm",
+            "text": "Software is dead. Info is dead. Companies are dead. Everything is dead. Everyone is just going to build their own software and get the information they need with AI.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "crvbq",
+            "text": "So what do you do when it feels worthless to even start?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "usek",
+            "text": "First, everything is not dead. Social media is great at keeping you complacent.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 33,
+                "offset": 131
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3iq8p",
+            "text": "Jake Paul, of all people, has pivoted to the info space - look at his business YouTube channel, because frankly they are still the best way for creators to monetize, even when AI has all information (hint: if someone doesn’t know what to ask AI, and they don’t know what good advice looks like, then they won’t get the information they need - humans will be proxies for education and information for people who resonate with their point of view.)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6es3q",
+            "text": "Second, considering people don’t even cook their own food and pay far too much for Uber Eats, I highly doubt they will build their own software. Building a tool to replace a $10-20 subscription instead of focusing on one lever-moving action that makes $1000 an hour is foolish.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 12,
+                "offset": 152
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 254,
+                "style": "Italic"
+              }
+            ],
+            "key": "4rtej",
+            "text": "Plus, I would rather pay someone who’s made it their life’s work to create the best, say, content scheduling app than build one myself (although that’s what I built), there aren’t going to be 1000 content schedulers in the future. I would rather pay the craftsman who is going to obsess over the details, because obsessing over the details myself would just distract me from moving my own priorities forward.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 3,
+                "offset": 124,
+                "style": "Italic"
+              },
+              {
+                "length": 15,
+                "offset": 299,
+                "style": "Italic"
+              }
+            ],
+            "key": "2nnr",
+            "text": "“Anyone can build anything” is the greatest distraction of our time when we are all painfully aware that long-term focus on one meaningful goal with high potential payoff is what leads to the greatest result and most fulfillment. The future isn’t everyone building everything, but everyone building their one thing and trading with each other. A global village.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d70mj",
+            "text": "In that case, the best course of action is to discover what your life’s work is, and use the tools available to you to build it and spread it to an audience of people who resonate with your mission.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ucph",
+            "text": "Your “life’s work” is work that allows you, specifically, to unleash the full creative ability of your mind, so that you have a vessel for your potential and contribute to humanity at your fullest.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "257u",
+            "text": "It is difficult to label exactly what your life’s work is. It isn’t something you need to name. People get hung up on knowing exactly what they do as their life’s work. This isn’t a job. It’s not a set string of tasks. It’s a path in the unknown. It is a way of life where your learning, thinking, and acting are in harmony, and you are contributing to yourself and the world in a way only you can.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "92tps",
+            "text": "That means the work you choose must be something you have a deep interest in, and allows for near-infinite upward movement.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2pc3s",
+            "text": "In other words, you’ll probably have to become an entrepreneur of some form.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ffum3",
+            "text": "Because with a “job,” as we define it today, there tends to be a low skill ceiling. You reach a point where you’ve learned enough to coast, the work becomes repetitive and mundane, and you get bored with no freedom to grow into your next shell, until even that shell becomes too constrained, so you overindulge in degenerative activities.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8mitt",
+            "text": "The question then is:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3rveo",
+            "text": "How do you find the thing that you, specifically, were meant to do?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2n4n7",
+            "text": "And how do you turn that into your work so that you can comfortably survive and reap the meaning that comes from impacting others?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "393j7",
+            "text": "IV – One hour a day. One meaningful project. One vision for the future.",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3kgo3",
+            "text": "Code and media are permissionless leverage. They’re the leverage behind the newly rich. You can create software and media that works for you while you sleep.\n\n– Naval Ravikant (again)",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d8b7r",
+            "text": "To tie this all together:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4it65",
+            "text": "Non-busyness is the new mark of status, and it is required for true creative thinking",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3vhq4",
+            "text": "The pendulum is swinging back to self-employment and entrepreneurship being the norm, take advantage early",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "71um5",
+            "text": "If you want to compete, you must pursue your life’s work - you must dedicate yourself to one thing, avoid distractions, not try to build everything, and focus on quality and craftsmanship - or else you will be bucketed in with everyone else producing slop",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 62,
+                "style": "Italic"
+              }
+            ],
+            "key": "4g8f9",
+            "text": "All of these things are arguing the importance of one thing - leverage.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "335gv",
+            "text": "Leverage is getting more of a result per hour of effort, because something other than your time keeps doing the work after you stop.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8negc",
+            "text": "Creative thinking, entrepreneurship (freedom of work), and experience are necessary pre-requisites to leverage. It is the only way to compete in a world of ‘everyone can do anything.’ Committing to anything but your life’s work is a death sentence.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3jntu",
+            "text": "At a job, the employee mindset you adopt conditions your mind to be anti-leverage. And most people have this way of thinking deeply ingrained in them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "es707",
+            "text": "Most people need to be told what to do. They have difficulty accepting that anything can be figured out through the process of trial and error - that’s how the world as we know it came to be, and people did in fact do incredible things before there were instruction manuals for doing them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "145gf",
+            "text": "Most people can’t dissociate time from money. They see a task’s worth as flat, because as long as they show up for 40 hours a week, they’ll get a paycheck. They cannot fathom that there is some way to make an entire months worth of their income in an hour, if they simply focused only on the tasks with the highest leverage.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6vmug",
+            "text": "As an example, I can publish an X article, and that article can somehow amass a freakish 260 million views, and 1% of those people visit a product page, and 1% of them purchase that product for $150, that’s $3.9 million.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fa80j",
+            "text": "But those are crazy numbers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2gt62",
+            "text": "What if you post consistently, to the point of generating a few hundred thousand impressions a month (not that hard to do, if you learn and actually try and don’t quit after 2 weeks - it takes longer than 2 weeks to get good at something silly), and you understand that you can tweak the post, the landing page, and the offer to increase conversions to an “okay” 2.5%, then that’s more money than you’d know what to do with.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dnfr4",
+            "text": "That’s leverage.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "741q3",
+            "text": "You have posts that generate traffic, and you have a product that sells while you sleep. Both are in alignment with your life’s work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "28sbb",
+            "text": "It’s like dating. If you (the product) are valuable, but you don’t put yourself in front of men/women (traffic), then you aren’t going to get a date. It’s obvious. If you (the product) aren’t valuable, and you put yourself in front of a ton of men/women (traffic) then you probably won’t get a date either, at least not one that you want.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "berqp",
+            "text": "Outside of finding what your life’s work is, those are quite literally the only things that matter. Improving what you offer - a product or service - and iterating on your posts, ads, sponsorships or whatever else you use to generate traffic. For someone who doesn’t have capital to invest or a proven offer, your best bet is organic posts on social media.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 21,
+                "offset": 12
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5jo6t",
+            "text": "I made this Life’s Work Finder AI that interviews you to find your life’s work, then tells you what your content topics could be, and what first product you could sell, then helps you set it all up in Eden to start posting and selling.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4khgn",
+            "text": "Translating this - what do you actually do?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cmc9p",
+            "text": "Block out 1 hour a day.\n\nWork on 1 meaningful project.\n\nAim for 1 vision for your future.\n\nTake it 1 day at a time, for 1 year.\n\n1 hour of deep work is better than 0 hours, and you can drastically change your life in 365 hours.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4cvpt",
+            "text": "Then, increase to 2 hours, maybe even 3. You’ll have other work to do as well, but I’m more worried about focusing on executing the highest priority, highest leverage task first thing in the morning to ensure it gets done.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ioo6",
+            "text": "Because when was the last time you asked yourself, before you started working, if I were to do one thing today, what would take me the furthest to my goal?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eacla",
+            "text": "Probably never.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fv34g",
+            "text": "So what do you do during that one hour?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ampur",
+            "text": "If you don’t have a product, build one during that hour.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4rdc0",
+            "text": "Once you have the product, start writing content.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ngva",
+            "text": "That’s how businesses are built right now.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dtrr",
+            "text": "Look at Jordan Peterson, Andrew Huberman, and the rest. They probably don’t register themselves as “content creators” or “personal brands.” They have a deep obsession with their interests, they share their learnings and worldview with the world in hopes of helping people.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3qhf3",
+            "text": "They use content as the way to capture attention, because that’s where the attention is right now. It doesn’t matter if you don’t like social media - good luck building a business with the newspaper or radio as your distribution.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4g5sc",
+            "text": "I’ll write more on this in future articles.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 15,
+                "offset": 30
+              },
+              {
+                "key": 6,
+                "length": 4,
+                "offset": 107
+              },
+              {
+                "key": 7,
+                "length": 4,
+                "offset": 184
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "a68cn",
+            "text": "For now, you can find more of my writing here, use Eden to grow your audience and start an online business here, and use the Life’s Work Finder to implement everything we talked about here.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dr1rf",
+            "text": "– Dan",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/ai/13e35ea2-85fa-4db2-85b6-1d23c7eb2857?via=eden-f136db14df6d"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "url": "https://letters.thedankoe.com/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://eden.so/sprint"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "url": "https://eden.so/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://eden.so/features/store"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "url": "https://app.eden.so/ai/13e35ea2-85fa-4db2-85b6-1d23c7eb2857?via=eden-f136db14df6d"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "url": "https://eden.so/features/scheduling/"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          }
+        ]
+      },
+      "media_entities": []
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  }
+}
