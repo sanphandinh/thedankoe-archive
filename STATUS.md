@@ -63,3 +63,7 @@ Rate limits: 30 reads/min, 1000/day, max 25 results per `search_posts_all` call.
 - 2026-10-20 — The influencer is dead. The Age of Experience is here. (`2112586533610156368`, full, fxtwitter-blocks)
 - 2026-11-03 — The most lucrative AI business to start in 2027 (`2117664712532123680`, full, fxtwitter-blocks)
 - 2026-11-25 — The deep work routine that changed my life (1 hour every morning) (`2125643815122002300`, full, fxtwitter-blocks)
+
+## Vietnamese translations
+
+- Full Vietnamese translations of all 23 articles live in `articles-vi/` (same filenames as `articles/`). Added 2026-11-29.
