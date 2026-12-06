@@ -1,6 +1,6 @@
 ---
 title: "Life is a mind game. Here's how you win."
-title_vi: "Đời là một trò chơi tâm trí. Đây là cách để thắng."
+title_vi: "Đời là một trò chơi của tâm trí — và đây là cách thắng nó"
 english: "../articles/2026-04-26_life-is-a-mind-game-heres-how-you-win.md"
 id: "2048462348676124766"
 article_id: "2048461779337195520"
@@ -18,7 +18,7 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Đời là một trò chơi tâm trí. Đây là cách để thắng.
+# Đời là một trò chơi của tâm trí — và đây là cách thắng nó
 
 ![Cover](../media/2048462348676124766_cover.jpg)
 
@@ -26,349 +26,349 @@ body_source: "fxtwitter-blocks"
 
 > At some point, usually in your 20s, you’ll notice that the people around you stop believing in themselves. And no matter how hard you try, you can’t save them. By all means, do not let it infect your mind. Stay on your path.
 >
-> (Tới một lúc, thường là ở tuổi 20, bạn sẽ nhận ra những người quanh mình ngừng tin vào chính họ. Và dù cố đến đâu, bạn không cứu được họ. Dù sao đi nữa, đừng để chuyện đó nhiễm vào cái đầu bạn. Hãy ở lại trên đường của mình.)
+> (Đến một lúc, thường là ở tuổi đôi mươi, bạn sẽ thấy những người quanh mình không còn tin vào chính họ nữa. Và dù cố đến đâu, bạn cũng không cứu được họ. Bằng mọi giá, đừng để điều đó lây sang tâm trí bạn. Cứ đi tiếp con đường của mình.)
 
-Tôi đã nhấm nháp suy nghĩ đó vài ngày trước.
+Mấy ngày trước, tôi cứ ngẫm mãi về ý nghĩ đó.
 
-Và càng nghĩ, vấn đề càng đi sâu.
+Càng nghĩ, tôi càng thấy vấn đề sâu hơn nhiều.
 
-Tôi không thể không nhận ra rằng quá nhiều người ở độ tuổi 20 tới 35 rơi vào cái vòng độc hại rõ như ban ngày.
+Tôi không thể không nhận ra: quá nhiều người trong độ tuổi 20 đến 35 rơi vào một vòng luẩn quẩn lộ liễu đến khó tin.
 
-Bạn được một nguồn bên ngoài kích động lực.
+Bạn có động lực từ một nguồn bên ngoài.
 
 Một video, một cuốn sách, một cuộc trò chuyện, bất cứ thứ gì.
 
-Bạn cảm giác đây là khoảnh khắc của mình. Bạn all-in.
+Bạn thấy đây chính là khoảnh khắc của mình. Bạn dốc toàn lực.
 
-Bạn bắt đầu business.
+Bạn bắt đầu việc kinh doanh.
 
-Bạn bắt đầu tập.
+Bạn bắt đầu tập luyện.
 
-Bạn bắt đầu học kỹ năng.
+Bạn bắt đầu học một kỹ năng.
 
-Nhưng rồi, đều như đồng hồ, 2 ngày, một tuần, 2 tuần sau... bạn tụt.
+Nhưng rồi, đều như vắt tranh, 2 ngày, một tuần, 2 tuần sau... bạn lại tụt.
 
-Bạn quay lại đời mình đã thề là ghét, dễ tới mức đáng sợ.
+Bạn quay về cuộc đời mà mình từng thề là ghê tởm nó, dễ dàng đến lạ.
 
-Như thể nghiện nó. Như thể bạn *thích* nó hơn đời mình vừa nói là muốn. Như thể ham muốn đổi đời chỉ là một dạng dopamine rẻ khác, bạn không cưỡng được.
+Như thể bạn nghiện nó. Như thể bạn *thích* nó hơn cuộc đời mình vừa nói là muốn sống. Như thể khát khao đổi đời chỉ là một dạng dopamine rẻ tiền khác mà bạn không cưỡng nổi.
 
-Đời tiếp tục.
+Cuộc đời vẫn trôi.
 
-Bạn nhận một cú động lực nữa.
+Bạn lại có thêm một cú hích động lực.
 
-Bạn bắt đầu lại, từ số không.
+Bạn bắt đầu lại, từ con số không.
 
-Vòng lặp lại. Bạn bực, nhưng chưa đủ để đóng đinh sự thay đổi.
+Vòng lặp lặp lại. Bạn bực bội, nhưng chưa bực đủ để sự thay đổi thành thật.
 
-Rồi bạn tỉnh. Một, hai, mười năm sau.
+Rồi bạn tỉnh ra. Một, hai, mười năm sau.
 
-Chuyện gì đang diễn ra?
+Chuyện gì đang xảy ra vậy?
 
-Vì sao chuyện này phổ biến đến vậy?
+Sao chuyện này lại phổ biến đến thế?
 
-Vì sao đổi đời khó đến chết tiệt vậy?
+Sao đổi đời lại khó đến chết tiệt như vậy?
 
-Tôi sẽ nói vì sao, và đó không phải thứ bạn đã nghe. Một video nữa về năng suất, động lực, kỷ luật, hay dopamine thậm chí không giải được nửa phương trình. Bạn đã xem đủ những cái đó, và chẳng gì đổi.
+Tôi sẽ nói cho bạn biết vì sao. Và đó không phải thứ bạn từng nghe trước đây đâu. Thêm một video về năng suất, động lực, kỷ luật hay dopamine cũng không giải nổi một nửa bài toán. Bạn xem đủ những thứ đó rồi, và chẳng có gì thay đổi.
 
-Ta cần đào sâu hơn nhiều, nhiều hơn nữa, vào cái đầu.
+Chúng ta cần đào sâu hơn rất, rất nhiều vào tâm trí.
 
-Tới cuối lá thư này, tôi hy vọng bạn sẽ có thứ cần để nhận những phẩm chất của một người thành công vượt bậc.
+Đến cuối lá thư này, tôi hy vọng bạn sẽ có đủ thứ cần thiết để mang những phẩm chất của một người thành công vượt trội.
 
-Cụ thể, một người có phẩm chất đáng ngưỡng mộ này:
+Cụ thể là phẩm chất đáng ngưỡng mộ này:
 
-Làm việc với cường độ khổng lồ trên những thứ quan trọng với bạn, và quan trọng hơn, *lạ lùng đến mức không bị làm phiền khi những thứ đó không chạy.*
+Làm việc với cường độ khủng khiếp vào những thứ quan trọng với bạn. Và quan trọng hơn, *bình thản một cách lạ lùng khi những thứ đó không thành.*
 
-Nếu bạn thật sự cố hiểu lá thư này, chứ không chỉ đọc để gom kiến thức, đời bạn sẽ trông khác rất mạnh trong 3–6 tháng.
+Nếu bạn thật sự cố hiểu lá thư này, thay vì chỉ đọc để gom kiến thức, thì trong 3–6 tháng tới, cuộc đời bạn sẽ khác hẳn.
 
-## Cái đầu là một tập hợp các chiến lược sống sót, đó là lý do đổi nó khó đến vậy
+## Tâm trí là một tập hợp các chiến lược sinh tồn — đó là lý do thay đổi nó khó đến vậy
 
-Sống sót là động cơ máy móc, thường vô thức, đứng sau mọi suy nghĩ, cảm xúc, và hành động.
+Sinh tồn là cỗ máy thầm lặng, thường là vô thức, đứng sau mọi suy nghĩ, cảm xúc và hành động.
 
-Mọi thứ bạn nghĩ, cảm, hoặc làm đều bám rễ ở sống sót.
+Mọi thứ bạn nghĩ, cảm thấy hay làm đều bắt nguồn từ sinh tồn.
 
-Tôi nhắc lại, toàn bộ trải nghiệm làm người của bạn, ngay lúc này, đang được sống sót chỉ đạo. Đây là một trong những chủ đề quan trọng nhất bạn có thể hiểu để đổi đời, vì nó là *gốc* của thứ đang giữ bạn nguyên.
+Tôi nhắc lại: toàn bộ trải nghiệm làm người của bạn, ngay lúc này, đều do sinh tồn điều khiển. Đây là một trong những chủ đề quan trọng nhất bạn cần hiểu nếu muốn đổi đời. Vì nó là *gốc rễ* của thứ đang giữ bạn đứng yên.
 
-Có hai kiểu sống sót.
+Có hai loại sinh tồn.
 
-Người ta thường chỉ nghĩ tới kiểu thứ nhất.
+Người ta thường chỉ nghĩ đến loại thứ nhất.
 
-1. **Sống sót thể chất** — Như động vật, ta cố tái tạo thông tin trong gene. Việc này phần lớn đã được giải trong thế giới hôm nay. Phần lớn người đọc bài này không lo bị ăn thịt hay chết đói.
-2. **Sống sót tâm lý/khái niệm** — Ta cũng cố tái tạo thông tin trong ý thức. Ta cảm thấy thôi thúc bảo tồn bản sắc phi vật lý. Những ý, niềm tin, thực hành, và thế giới quan định hình cái đầu.
+1. **Sinh tồn thể chất** — Như động vật, chúng ta cố nhân bản thông tin trong gene của mình. Ở thế giới ngày nay, chuyện này phần lớn đã được giải quyết. Đa số người đọc bài này không lo bị ăn thịt hay chết đói.
+2. **Sinh tồn tâm lý/khái niệm** — Chúng ta cũng cố nhân bản thông tin trong ý thức của mình. Chúng ta muốn bảo tồn bản sắc phi vật chất của mình: những ý tưởng, niềm tin, thói quen và thế giới quan định hình tâm trí.
 
-Để hiểu điều này, ta cần hiểu đại ý của tiến hóa.
+Để hiểu điều này, chúng ta cần nắm ý chính của tiến hóa.
 
-Hàng tỷ năm trước, một số phân tử tự sao chép tồn tại. Một số sao chép thành công hơn số khác. Những cái tình cờ xây được cấu trúc bảo vệ quanh mình (thành tế bào, rồi tế bào, rồi cơ thể đa bào) sao chép nhiều hơn những cái không làm vậy.
+Hàng tỷ năm trước, đã có những phân tử tự sao chép. Một số sao chép thành công hơn số khác. Những phân tử tình cờ xây được lớp bảo vệ quanh mình (thành tế bào, rồi tế bào, rồi cơ thể đa bào) thì sao chép nhiều hơn những phân tử không làm được vậy.
 
-Qua hàng tỷ vòng lặp, bạn có một thế giới đầy gene rất giỏi xây thân thể vật lý có khả năng sống sót.
+Qua hàng tỷ vòng lặp, bạn có một thế giới đầy những gene rất giỏi xây nên cơ thể vật chất có khả năng sống sót.
 
-Rồi ý thức con người thành chuyện có thật.
+Rồi ý thức con người xuất hiện.
 
-Đừng hỏi tôi thế nào. Tôi không biết.
+Đừng hỏi tôi bằng cách nào. Tôi không biết.
 
-Nhưng cùng quá trình tiếp tục.
+Nhưng cùng một quá trình vẫn tiếp diễn.
 
-Ta có gene đã được chọn lọc và tự sao chép.
+Chúng ta có gene, được chọn lọc và tự sao chép.
 
-Rồi ta có *meme*. Bạn có thể nghĩ chúng như gene cho cái đầu.
+Rồi chúng ta có *meme*. Bạn có thể hình dung chúng như gene dành cho tâm trí.
 
-Tôi không nói tới meme bạn thấy trên Instagram rồi gửi bạn. Tôi nói tới nghĩa gốc, do Richard Dawkins đặt, được định nghĩa là “các đơn vị văn hóa lan từ đầu này sang đầu khác.”
+Tôi không nói đến meme bạn thấy trên Instagram rồi gửi cho bạn bè. Tôi nói đến nghĩa gốc, do Richard Dawkins đặt ra, được định nghĩa là “những đơn vị văn hóa lan truyền từ tâm trí này sang tâm trí khác.”
 
-Meme là chất vải của thế giới xã hội.
+Meme là chất liệu dệt nên thế giới xã hội.
 
-Meme là những ý, từ, ngôn ngữ, khái niệm, niềm tin, và thế giới quan cho phép bạn hiểu và sống sót trong thế giới.
+Meme là những ý tưởng, từ ngữ, ngôn ngữ, khái niệm, niềm tin và thế giới quan giúp bạn hiểu thế giới và sống sót trong đó.
 
-Khi còn nhỏ, bố mẹ lan meme của họ sang bạn. Niềm tin của họ, ý của họ về thành công nghĩa là gì, ý của họ về thất bại nghĩa là gì, và ngôn ngữ họ nói, cho phép bạn giao tiếp trong *văn hóa của bạn.* Phần lớn những thứ này được cài vào đầu trước khi bạn kịp chất vấn chúng. Bạn chỉ nghĩ “đời là vậy,” trong khi thực ra đó là một quá trình chọn lọc tự nhiên đã dẫn tới cách ta nói, quan hệ, và giao tiếp hôm nay.
+Khi còn nhỏ, bố mẹ truyền meme của họ sang bạn. Niềm tin của họ. Quan niệm của họ về thành công là gì, thất bại là gì. Và ngôn ngữ họ nói, thứ giúp bạn giao tiếp trong *văn hóa của mình*. Phần lớn những thứ đó đã được cài vào đầu bạn trước cả khi bạn kịp chất vấn chúng. Bạn chỉ nghĩ “đời là vậy thôi”, trong khi thật ra đó là kết quả của một quá trình chọn lọc tự nhiên, thứ đã dẫn đến cách chúng ta nói năng, quan hệ và giao tiếp ngày nay.
 
-Rồi bạn đi học. Bạn được thưởng vì thành tích tốt, đóng đinh một số meme có lợi cho mục tiêu sống sót của xã hội, và bị phạt vì thành tích xấu để bạn không thành mối đe dọa.
+Rồi bạn đi học. Bạn được thưởng khi học tốt, và điều đó củng cố những meme có lợi cho mục tiêu sinh tồn của xã hội. Bạn bị phạt khi học kém, để bạn không trở thành mối đe dọa.
 
-Bộ meme nguy hiểm nhất lúc này là bộ cổ điển *đi học, kiếm việc, nghỉ hưu ở tuổi 65,* đại diện đỉnh của thành công. Bất cứ thứ gì kém hơn đều bị những người chưa tiến hóa khỏi bộ meme công nghiệp coi là thất bại. Trong thế giới hôm nay, với tiến bộ nhanh và AI, những cái đó không còn có lợi cho thành công và sống sót. Văn hóa đang tiến hóa.
+Bộ meme nguy hiểm nhất lúc này là bộ kinh điển *học hành, kiếm việc, nghỉ hưu ở tuổi 65* — được coi là đỉnh cao của thành công. Bất cứ thứ gì kém hơn đều bị những người chưa tiến hóa khỏi bộ meme thời công nghiệp coi là thất bại. Trong thế giới ngày nay, với tốc độ tiến bộ chóng mặt và AI, những thứ đó không còn có lợi cho thành công và sinh tồn nữa. Văn hóa đang tiến hóa.
 
-Một cơ chế sống sót quan trọng của meme là các thể chế và hệ tư tưởng. Ta tạo những cấu trúc lớn hơn như tôn giáo, quốc gia, đảng phái, và tập đoàn, với mục tiêu bảo vệ, duy trì, và sao chép những niềm tin và giá trị chúng được thành lập trên đó. Chúng cố lan meme của chúng sang bạn, và nếu thành công, bạn càng có khả năng cố lan chúng sang người khác, vì giờ chúng đã là một phần của việc bạn là ai. Chúng là thứ bạn đã đồng nhất với, và giữ như một phần của “cái tôi” (một thành phần các meme tạo ra một cấu trúc/thân thể tâm lý). Tôn giáo muốn thêm tín đồ, quốc gia muốn thêm quyền kiểm soát, tập đoàn muốn thêm khách hàng.
+Một cơ chế sinh tồn quan trọng của meme là các thể chế và hệ tư tưởng. Chúng ta tạo ra những cấu trúc lớn hơn như tôn giáo, quốc gia, đảng phái chính trị và tập đoàn. Mục tiêu của chúng là bảo vệ, duy trì và nhân bản những niềm tin, giá trị mà chúng được lập ra trên đó. Chúng cố truyền meme của chúng sang bạn. Nếu thành công, bạn sẽ dễ cố truyền chúng sang người khác, vì giờ chúng đã là một phần của con người bạn. Chúng là thứ bạn đã đồng nhất với mình, giữ như một phần của “cái tôi” (một tập hợp các meme tạo thành một cấu trúc tâm lý, như một cơ thể). Tôn giáo muốn thêm tín đồ, quốc gia muốn thêm quyền kiểm soát, tập đoàn muốn thêm khách hàng.
 
-Một tôn giáo bảo tín đồ sinh nhiều con và cải đạo người ngoài sẽ lan nhanh hơn một tôn giáo bảo tín đồ giữ độc thân và im lặng, rõ rồi.
+Một tôn giáo bảo tín đồ sinh nhiều con và cải đạo người ngoài hiển nhiên sẽ lan nhanh hơn một tôn giáo bảo tín đồ sống độc thân và giữ im lặng.
 
-Tương tự với hệ tư tưởng chính trị, thương hiệu, thuyết âm mưu, chuyện cười, thời trang, trò chơi điện tử, cà phê, rượu, team Apple, team Android, team Claude, team ChatGPT, team anti-AI, keto, carnivore, vegan, routine buổi sáng của bạn, và thực ra bất cứ thứ gì khác. Hiểu điều này phần lớn là chìa khóa để có được thứ bạn muốn trong đời, dù là tiền, danh, hay thành công.
+Tương tự với hệ tư tưởng chính trị, thương hiệu, thuyết âm mưu, chuyện cười, thời trang, trò chơi điện tử, cà phê, rượu, phe Apple, phe Android, phe Claude, phe ChatGPT, phe chống AI, keto, carnivore, vegan, thói quen buổi sáng của bạn, và thật ra là bất cứ thứ gì khác. Hiểu được điều này phần lớn chính là chìa khóa để có được thứ bạn muốn trong đời, dù là tiền, danh tiếng hay thành công.
 
 > Everything is a religion. Your morning routine is a religion. Your political opinions are a religion. Your identity as a gamer, a lifter, a minimalist, a stoic, a craft beer enthusiast... all religions. With social media and global access to information, we’re experiencing the religionization of everything. Very few people actually do things because they want to anymore. Almost everyone’s life is built around actions that allows them to fit into the digital tribe.
 >
-> (Mọi thứ đều là một tôn giáo. Routine buổi sáng của bạn là một tôn giáo. Ý kiến chính trị của bạn là một tôn giáo. Bản sắc của bạn như một game thủ, người tập tạ, người theo chủ nghĩa tối giản, một stoic, một tín đồ bia thủ công... tất cả đều là tôn giáo. Với mạng xã hội và khả năng tiếp cận thông tin toàn cầu, ta đang trải nghiệm sự tôn giáo hóa mọi thứ. Rất ít người còn thật sự làm việc vì họ muốn nữa. Gần như đời ai cũng được xây quanh những hành động cho phép họ khớp vào tribe số.)
+> (Mọi thứ đều là một tôn giáo. Thói quen buổi sáng của bạn là một tôn giáo. Quan điểm chính trị của bạn là một tôn giáo. Bản sắc của bạn — game thủ, dân tập tạ, người theo chủ nghĩa tối giản, người khắc kỷ, tín đồ bia thủ công... — tất cả đều là tôn giáo. Với mạng xã hội và khả năng tiếp cận thông tin toàn cầu, mọi thứ đang bị tôn giáo hóa. Rất ít người còn thật sự làm điều gì vì họ muốn nữa. Cuộc đời của gần như mọi người đều xây quanh những hành động giúp họ hòa vào cộng đồng số.)
 
-Điểm ở đây:
+Điểm mấu chốt là:
 
-Gene đã rất giỏi sống sót.
+Gene đã trở nên rất giỏi sinh tồn.
 
-Meme đã giỏi sống sót *cực, cực kỳ.*
+Meme còn giỏi sinh tồn *hơn rất, rất nhiều*.
 
 Mục tiêu chính của chúng là tồn tại.
 
-Tôi nghĩ bạn hiểu rồi. Chuyện này liên quan thế nào tới vòng độc hại cố đạt mục tiêu rồi nhanh chóng quay về lối cũ?
+Tôi nghĩ bạn đã hiểu. Vậy chuyện này liên quan gì đến vòng luẩn quẩn: cố đạt mục tiêu rồi nhanh chóng quay về lối cũ?
 
-Vì cái đầu là một cỗ máy tự lừa.
+Vì tâm trí là một cỗ máy tự lừa dối.
 
-Khi bạn cố theo đuổi một mục tiêu sẽ đổi tận gốc việc bạn là ai, rất khó nhận ra, vì cái đầu không muốn bạn nhận ra, nhưng ego bắt đầu phóng các phản ứng phòng vệ trái phải. Cái đầu bị đe dọa. Bản sắc bị đe dọa. Meme muốn sống sót, và mục tiêu của chúng là tồn tại. Cái đầu tràn lo âu, sợ thất bại, tư duy phi lý, và sự xao nhãng gần nhất sẽ cho bạn một cú dễ chịu nhanh. Như một kẻ nghiện đang cai.
+Khi bạn cố theo đuổi một mục tiêu có thể thay đổi tận gốc con người bạn, rất khó để nhận ra điều này — vì tâm trí không muốn bạn nhận ra — nhưng cái tôi của bạn bắt đầu tung ra các phản ứng phòng vệ dồn dập, tứ phía. Tâm trí bạn thấy bị đe dọa. Bản sắc của bạn thấy bị đe dọa. Meme của bạn muốn sống sót, mục tiêu của chúng là tồn tại. Tâm trí bạn ngập trong lo âu, sợ thất bại, suy nghĩ phi lý, và thứ gây xao nhãng gần nhất có thể cho bạn một chút dễ chịu tức thì. Như một người nghiện đang lên cơn cai.
 
-Khi bị tấn công thể chất, cơ thể vào trạng thái fight or flight. Bạn làm bất cứ thứ gì và mọi thứ có thể để sống sót.
+Khi bị tấn công về thể chất, cơ thể bạn chuyển sang trạng thái chiến đấu hay bỏ chạy. Bạn làm bất cứ điều gì có thể để sống sót.
 
-Khi bị tấn công tâm lý, chuyện tương tự xảy ra. Cái đầu phản ứng như thể bạn vừa bị đẩy, đấm, bắn, hoặc đâm, tùy mức nghiêm trọng của mối đe dọa với ego/bản sắc.
+Khi bị tấn công về tâm lý, chuyện tương tự cũng xảy ra. Tâm trí bạn phản ứng như thể bạn vừa bị xô, bị đấm, bị bắn hay bị đâm — tùy mức độ nghiêm trọng của mối đe dọa với cái tôi và bản sắc của bạn.
 
-*Nếu quan sát sâu các phản ứng của mình, bạn sẽ nhận ra tất cả đều bị sống sót chỉ đạo. Mỗi suy nghĩ bạn có hay hành động bạn làm đều xoay quanh sự sống sót của hình ảnh bản thân.*
+*Nếu quan sát kỹ các phản ứng của mình, bạn sẽ nhận ra tất cả đều do sinh tồn chi phối. Mọi suy nghĩ bạn có, mọi hành động bạn làm, đều xoay quanh việc bảo vệ hình ảnh bản thân.*
 
-Giờ, tưởng tượng nếu bạn lập trình lại quá trình này, để điều ngược lại xảy ra.
+Giờ hãy tưởng tượng bạn lập trình lại được quá trình này, để điều ngược lại xảy ra.
 
-Nếu bạn cảm giác bị đe dọa khi ngừng theo đuổi mục tiêu đáng kể của mình thì sao? Đến mức đạt mục tiêu không đòi nhiều kỷ luật, vì đó chỉ là một phần của việc bạn là ai?
+Sẽ thế nào nếu bạn thấy bị đe dọa khi *ngừng* theo đuổi mục tiêu có ý nghĩa của mình? Bị đe dọa đến mức đạt được mục tiêu đó chẳng cần nhiều kỷ luật, vì nó chỉ đơn giản là một phần của con người bạn?
 
-## Bạn không thoát được trò chơi tâm trí, nhưng bạn có thể làm chủ nó
+## Bạn không thoát được trò chơi của tâm trí, nhưng bạn có thể làm chủ nó
 
 > Effortless self discipline happens when the desire to become the highest version of yourself outweighs the desires of the lowest version of yourself.
 >
-> (Kỷ luật bản thân không tốn sức xảy ra khi ham muốn trở thành phiên bản cao nhất của mình nặng hơn những ham muốn của phiên bản thấp nhất.)
+> (Kỷ luật bản thân không tốn sức xuất hiện khi khát khao trở thành phiên bản cao nhất của chính mình lớn hơn những ham muốn của phiên bản thấp nhất.)
 
-Khác biệt cốt lõi giữa “người thắng” và “người thua” là người thua sợ thành công, còn người thắng sợ sự tầm thường.
+Khác biệt cốt lõi giữa “người thắng” và “người thua” là: người thua sợ thành công, còn người thắng sợ sự tầm thường.
 
-Người không đồng nhất mình là người khỏe sẽ cảm giác bị đe dọa khi cam kết sống lành mạnh. Bạn có thể không ý thức đồng nhất mình là “người không khỏe,” nhưng bạn đồng nhất với *sở thích, thói quen, và khả năng* (các thuộc tính của cái tôi) mà một người không khỏe sẽ có.
+Người không tự coi mình là người khỏe mạnh sẽ thấy bị đe dọa khi cam kết sống lành mạnh. Bạn có thể không ý thức được rằng mình tự coi mình là “người không khỏe”. Nhưng bạn đồng nhất với *sở thích, thói quen và khả năng* — những thuộc tính của cái tôi — mà một người không khỏe sẽ có.
 
-Vậy cái đầu bắt đầu gửi tín hiệu cảnh báo.
+Thế là tâm trí bạn bắt đầu gửi tín hiệu cảnh báo.
 
-Thế còn chuyện ra ngoài tiệc tùng với bạn bè?
+Thế còn những buổi đi chơi, tiệc tùng với bạn bè thì sao?
 
-Thế còn đồ ăn đêm lúc xem Netflix?
+Thế còn đồ ăn khuya lúc xem Netflix?
 
-Thế còn nằm ườn ghế thay vì đi bộ?
+Thế còn nằm ườn trên ghế sofa thay vì đi bộ?
 
-Ngay cả những thứ nhỏ... thế còn miếng bơ thêm vào món yêu thích? Mình thật sự phải bỏ cái vị thừa đó sao?
+Ngay cả những thứ nhỏ nhặt... thế còn miếng bơ phết thêm vào món ăn yêu thích? Tôi thật sự phải bỏ chút hương vị đó sao?
 
-Và khi cơ hội ra ngoài, thụ hưởng đêm, hoặc nằm ghế thật sự tới, bạn có phá được pattern đã được khắc *sâu* đó không?
+Và khi cơ hội thật sự đến — đi chơi, ăn uống thả ga ban đêm, hay nằm dài trên ghế — bạn có phá nổi cái khuôn mẫu đã ăn sâu đó không?
 
-Đó là bốn trong hàng nghìn suy nghĩ sẽ bước vào đầu người không khỏe.
+Đó chỉ là bốn trong hàng nghìn suy nghĩ sẽ chạy qua đầu người không khỏe.
 
-Tuy nhiên, người khỏe sẽ cảm giác bị đe dọa bởi điều ngược lại.
+Ngược lại, người khỏe mạnh sẽ thấy bị đe dọa bởi điều đối nghịch.
 
-Điều này làm người không khỏe choáng. Họ không hiểu.
+Điều này khiến người không khỏe hoang mang. Họ không hiểu nổi.
 
-Nếu người khỏe đi tới một nơi không có sẵn đồ ăn sạch và gym, họ cảm giác mọi gain sẽ biến mất. Họ cảm giác nếu ăn McDonald’s một lần, họ sẽ tự bốc cháy.
+Nếu người khỏe đi đến một nơi không dễ kiếm đồ ăn sạch và phòng gym, họ thấy như mọi thành quả tập luyện sắp tan thành mây khói. Họ thấy như chỉ cần ăn McDonald’s một lần là sẽ tự bốc cháy.
 
-Đây phần lớn là bí mật của những cá nhân thành công.
+Đó phần lớn chính là bí mật của những người thành công.
 
-Người làm business sẽ cảm giác mình thất bại nếu business bắt đầu mất doanh thu, đến mức họ sẽ ám ảnh các tactic, chiến lược, và bịt lỗ trong business cho tới khi doanh thu bắt đầu tăng. Họ sẽ không ngủ được cho tới khi vấn đề đó được giải.
+Người làm kinh doanh sẽ thấy mình là kẻ thất bại nếu doanh nghiệp bắt đầu sụt doanh thu. Họ ám ảnh với chiến thuật, chiến lược và việc bịt mọi lỗ hổng trong doanh nghiệp, cho đến khi doanh thu tăng trở lại. Họ không ngủ nổi cho đến khi vấn đề đó được giải quyết.
 
-Bạn tới điểm này thế nào?
+Bạn đến được điểm này bằng cách nào?
 
-Ta đã bàn ngắn, nhưng khi bạn còn trẻ, người ta kỳ vọng bạn hành xử, nghĩ, và cư xử theo một cách nhất định.
+Chúng ta đã nói sơ qua. Khi bạn còn nhỏ, người ta kỳ vọng bạn hành động, suy nghĩ và cư xử theo một cách nhất định.
 
-Bố mẹ bị ảnh hưởng bởi bố mẹ họ và văn hóa.
+Bố mẹ bạn chịu ảnh hưởng từ bố mẹ của họ và từ văn hóa.
 
-Thế giới quan của bố mẹ được truyền sang bạn lúc còn nhỏ.
+Thế giới quan của bố mẹ được truyền sang bạn từ khi còn nhỏ.
 
-Bạn bắt đầu lớn lên, có lẽ bạn nổi loạn, nhưng bạn không thoát khỏi lập trình tinh tế từ thầy cô, bạn bè, và, tệ hơn trong thế giới hôm nay, mạng xã hội. Bạn có thể tìm bất kỳ thông tin nào trên internet và lập trình mình thành một phần của một tribe, những hành động nói chung không có lợi cho một tương lai đáng kể và hữu ích.
+Bạn bắt đầu lớn lên. Có thể bạn đã nổi loạn. Nhưng bạn không thoát khỏi sự lập trình tinh vi từ thầy cô, bạn bè, và — tệ hơn trong thế giới ngày nay — mạng xã hội. Bạn có thể tìm bất kỳ thông tin nào trên internet và tự lập trình mình thành một phần của một cộng đồng mà những hành động chung của họ chẳng giúp gì cho một tương lai có ý nghĩa và hữu ích.
 
-Điều tốt là, nếu muốn lật kịch bản từ người bị đe dọa bởi mục tiêu “thành công” thành người bị đe dọa bởi mục tiêu “thất bại,” ta có thể dùng có ý thức quá trình này để lập trình lại cái đầu của chính mình.
+Tin tốt là: nếu chúng ta muốn lật ngược kịch bản — từ người thấy bị đe dọa bởi mục tiêu “thành công” thành người thấy bị đe dọa bởi viễn cảnh “thất bại” — chúng ta có thể chủ động dùng chính quá trình này để lập trình lại tâm trí của mình.
 
-Tôi muốn dạy bạn cách vũ khí hóa cơ chế sống sót. Nhờ vậy, bạn có thể chủ động đồng nhất với những thứ kích hoạt phản ứng đe dọa, đẩy bạn theo hướng tích cực.
+Tôi muốn dạy bạn cách biến cơ chế sinh tồn thành vũ khí. Nhờ vậy, bạn có thể chủ động đồng nhất với những thứ kích hoạt phản ứng đe dọa theo hướng đẩy bạn đi lên.
 
-Bạn sẽ có kết quả, nhưng bạn vẫn sẽ khổ, chỉ là ấn tượng hơn. Phần ba nói về việc làm gì với chuyện đó. Đừng nhảy tới đó. Bạn không thể vượt một trò chơi mình chưa học chơi.
+Bạn sẽ có kết quả. Nhưng bạn vẫn sẽ khổ, chỉ là khổ một cách ấn tượng hơn. Phần thứ ba sẽ nói về việc phải làm gì với chuyện đó. Đừng nhảy đến đó. Bạn không thể vượt qua một trò chơi mà mình chưa học cách chơi.
 
-Nói vậy rồi, chuyện này sẽ không xảy ra qua một đêm.
+Dù vậy, chuyện này sẽ không xảy ra sau một đêm.
 
-Bạn sẽ cai. Bạn sẽ tái phạm.
+Bạn sẽ lên cơn cai. Bạn sẽ tái phạm.
 
-Nhưng đây là những thứ tôi thấy mạnh nhất để tự tạo lại mình.
+Nhưng đây là những thứ tôi thấy hiệu quả nhất để tạo lại chính mình.
 
-Tất cả chúng chồng lên nhau ở một mức nào đó, và cộng hưởng với nhau.
+Tất cả chúng chồng chéo lên nhau ở mức nào đó và cộng hưởng với nhau.
 
-## 1 – Bạn cần một lý do có lực hấp dẫn cực cao, và khi cái đó mờ, bạn phải tìm cái khác.
+## 1 – Bạn cần một lý do có sức hút cực mạnh, và khi nó phai đi, bạn phải tìm một lý do khác.
 
-Những giai đoạn dữ dội nhất trong đời tôi tới sau khi tôi vấp phải một lý do để đổi.
+Những giai đoạn dữ dội nhất trong đời tôi đều đến sau khi tôi tình cờ tìm thấy một lý do để thay đổi.
 
-Một lý do có lực kéo mạnh đến mức tôi không thể tập trung vào bất cứ thứ gì khác ngoài việc hiện thực hóa quỹ đạo tích cực của đời. Vấn đề là, lý do này không kéo dài mãi. Bạn có thể nhanh chóng thấy mình lại rơi vào vũng lầy vài tháng sau, vì đã để autopilot chiếm quyền.
+Một lý do có sức kéo mạnh đến mức tôi không tập trung được vào bất cứ thứ gì khác ngoài việc biến quỹ đạo tích cực của đời mình thành hiện thực. Vấn đề là, lý do này không kéo dài mãi. Bạn có thể nhanh chóng thấy mình lại rơi vào vũng lầy vài tháng sau, vì đã để chế độ tự lái chiếm quyền.
 
-Khó ép lý do này.
+Rất khó để ép ra một lý do như vậy.
 
-Bạn phải tìm nó trong một cuốn sách, cuộc trò chuyện, hoặc trải nghiệm xảy ra đúng một khoảnh khắc hoàn hảo đến mức mọi thứ click với bạn. Bạn phải khám phá nó bằng cách *phá khỏi quá khứ quen thuộc và tương lai có thể đoán được.*
+Bạn phải tìm thấy nó trong một cuốn sách, một cuộc trò chuyện, hay một trải nghiệm đến đúng khoảnh khắc hoàn hảo đến mức mọi thứ bỗng khớp vào nhau. Bạn phải khám phá nó bằng cách *thoát khỏi quá khứ quen thuộc và tương lai có thể đoán trước.*
 
-Với phần lớn người ta, ngay lúc vừa dậy, họ gặp một suy nghĩ kích một hành vi, rồi bắt đầu ngày như phiên bản cũ của mình.
+Với đa số mọi người, ngay khi vừa thức dậy, họ đã gặp một suy nghĩ kích hoạt một hành vi, rồi bắt đầu ngày mới với con người cũ của mình.
 
-Bạn nghĩ về chuyến đi làm, từng stress với bạn trong quá khứ, nên bạn mang cảm giác đó vào hiện tại, và giờ bạn đang stress và đầu hẹp. Rồi thác đổ tiếp. Bạn trải nghiệm cảm xúc và hành vi của quá khứ, chúng tạo một tương lai có thể đoán được mà bạn không muốn.
+Bạn nghĩ về quãng đường đi làm — thứ từng khiến bạn căng thẳng trong quá khứ — nên bạn mang cảm giác đó vào hiện tại. Giờ bạn căng thẳng và đầu óc hẹp lại. Rồi hiệu ứng domino tiếp diễn. Bạn sống lại những cảm xúc và hành vi của quá khứ, và chúng tạo ra một tương lai có thể đoán trước mà bạn không hề muốn.
 
-Chỉ trong cái chưa biết, bạn mới tìm được một insight mới, phóng bạn vào pha đời tiếp theo.
+Chỉ khi bước vào điều chưa biết, bạn mới tìm được một nhận thức mới mẻ, thứ sẽ phóng bạn sang giai đoạn tiếp theo của cuộc đời.
 
-Làm sao bắt đầu sống trong cái chưa biết?
+Làm sao để bắt đầu sống trong điều chưa biết?
 
-## 2 – Bạn cần nhận thức tàn nhẫn về người mình không muốn trở thành.
+## 2 – Bạn cần ý thức một cách tàn nhẫn về con người mình không muốn trở thành.
 
 Bài tập hình dung mạnh nhất bạn có thể làm là thế này:
 
-Trong ngày tới, hãy nhìn mọi hành động hiện tại. Nhìn hết. Việc bạn làm lúc dậy, việc bạn làm suốt ngày, việc bạn làm ban đêm.
+Trong ngày tới, hãy nhìn lại mọi hành động hiện tại của mình. Nhìn tất cả. Việc bạn làm khi thức dậy, việc bạn làm suốt cả ngày, việc bạn làm vào ban đêm.
 
-Giờ, ngồi với bút và giấy, viết đúng chỗ đời sẽ kết thúc nếu bạn cứ làm cùng một thứ.
+Giờ hãy ngồi xuống với bút và giấy, viết ra chính xác cuộc đời bạn sẽ đi đến đâu nếu cứ tiếp tục làm y như vậy.
 
-Nếu thành thật với chính mình, câu trả lời có lẽ sẽ làm bạn ghê tởm. Và sự ghê tởm đó có thể dùng như nhiên liệu siêu mạnh, bắn bạn theo hướng tích cực khá lâu, cho tới khi bạn cần một lý do mới.
+Nếu thành thật với chính mình, câu trả lời có lẽ sẽ khiến bạn ghê tởm. Và sự ghê tởm đó có thể trở thành nhiên liệu cực mạnh, bắn bạn theo hướng tích cực trong một thời gian khá dài — cho đến khi bạn cần một lý do mới.
 
-Vấn đề ở đây là phần lớn người ta không thành thật. Nó không thật sự *chạm* họ.
+Vấn đề ở đây là đa số mọi người không thành thật. Nó không thật sự *thấm* vào họ.
 
 Vì sao? *Vì cái tôi đang làm bài tập cũng chính là cái tôi đang bị đánh giá.*
 
-Bạn đang bảo bản sắc hiện tại thành thật đánh giá bản sắc hiện tại đang đi đâu, nhưng bản sắc hiện tại có lợi ích sống sót ở việc *không* thấy chuyện này rõ, vì thấy rõ sẽ nghĩa là chết.
+Bạn đang yêu cầu bản sắc hiện tại đánh giá trung thực xem bản sắc hiện tại đang đi về đâu. Nhưng bản sắc hiện tại có lợi ích sinh tồn trong việc *không* nhìn rõ chuyện này, vì nhìn rõ đồng nghĩa với cái chết của nó.
 
-Bạn làm dịu cú đánh. Bạn hợp lý hóa. Bạn tưởng tượng các biến số tương lai có thể cứu bạn, nên đổi ngay lúc này không thật sự quan trọng.
+Bạn làm nhẹ cú đánh. Bạn hợp lý hóa nó. Bạn tưởng tượng ra những biến số tương lai có thể cứu mình, để việc thay đổi ngay lúc này không còn quan trọng nữa.
 
-Để bài tập này chạy, bạn phải nhận được câu trả lời thành thật. Bạn phải quan sát người thật trong đời, để thật sự thấy tương lai mình trông thế nào. Và bạn cần thứ gì đó đã tạo một vết nứt. Để khi làm bài tập này, nó xé bạn ra.
+Để bài tập này có tác dụng, bạn phải đón nhận được câu trả lời thành thật. Bạn phải quan sát những người thật trong đời mình, để thật sự thấy tương lai của mình trông như thế nào. Và bạn cần một thứ gì đó đã tạo ra một vết nứt. Để khi làm bài tập này, nó xé toạc bạn ra.
 
-Điều gì tạo vết nứt?
+Điều gì tạo ra vết nứt?
 
-Với phần lớn người ta, thứ gì đó thảm họa và thật phải xảy ra trước khi họ đổi. Xe phải hỏng, hoặc họ bị một cú dọa sức khỏe, hoặc một phụ huynh qua đời, hoặc một mối quan hệ kết thúc khiến bạn muốn cuồn cơ. Đó là thứ tạo vết nứt. Bạn không thể sống vô thức.
+Với đa số mọi người, một chuyện gì đó thật sự thảm khốc phải xảy ra trước khi họ thay đổi. Xe hỏng. Một phen hú vía về sức khỏe. Một người thân qua đời. Hay một mối quan hệ kết thúc, khiến bạn muốn tập cho thật đô. Đó là thứ tạo ra vết nứt. Bạn không thể cứ sống vô thức mãi.
 
-Hãy giải chuyện đó.
+Hãy giải quyết chuyện đó.
 
-## 3 – Bạn cần đổi môi trường nhanh hơn bản sắc kịp hiệu chỉnh lại.
+## 3 – Bạn cần thay đổi môi trường nhanh hơn tốc độ bản sắc kịp điều chỉnh lại.
 
-Cái tôi cũ một phần được lưu trong môi trường quanh bạn.
+Con người cũ của bạn một phần nằm ngay trong môi trường quanh bạn.
 
-Những người bạn follow online. Giường bạn. Routine bạn. Những người bạn chơi cùng. Đó là một cái lớn, và chỉ ra vì sao quá nhiều người không ở chỗ họ muốn trong đời. Bản sắc thường được lập trình xã hội. Cùng một người trong hai nhóm bạn khác nhau sẽ cư xử như hai người khác nhau. Hơn nữa, khi bạn đăng nhập mạng xã hội, bạn cũng trở thành một người khác.
+Những người bạn theo dõi trên mạng. Chiếc giường của bạn. Thói quen hằng ngày của bạn. Những người bạn hay đi cùng. Đó là một yếu tố lớn, và nó chỉ ra vì sao quá nhiều người không ở nơi họ muốn trong đời. Bản sắc thường được lập trình bởi xã hội. Cùng một người, đặt vào hai nhóm bạn khác nhau, sẽ cư xử như hai người khác nhau. Hơn nữa, khi bạn lên mạng xã hội, bạn cũng trở thành một con người khác.
 
-Nước đi đơn giản nhất ở đây là xóa sạch điện thoại, hoặc mua một cái mới.
+Nước đi đơn giản nhất ở đây là xóa sạch điện thoại, hoặc mua một chiếc mới.
 
-Và khi đã làm vậy, chỉ tải những gì cần. Đừng quay lại cùng các nền tảng mạng xã hội, tài khoản, và website bạn từng dùng.
+Và khi đã làm vậy, chỉ tải những gì thật sự cần. Đừng quay lại những nền tảng mạng xã hội, tài khoản và trang web cũ bạn từng dùng.
 
-Nước đi khó nhất mà nhiều cá nhân thành công thực hiện là dành một tuần ở một nơi mới, dù chỉ cách bạn vài giờ trong một Airbnb. Bạn chỉ cần phá vòng lặp lặp cùng một ngày hết lần này tới lần khác, bằng cách bỏ các trigger giữ vòng đó chạy.
+Nước đi khó nhất mà nhiều người thành công thực hiện là dành một tuần ở một nơi mới, dù chỉ cách bạn vài giờ di chuyển, trong một Airbnb. Bạn chỉ cần phá vòng lặp lặp lại cùng một ngày hết lần này đến lần khác, bằng cách loại bỏ những tác nhân kích hoạt giữ vòng lặp đó tiếp diễn.
 
 Ngoài ra:
 
 > If you want to change your life fast, the most useful thing you can do is immerse your mind in the environment of your future self. Bathe your psyche in the opinions, beliefs, and education that person would have without judgement.
 >
-> (Nếu muốn đổi đời nhanh, thứ hữu ích nhất bạn có thể làm là ngâm cái đầu vào môi trường của phiên bản tương lai. Tắm tâm trí trong những ý kiến, niềm tin, và giáo dục người đó sẽ có, mà không phán xét.)
+> (Nếu bạn muốn đổi đời nhanh, điều hữu ích nhất bạn có thể làm là ngâm tâm trí mình trong môi trường của con người tương lai của bạn. Hãy tắm tâm hồn mình trong những quan điểm, niềm tin và kiến thức mà con người đó sẽ có — mà không phán xét.)
 
-Lúc đầu, tôi tò mò về việc mở business.
+Lúc đầu, tôi chỉ tò mò về việc bắt đầu kinh doanh.
 
-Tôi tìm khóa học và học vài cái, nhưng phải tới khi mọi thứ tôi đọc, mọi video tôi xem lúc đi bộ, mọi người tôi follow trên mạng xã hội, và mọi cuộc trò chuyện đều là về business. Tôi sẽ nhặt mẹo và thủ thuật, nhưng quan trọng hơn, tôi cảm giác nếu mình không đang xây một business, mình không khớp vào môi trường mình đang ở.
+Tôi tìm các khóa học và học vài khóa. Nhưng phải đến khi mọi thứ tôi đọc, mọi video tôi xem lúc đi bộ, mọi người tôi theo dõi trên mạng xã hội và mọi cuộc trò chuyện của tôi đều xoay quanh kinh doanh, mọi thứ mới khác. Tôi nhặt được mẹo này mẹo kia, nhưng quan trọng hơn, tôi cảm thấy nếu mình không xây dựng một doanh nghiệp, mình không thuộc về môi trường mình đang ở.
 
-Bản sắc được tạo qua việc học. Bạn không học được nếu phản ứng suốt hoặc nghĩ mình biết hết.
+Bản sắc được tạo ra qua việc học. Bạn không học được nếu lúc nào cũng phản ứng, hoặc nghĩ mình đã biết hết.
 
-Bạn phải sẵn lòng phơi mình trước những góc nhìn mình không đồng ý, và cố hiểu chúng.
+Bạn phải sẵn lòng tiếp xúc với những góc nhìn mình không đồng ý, và cố hiểu chúng.
 
-## 4 – Bạn cần tăng khoảng trống giữa xung lực và phản ứng.
+## 4 – Bạn cần nới rộng khoảng cách giữa xung động và phản ứng.
 
 > Break the pattern today, or you will repeat the loop tomorrow.
 >
-> (Phá pattern hôm nay, không thì bạn sẽ lặp vòng ngày mai.)
+> (Phá vỡ khuôn mẫu hôm nay, nếu không ngày mai bạn sẽ lặp lại vòng lặp.)
 
-Cách bạn bắt đầu tách khỏi các pattern cũ là *không làm gì.*
+Cách bạn bắt đầu tách khỏi những khuôn mẫu cũ là *không làm gì cả*.
 
-Đúng, không gì.
+Đúng vậy, không làm gì cả.
 
-Đây là cách duy nhất bạn có thể cắt ngang cơ chế sống sót trong thời gian thực.
+Đây là cách duy nhất để ngắt cơ chế sinh tồn ngay trong thời gian thực.
 
-Mọi thứ khác, từ tìm một lý do tới đổi môi trường, xảy ra *bên ngoài* khoảnh khắc của cái thôi thúc ở lại phiên bản cũ. Chúng tạo điều kiện tốt hơn, nhưng không giúp bạn trong 3 giây khi tay đang với điện thoại.
+Mọi thứ khác — từ tìm một lý do đến thay đổi môi trường — đều xảy ra *bên ngoài* khoảnh khắc cơn thôi thúc muốn ở lại làm con người cũ trỗi dậy. Chúng tạo điều kiện tốt hơn, nhưng không giúp được bạn trong 3 giây khi tay bạn đang với lấy điện thoại.
 
-Việc của bạn là để đói cái tôi cũ đang cố sống sót, cắt phản hồi bình thường nó nhận. Đây là một thực hành khó, nhưng bạn phải quan sát và xét mình suốt ngày. Bạn có đang chỉ lặp hôm qua trên autopilot không? Khi đọc một ý kiến hoặc niềm tin, bạn có đóng đinh lập trường của mình thêm bằng cách cãi với họ trong đầu, rồi nói họ sai thế nào không?
+Việc của bạn là bỏ đói con người cũ đang cố sinh tồn: đừng cho nó phản hồi quen thuộc mà nó vẫn nhận. Đây là một việc luyện tập khó. Nhưng bạn phải quan sát và soi lại chính mình suốt cả ngày. Bạn có đang chỉ lặp lại ngày hôm qua trên chế độ tự lái không? Khi đọc một quan điểm hay niềm tin, bạn có củng cố thêm lập trường của mình bằng cách cãi lại họ trong đầu và nói họ sai thế nào không?
 
-Khi bạn ngồi với cảm giác khó chịu này mà không ra quyết định, bạn luyện hệ thần kinh chịu được khoảng trống giữa xung lực và hành động. Từ trạng thái trung tính đó, dễ hơn nhiều để đưa ra một lựa chọn có ý thức theo hướng đúng.
+Khi bạn ngồi yên với cảm giác khó chịu đó mà không đưa ra quyết định, bạn đang luyện cho hệ thần kinh chịu đựng được khoảng cách giữa xung động và hành động. Từ trạng thái trung tính đó, việc đưa ra một lựa chọn có ý thức theo hướng đúng sẽ dễ hơn nhiều.
 
-Giờ thì, có nhiều cách để “luyện” khoảng trống này. Chúng đang rất phổ biến lúc này. Thiền, tiếp xúc lạnh, nhịn ăn, v.v. Bất cứ thứ gì giúp bạn trì hoãn sự thỏa mãn đều hữu ích.
+Giờ thì có rất nhiều cách để “luyện” khoảng cách này. Chúng đang rất phổ biến. Thiền, tắm lạnh, nhịn ăn, v.v. Bất cứ thứ gì giúp bạn trì hoãn sự thỏa mãn đều hữu ích.
 
-Nhưng theo tôi, thứ có tác động mạnh nhất bạn có thể làm là luyện một kiểu thiền 24/7. Bạn trở thành người quan sát. Bạn vận hành từ một mức cao hơn. Bạn cố giỏi việc mở và thu cái đầu, như lúc tập một cơ. Bạn zoom out để nghĩ rõ, và zoom in để hành động.
+Nhưng theo tôi, điều có tác động mạnh nhất bạn có thể làm là luyện một kiểu thiền gần như 24/7. Bạn trở thành người quan sát. Bạn vận hành từ một tầng cao hơn. Bạn cố giỏi việc mở rộng và thu hẹp tâm trí, như khi bạn tập một cơ bắp. Bạn phóng tầm nhìn ra xa để nghĩ cho rõ, rồi thu lại để hành động.
 
-Vấn đề là người ta sống trong một trạng thái zoom-in vĩnh viễn.
+Vấn đề là người ta sống trong trạng thái thu hẹp triền miên.
 
-Chế độ sống sót.
+Chế độ sinh tồn.
 
 Hãy nhận ra nó.
 
-Đừng làm gì với nó.
+Đừng làm gì với nó cả.
 
-Trung hòa xung lực, rồi chọn hướng của chính mình.
+Hãy trung hòa xung động, rồi chọn hướng đi của chính mình.
 
-## Thắng trò chơi là cách bạn phát hiện đó là trò chơi sai
+## Thắng được trò chơi là cách bạn phát hiện ra đó là trò chơi sai
 
 > The greatest trait you can acquire is to work with tremendous intensity on things that matter to you, and more importantly, be strangely unbothered when those things don’t work out.
 >
-> (Phẩm chất lớn nhất bạn có thể thu được là làm việc với cường độ khổng lồ trên những thứ quan trọng với bạn, và quan trọng hơn, lạ lùng đến mức không bị làm phiền khi những thứ đó không chạy.)
+> (Phẩm chất lớn nhất bạn có thể có được là làm việc với cường độ khủng khiếp vào những thứ quan trọng với bạn. Và quan trọng hơn, bình thản một cách lạ lùng khi những thứ đó không thành.)
 
-Nếu bạn thông minh, bạn đã nhận ra một điều.
+Nếu bạn tinh ý, bạn đã nhận ra một điều.
 
-Ta đã thay một trò chơi sống sót bằng một trò chơi khác.
+Chúng ta đã thay một trò chơi sinh tồn này bằng một trò chơi sinh tồn khác.
 
-Nghĩa là, ta đã thay một nguồn khổ bằng một nguồn khác.
+Nghĩa là, chúng ta đã thay một nguồn khổ này bằng một nguồn khổ khác.
 
-Ừ, học cách tự stress mình vào việc xây một business siêu thành công hoặc một thân hình thẩm mỹ thì tốt hơn (theo tôi) so với tự stress mình vào một hố thừa cân và kiệt tiền, nhưng vấn đề là thế này:
+Ừ, học cách tự tạo áp lực để xây một doanh nghiệp siêu thành công hay một thân hình đẹp thì tốt hơn (theo tôi) là tự tạo áp lực rồi rơi vào hố sâu của thừa cân và rỗng túi. Nhưng vấn đề là thế này:
 
-Chủ business sẽ bất hạnh cho tới khi chạm một mức tiền nhất định, như 100 triệu đô, nhưng ngay cả khi đã chạm con số đó, họ vẫn có cùng bản sắc. Nếu họ không tăng số và tiếp tục làm, họ sẽ vẫn bất hạnh.
+Chủ doanh nghiệp sẽ bất hạnh cho đến khi đạt được một mức tiền nhất định, như 100 triệu đô. Nhưng ngay cả khi đạt con số đó, họ vẫn mang cùng một bản sắc. Nếu họ không tăng con số lên và tiếp tục làm việc, họ sẽ vẫn bất hạnh.
 
-Chuyện tương tự xảy ra với bodybuilder. Họ sẽ không hạnh phúc cho tới khi lấy được thẻ pro, nhưng trừ khi có một sự dịch chuyển trong việc họ là ai, họ sẽ tiếp tục dịch cột mốc cho tới khi gặp khủng hoảng hiện sinh, rồi bị buộc phải đổi.
+Chuyện tương tự xảy ra với người tập thể hình. Họ sẽ không hạnh phúc cho đến khi giành được thẻ chuyên nghiệp. Nhưng trừ khi con người họ thay đổi, họ sẽ tiếp tục dời cột mốc mãi, cho đến khi gặp khủng hoảng hiện sinh và buộc phải thay đổi.
 
-Đây là mảnh then chốt quá nhiều người đang thiếu. Tôi chắc bạn biết nhiều influencer business hoặc fitness đại diện cho archetype này: dìm sự thiếu thỏa mãn bằng thêm việc.
+Đây là mảnh ghép then chốt mà quá nhiều người đang thiếu. Tôi chắc bạn biết nhiều người có ảnh hưởng trong lĩnh vực kinh doanh hay thể hình đúng kiểu này: lấy thêm công việc để khỏa lấp cảm giác không thỏa mãn.
 
-Mục tiêu, lúc này, là chơi trò sống sót, vì có rất nhiều sự thỏa mãn tới từ việc lớn liên tục (và đời là một bà già khó tính nếu bạn đứng yên), nhưng bạn cũng phải vượt trò chơi. Bạn vẫn gần như không bị làm phiền khi mọi thứ không chạy.
+Vậy mục tiêu là: hãy chơi trò chơi sinh tồn, vì tăng trưởng liên tục mang lại rất nhiều sự thỏa mãn (và đời là một bà già khó tính nếu bạn dậm chân tại chỗ). Nhưng bạn cũng phải vượt lên trên trò chơi đó. Bạn vẫn gần như không nao núng khi mọi thứ không thành.
 
-Câu hỏi lúc này là, làm sao trở thành người không bị làm phiền?
+Câu hỏi là: làm sao để trở thành người không nao núng như vậy?
 
-À, bạn không thể cố đạt điều đó, vì cái tôi đang bị làm phiền, đang cố trở thành cái tôi không bị làm phiền, chỉ là một chiến lược sống sót khác.
+À, bạn không thể cố đạt được điều đó. Vì cái tôi đang nao núng mà cố trở thành cái tôi không nao núng cũng chỉ là một chiến lược sinh tồn khác.
 
-Người nói “Tôi sẽ tách khỏi kết cục” vừa biến việc không bám kết cục thành kết cục họ đang bám. Vậy nó trở thành trục khổ của họ. Rắn cắn đuôi mình.
+Người nói “Tôi sẽ buông bỏ kết quả” vừa biến việc không bám vào kết quả thành kết quả mà họ bám vào. Thế là nó trở thành trục khổ của họ. Rắn tự cắn đuôi mình.
 
-Đó là một cái bẫy lớn ở đây... premature transcendence — vượt lên quá sớm. Bạn đọc về sự tách rời hoặc tâm linh, rồi lập tức đồng nhất với nó vì nghe như một chế độ vận hành “cao hơn.” Đó là trò chơi status về ai giác ngộ hơn. Thực ra, đây là sự tránh né. Tôi đã do dự khi bỏ phần này vào lá thư, vì phần lớn người ta phải mất nhiều năm bám chặt, trước khi sự bám của họ lộ đủ để nhìn xuyên.
+Đó là một cái bẫy lớn ở đây... vượt lên quá sớm. Bạn đọc về buông bỏ hay tâm linh, rồi lập tức đồng nhất với nó vì nó nghe như một cách vận hành “cao cấp hơn”. Đó là trò chơi địa vị: ai giác ngộ hơn ai. Trên thực tế, đây là né tránh. Tôi đã do dự khi đưa phần này vào lá thư, vì đa số mọi người phải mất nhiều năm bám chấp thật sâu, trước khi sự bám chấp của họ lộ rõ đủ để nhìn thấu.
 
-Tôi biết content lẽ ra phải đưa ngay thứ gì hành động được, để bạn nhận cú dopamine rẻ, ngụy trang thành việc học và thành công, nhưng đây là một dự án dài cả thập kỷ.
+Tôi biết nội dung lẽ ra phải cho bạn thứ gì đó làm được ngay, để bạn nhận cú dopamine rẻ tiền ngụy trang thành học hỏi và thành công. Nhưng đây là một dự án kéo dài cả thập kỷ.
 
-Tuy nhiên, việc bạn có thể làm là thế này:
+Tuy nhiên, điều bạn có thể làm là thế này:
 
-Thứ nhất, tiếp tục tăng khoảng trống giữa xung lực và phản ứng. Tập cơ tâm lý. Mở và thu cái đầu, và ý thức về nó. Làm quen rất rõ cảm giác của những trạng thái ý thức đó.
+Thứ nhất, tiếp tục nới rộng khoảng cách giữa xung động và phản ứng. Hãy tập cơ bắp tâm lý của bạn. Mở rộng và thu hẹp tâm trí, và ý thức được điều đó. Hãy làm quen thật kỹ với cảm giác của những trạng thái ý thức đó.
 
-Thứ hai, phân biệt đau với khổ. Đau là một tính năng của đời. Khổ là sự từ chối *chấp nhận* sự kiện của bản sắc. Trở nên ý thức hơn và đầu mở hơn không bỏ được đau, nhưng nó bỏ lớp thứ hai.
+Thứ hai, phân biệt đau với khổ. Đau là một phần của cuộc đời. Khổ là khi bản sắc từ chối *chấp nhận* sự việc. Trở nên ý thức hơn và cởi mở hơn không xóa được nỗi đau, nhưng nó xóa được lớp thứ hai.
 
-Chủ business doanh thu tụt vẫn cảm nhận cú đấm, nhưng ông ấy không cần cảm nhận vòng xoáy tiếp theo của “chuyện này không nên xảy ra với mình, mình thất bại, đời mình xong rồi.”
+Chủ doanh nghiệp có doanh thu sụt giảm vẫn cảm nhận được cú đấm. Nhưng ông ấy không nhất thiết phải cảm nhận thêm vòng xoáy sau đó: “chuyện này không nên xảy ra với tôi, tôi là kẻ thất bại, đời tôi tiêu rồi.”
 
-Tính cách dữ dội mà không bị làm phiền thì mạnh.
+Con người vừa dữ dội vừa không nao núng thì rất mạnh.
 
-Nó gần đỉnh của sự phát triển con người, trên cả mặt phẳng vật chất lẫn tâm linh.
+Họ ở gần đỉnh cao của sự phát triển con người, trên cả mặt vật chất lẫn tinh thần.
 
 Họ là một mâu thuẫn biết đi.
 
-Họ sợ sự tầm thường đủ để làm việc chăm, và không bị làm phiền đủ để không sụp khi mọi thứ không chạy.
+Họ sợ sự tầm thường đủ để làm việc chăm chỉ. Và họ không nao núng đủ để không sụp đổ khi mọi thứ không thành.
 
-Đó là dấu ấn của một cái đầu chín, khả năng giữ hai lực đối nghịch cùng lúc.
+Giữ được hai lực đối nghịch cùng lúc là dấu ấn của một tâm trí trưởng thành.
 
 Tôi hy vọng một ngày nào đó bạn làm chủ được trạng thái đó.
 
-Tới lúc đó, cảm ơn bạn đã đọc.
+Từ giờ đến lúc đó, cảm ơn bạn đã đọc.
 
 – Dan

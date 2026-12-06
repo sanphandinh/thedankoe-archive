@@ -1,6 +1,6 @@
 ---
 title: "Give me 20 minutes and I'll make you impossible to manipulate"
-title_vi: "Cho tôi 20 phút, tôi sẽ giúp bạn khó bị thao túng hơn rất nhiều"
+title_vi: "Cho tôi 20 phút, tôi sẽ khiến bạn không ai thao túng nổi"
 english: "../articles/2026-08-19_give-me-20-minutes-and-ill-make-you-impossible-to-manipulate.md"
 id: "2090204670845387043"
 article_id: "2090203178155536384"
@@ -18,7 +18,7 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Cho tôi 20 phút, tôi sẽ giúp bạn khó bị thao túng hơn rất nhiều
+# Cho tôi 20 phút, tôi sẽ khiến bạn không ai thao túng nổi
 
 ![Cover](../media/2090204670845387043_cover.jpg)
 
@@ -26,139 +26,139 @@ body_source: "fxtwitter-blocks"
 
 > The only real test of intelligence is if you get what you want out of life. — Naval Ravikant
 >
-> (Bài kiểm tra trí tuệ thật sự duy nhất là liệu bạn có được thứ mình muốn từ đời hay không.)
+> (Bài kiểm tra trí tuệ thật sự duy nhất là: bạn có lấy được thứ mình muốn từ cuộc đời hay không.)
 
-Một dấu hiệu cốt lõi của trí tuệ thấp là không giữ được hai ý mâu thuẫn trong đầu cùng lúc.
+Một dấu hiệu cốt lõi của trí tuệ thấp là không thể giữ hai ý tưởng mâu thuẫn trong tâm trí cùng một lúc.
 
-Phần lớn người ta coi một ý như một đội để gia nhập.
+Phần lớn mọi người coi một ý tưởng như một đội bóng để gia nhập.
 
-Khi đã vào đội đó, góc nhìn đối lập thành mối đe dọa.
+Một khi đã vào đội đó, góc nhìn đối lập trở thành mối đe dọa.
 
-Họ ngừng nghĩ và bắt đầu phản ứng, điều này nguy hiểm hơn vẻ bề ngoài nhiều, vì nếu kết cục đời phụ thuộc vào những lựa chọn bạn đưa ra, và mức tư duy quyết định những cơ hội bạn thấy được — thì lượng thời gian bạn dành để phản ứng, bị xúc phạm, hoặc nhai lại những kịch bản xã hội và văn hóa đã luyện vào não, chính là thứ quyết định đời bạn.
+Họ ngừng suy nghĩ và bắt đầu phản ứng. Điều này nguy hiểm hơn vẻ ngoài của nó rất nhiều. Vì kết cục cuộc đời bạn phụ thuộc vào những lựa chọn bạn đưa ra. Và mức độ tư duy của bạn quyết định những cơ hội bạn nhìn thấy được. Vậy nên, thời gian bạn dành cho việc phản ứng, thấy bị xúc phạm, hay nhai lại những kịch bản mà xã hội và văn hóa đã rèn vào tâm trí bạn — chính là thời gian bị đánh cắp khỏi cuộc đời mình.
 
-Đó là mục tiêu của ta.
+Đó là mục tiêu của chúng ta.
 
-Không phải bằng cách nào đó trở nên thông minh hơn, mà tăng sự linh hoạt nhận thức. Tức là, tăng thời gian và độ sâu ta có thể nghĩ, mà cái đầu không bị một phản ứng với ý đối lập cướp. Thế giới hôm nay đã rải bẫy tư duy khắp nơi, giữ bạn giận, ngu, và nghèo — ta sẽ bàn cách tránh chúng ngay.
+Không phải trở nên thông minh hơn bằng cách nào đó, mà là tăng sự linh hoạt trong nhận thức. Tức là tăng khoảng thời gian — và độ sâu — mà chúng ta có thể suy nghĩ, trước khi tâm trí bị một phản ứng trước ý tưởng đối lập cướp mất. Thế giới hôm nay rải đầy bẫy tư duy khắp nơi, giữ bạn ở trạng thái giận dữ, ngu ngốc và nghèo túng. Chúng ta sẽ bàn cách tránh chúng ngay sau đây.
 
 Có 3 mức tư duy.
 
 ---
 
-Tự quảng cáo nhanh: Với những ai từng hỏi tutorial Eden (nghiên cứu mạng xã hội cho ý đã được kiểm chứng, và workspace cho người sáng tạo/creator) — [đây là một hướng dẫn đầy đủ 1 giờ](https://linktw.in/QyLxuv) vừa ra — lưu vào watch later rồi quay lại đọc.
+Tự quảng cáo nhanh: Với những ai từng hỏi về hướng dẫn Eden (nghiên cứu mạng xã hội để tìm ý tưởng đã được kiểm chứng, và không gian làm việc cho người sáng tạo) — [đây là bản hướng dẫn đầy đủ dài 1 giờ](https://linktw.in/QyLxuv) vừa ra mắt. Hãy lưu vào danh sách xem sau rồi quay lại đọc.
 
 ---
 
-## Mức 1 — The NPC
+## Mức 1 – NPC
 
 > The world is a circus. It is a place of neon lights and loud sirens and shiny objects. It is a place of institutions, dogmas, and propaganda that is created to control the masses. The world is a place of half-truths, and outright lies. It is a place that conditions and brainwashes the masses into believing various fantasies.
 >
 > Politics, religion, schools, teams, spirituality, self-help, and all the institutions and dogmas it creates are to arrange individuals into competing groups so that they may be controlled.
 >
-> (Thế giới là một rạp xiếc. Đó là nơi của đèn neon, còi hú lớn, và đồ bóng loáng. Đó là nơi của các thể chế, giáo điều, và tuyên truyền được tạo ra để kiểm soát đám đông. Thế giới là nơi của nửa sự thật, và những lời nói dối trắng trợn. Đó là nơi conditioning và tẩy não đám đông, để họ tin vào đủ loại ảo tưởng.
+> (Thế giới là một rạp xiếc. Đó là nơi của đèn neon, còi hú ầm ĩ và những món đồ bóng loáng. Đó là nơi của các thể chế, giáo điều và tuyên truyền được tạo ra để kiểm soát đám đông. Thế giới là nơi của những nửa sự thật và những lời nói dối trắng trợn. Đó là nơi rèn giũa và tẩy não đám đông, khiến họ tin vào đủ loại ảo tưởng.
 >
-> Chính trị, tôn giáo, trường học, các đội, tâm linh, self-help, và mọi thể chế cùng giáo điều chúng tạo ra, đều để sắp cá nhân vào các nhóm cạnh tranh, để họ có thể bị kiểm soát.)
+> Chính trị, tôn giáo, trường học, các đội nhóm, tâm linh, self-help, cùng mọi thể chế và giáo điều mà chúng tạo ra, đều nhằm xếp mỗi cá nhân vào các nhóm đối địch nhau, để dễ bề kiểm soát họ.)
 >
 > – Kapil Gupta
 
 Trong trò chơi điện tử, “NPC” là nhân vật không phải người chơi.
 
-Họ chạy theo một kịch bản. Khi bạn nói với họ, họ chỉ có vài câu chọn lọc có thể nói.
+Họ vận hành theo một kịch bản có sẵn. Khi bạn nói chuyện với họ, họ chỉ có vài câu nhất định để nói.
 
-Đây là điểm xuất phát của gần như mọi người. Bạn sinh vào một văn hóa cụ thể, với một bộ giá trị cụ thể. Với phần lớn người, điều đó nghĩa là bạn được dạy đi học, kiếm việc tốt, và ca ngợi Chúa của mình. Trừ khi bố mẹ là người high-agency và đã chất vấn niềm tin của chính họ, họ có lẽ đã không dạy bạn làm vậy.
+Đây là điểm xuất phát của gần như tất cả mọi người. Bạn sinh ra trong một nền văn hóa cụ thể, với một bộ giá trị cụ thể. Với phần lớn mọi người, điều đó có nghĩa là bạn được dạy phải đi học, kiếm một công việc tốt, và tôn thờ vị Chúa của mình. Trừ khi bố mẹ bạn là người có agency cao (khả năng tự chủ hành động) và từng tự chất vấn niềm tin của chính họ, còn không thì họ có lẽ đã không dạy bạn làm điều đó.
 
-Thực ra, họ sẽ cảm giác bị đe dọa nếu bạn quyết định làm bất cứ thứ gì *ngoài* việc là một học sinh ngoan và trở thành một bánh răng trong cỗ máy.
+Thậm chí, họ sẽ thấy bị đe dọa nếu bạn quyết định làm bất cứ điều gì *khác* ngoài việc làm một học sinh ngoan và trở thành một bánh răng trong cỗ máy.
 
-Đây là giai đoạn tiền-lý tính của sự phát triển nhận thức.
+Đây là giai đoạn tiền lý tính trong quá trình phát triển nhận thức.
 
-Người ở giai đoạn nhận thức này coi quyền uy như sự thật nền. Họ tuân thầy tu, bố mẹ, thầy cô, sách giáo khoa, hoặc influencer hay celebrity yêu thích, thay vì đánh giá ý dựa trên giá trị và tư duy phản biện.
+Người ở giai đoạn nhận thức này coi quyền uy là chân lý. Họ nghe theo linh mục, bố mẹ, thầy cô, sách giáo khoa, hay influencer hoặc người nổi tiếng yêu thích của mình, thay vì đánh giá ý tưởng dựa trên giá trị thật và tư duy phản biện.
 
-Với họ, thế giới là nhị phân. Nó được phân sạch thành đúng/sai, ta/họ, thiêng/tục. Thật sự khó với họ để xử lý sự tinh tế, vì họ không có kiến trúc nhận thức để giữ nghịch lý.
+Với họ, thế giới là nhị nguyên. Mọi thứ phân chia gọn gàng thành đúng/sai, ta/họ, thiêng liêng/phàm tục. Họ thật sự khó xử lý được sự tinh tế, vì họ không có bộ khung nhận thức để chứa đựng nghịch lý.
 
-> Đây không phải những mức tâm trí vĩnh viễn. Chúng là các trạng thái tạm. Bạn có thể thụt về tư duy mức 1 bất kỳ lúc nào, đặc biệt trong những giai đoạn stress hoặc hỗn loạn của đời.
+> Đây không phải là những mức độ cố định của tâm trí. Chúng chỉ là những trạng thái tạm thời. Bạn có thể tụt về tư duy mức 1 bất cứ lúc nào, nhất là trong những giai đoạn căng thẳng hoặc hỗn loạn của cuộc đời.
 >
-> Mục tiêu, như ta sẽ bàn và học, là cộng dồn lượng thời gian ta dành ở các mức tư duy cao hơn, vì đó là thứ quyết định thành công và chất lượng đời.
+> Mục tiêu, như chúng ta sẽ bàn và sẽ học, là tích lũy dần thời gian chúng ta ở trong các mức tư duy cao hơn, vì đó là thứ quyết định thành công và chất lượng cuộc sống của chúng ta.
 
-Cuối cùng, bản sắc của họ là một với tribe. Họ là ai là sự đại diện trực tiếp của công việc, tôn giáo, đội thể thao, hoặc đảng phái, và nếu bất kỳ cái nào trong số đó bị chất vấn, họ cảm giác bị đe dọa và sẽ phản ứng như thể đang bị tấn công thể chất.
+Cuối cùng, bản sắc của họ gắn làm một với cộng đồng của họ. Họ là ai được thể hiện trực tiếp qua công việc, tôn giáo, đội thể thao hay đảng phái chính trị của họ. Và nếu bất kỳ điều gì trong số đó bị chất vấn, họ thấy bị đe dọa và sẽ phản ứng dữ dội như thể đang bị tấn công vào thân thể.
 
-## Mức 2 — The Main Character
+## Mức 2 – Nhân vật chính
 
-Tới một lúc, bạn quyết định ngừng sống đời ai đó đã giao, và bắt đầu theo đuổi đời của chính mình.
+Tới một lúc nào đó, bạn quyết định ngừng sống cuộc đời mà người khác đã giao cho mình, và bắt đầu theo đuổi cuộc đời của chính mình.
 
-Có người sẽ gọi đây là giai đoạn nổi loạn.
+Có người gọi đây là giai đoạn nổi loạn.
 
-Đây là sự ra đời của tư duy phản biện như mặc định, chứ không phải thứ thỉnh thoảng mới ló đầu.
+Đây là lúc tư duy phản biện ra đời như một mặc định, thay vì chỉ thỉnh thoảng mới xuất hiện.
 
-Bạn bắt đầu chất vấn cách mình được nuôi, đức tin, con đường, chính trị, và mọi quyền uy cùng truyền thống trước đó bạn từng tuân mà không nghĩ lần hai.
+Bạn bắt đầu chất vấn cách mình được nuôi dạy, đức tin của mình, con đường của mình, quan điểm chính trị của mình, cùng mọi quyền uy và truyền thống mà trước đó bạn từng tuân theo không cần suy nghĩ thêm.
 
-Thế giới thành một puzzle, một chuỗi nhiệm vụ. Bạn bắt đầu thấy các lựa chọn như thứ mình kiểm soát. Bạn theo một sự nghiệp mới, tìm phát triển bản thân, bắt đầu một side hustle, hoặc nuông chiều sự tò mò và bắt đầu lập trình lại cái đầu theo hướng mình muốn.
+Thế giới trở thành một câu đố, một chuỗi nhiệm vụ. Bạn bắt đầu nhìn các lựa chọn của mình như thứ mình có thể kiểm soát. Bạn theo đuổi một sự nghiệp mới, tìm cách phát triển bản thân, bắt đầu một công việc tay trái, hoặc thỏa mãn sự tò mò và bắt đầu lập trình lại tâm trí theo hướng mình muốn.
 
-Tuy nhiên, với thinker mức 2, sự tuân quyền uy không biến mất. Thay vào đó, logic và bằng chứng thành quyền uy. Và họ thường vẫn không thấy được chuyện này. Họ nhìn xuống những người nghe quyền uy một cách mù, nhưng họ làm cùng một việc. Họ chỉ đổi đức tin mù lấy tiền, khoa học, và con số cứng.
+Tuy nhiên, với người tư duy ở mức 2, sự tuân phục quyền uy không biến mất. Thay vào đó, logic và bằng chứng trở thành quyền uy mới. Và họ thường vẫn không nhận ra điều này. Họ coi thường những người mù quáng nghe theo quyền uy, nhưng chính họ cũng làm đúng điều đó. Họ chỉ đổi đức tin mù quáng lấy tiền bạc, khoa học và những con số cứng nhắc.
 
-Sự dịch chuyển tâm lý cốt lõi phải xảy ra để đi từ mức 1 sang mức 2 là agency và quyền tự viết đời mình (self-authorship).
+Sự thay đổi tâm lý cốt lõi cần có để đi từ mức 1 lên mức 2 là agency và quyền tự viết nên câu chuyện của chính mình.
 
-Đây là giai đoạn lý tính của sự phát triển.
+Đây là giai đoạn lý tính của quá trình phát triển.
 
-Người duy lý viết kịch bản của chính mình. Họ đặt mục tiêu riêng, định nghĩa thành công riêng, và chọn giá trị riêng. Đây là một bước nhảy phát triển lớn.
+Người duy lý tự viết kịch bản cho mình. Họ đặt mục tiêu riêng, định nghĩa thành công theo cách riêng, và chọn những giá trị riêng. Đây là một bước nhảy phát triển rất lớn.
 
-## Mức 3 — The Programmer
+## Mức 3 – Người lập trình
 
-Ở các mức tư duy cao nhất, bản sắc và góc nhìn trở thành *công cụ.*
+Ở những mức tư duy cao nhất, bản sắc và góc nhìn trở thành *công cụ*.
 
-Thinker mức 1 có một góc nhìn (nhóm hoặc tribe).
+Người tư duy mức 1 có một góc nhìn duy nhất (của nhóm hay cộng đồng của họ).
 
-Thinker mức 2 cũng có một góc nhìn (của chính họ).
+Người tư duy mức 2 cũng có một góc nhìn duy nhất (của chính họ).
 
-Thinker mức 3 có thể giữ vài góc cùng lúc, và hiểu rằng mỗi cái đều chứa hạt sự thật.
+Người tư duy mức 3 có thể giữ nhiều góc nhìn cùng lúc, và hiểu rằng mỗi góc nhìn đều chứa một phần sự thật.
 
-Họ có thể nhận những góc nhìn cụ thể khi nó phục vụ tình huống tốt nhất. Khi tới lúc ra quyết định business, họ đội lens business. Khi tới lúc kết nối lại với ý nghĩa, họ đội lens tâm linh. Khi tới lúc logic, họ đội lens khoa học. Họ có thể ra quyết định từ điểm nhìn cao nhất có thể, vì không bị nhốt trong một góc nhìn duy nhất.
+Họ có thể dùng từng góc nhìn cụ thể khi nó phù hợp nhất với tình huống. Khi cần ra quyết định kinh doanh, họ đeo lăng kính kinh doanh. Khi cần kết nối lại với ý nghĩa, họ đeo lăng kính tâm linh. Khi cần logic, họ đeo lăng kính khoa học. Họ ra quyết định được từ vị trí quan sát cao nhất có thể, vì họ không bị nhốt trong một góc nhìn duy nhất.
 
-Nói cách khác, họ giải nhiều vấn đề hơn trong đời.
+Nói cách khác, họ giải quyết được nhiều vấn đề hơn trong đời.
 
-Một bible thumper chuyển vấn đề của mình cho Chúa. Một nhà khoa học thu mọi thứ về nguyên tử. Nhưng một thinker mức 3 có cái đầu không tắt khi tiếp xúc những góc nhìn đe dọa. Họ kéo những phần hữu ích của các góc đó, rồi tiến xa hơn bất kỳ mức nào khác. Những người ở mức thấp hơn sẽ không hiểu họ.
+Người cuồng tín tôn giáo thì giao hết vấn đề của mình cho Chúa. Nhà khoa học thì quy mọi thứ về nguyên tử. Nhưng người tư duy mức 3 có một tâm trí không tắt ngấm khi tiếp xúc với những góc nhìn mang tính đe dọa. Họ rút ra những phần hữu ích từ các góc nhìn đó và tiến xa hơn hẳn bất kỳ mức nào khác. Những người ở mức thấp hơn sẽ không hiểu nổi họ.
 
-Khác biệt lớn nhất giữa mức 2 và mức 3 nằm ở cảm giác ruột, sự biết từ thân thể (somatic knowing), và giác quan thẩm mỹ. Mức 2 không dùng được chúng vì chúng không hữu ích về mặt logic, nhưng mức 3 hiểu được dạng trí tuệ ẩn, và thấy nó bổ trợ.
+Khác biệt lớn nhất giữa mức 2 và mức 3 nằm ở trực giác, ở sự hiểu biết đến từ cơ thể, và ở cảm quan thẩm mỹ. Mức 2 không dùng được những thứ này vì chúng không có ích về mặt logic. Nhưng mức 3 hiểu được dạng trí tuệ ẩn đó và coi nó là thứ bổ trợ.
 
-NPC phản ứng, Main Character nghĩ, và Programmer nghĩ về việc mình nghĩ.
+NPC phản ứng. Nhân vật chính suy nghĩ. Còn Người lập trình suy nghĩ về chính việc suy nghĩ của mình.
 
-NPC theo kịch bản, Main Character viết kịch bản, và Programmer xét bản thân hành vi viết kịch — cho phép họ đổi lens hoặc khung, để kịch bản mang một hình dạng hoàn toàn mới. Cái đầu là một cỗ máy kể chuyện, và mức 3 phơi ra cách câu chuyện đó được định hình. Họ hiểu hệ điều hành và có thể viết lại nó.
+NPC đi theo kịch bản. Nhân vật chính viết kịch bản. Còn Người lập trình xem xét chính hành động viết kịch bản — điều đó cho phép họ thay đổi lăng kính hay khung nhìn, để kịch bản mang một hình dạng hoàn toàn mới. Tâm trí là một cỗ máy kể chuyện, và mức 3 phơi bày cách câu chuyện đó được định hình. Họ hiểu hệ điều hành và có thể viết lại nó.
 
-Nếu muốn một đời tốt, thoát khỏi sự bất ổn cảm xúc làm đục các quyết định, trở thành thinker mức 3 là nền tảng.
+Nếu bạn muốn một cuộc đời tốt đẹp, thoát khỏi sự bất ổn cảm xúc làm mờ các quyết định của mình, thì trở thành người tư duy mức 3 là nền tảng.
 
-Tuy nhiên, vấn đề là môi trường thông tin hiện đại đã sắp sẵn cho bạn một thất bại thảm họa.
+Tuy nhiên, vấn đề là môi trường thông tin hiện đại đã sắp đặt để bạn thất bại thảm hại.
 
-## II — Các công ty mạng xã hội đã đặt bạn đúng chỗ chúng muốn: béo và nghiện.
+## II – Các công ty mạng xã hội đã đặt bạn đúng chỗ chúng muốn: béo phì và nghiện ngập
 
-> In an age of information overabundance, our curiosity, which once focused us, now distracts us. And it’s led to an epidemic of intellectual obesity that’s clogging our minds with malignant junk. — [Gurwinder](https://substack.com/@gurwinder)
+> In an age of information overabundance, our curiosity, which once focused us, now distracts us. And it’s led to an epidemic of intellectual obesity that’s clogging our minds with malignant junk. — ￼[Gurwinder](https://substack.com/@gurwinder)
 >
-> (Trong một thời dư thừa thông tin, sự tò mò từng tập trung ta, giờ lại làm ta phân tâm. Và điều đó đã dẫn tới một dịch béo phì trí tuệ, đang tắc nghẽn cái đầu bằng rác độc.)
+> (Trong thời đại thông tin dư thừa, sự tò mò từng giúp chúng ta tập trung, giờ lại làm chúng ta phân tâm. Và nó đã dẫn tới một đại dịch béo phì trí tuệ, làm tắc nghẽn tâm trí chúng ta bằng thứ rác rưởi độc hại.)
 
-Ta đang ở giữa một cuộc khủng hoảng béo phì trí tuệ.
+Chúng ta đang ở giữa một cuộc khủng hoảng béo phì trí tuệ.
 
-Ta nghiện thông tin như nghiện đồ ăn. Khó nhận ra hơn nhiều một thứ mình không thấy được. Cái đầu ngày càng béo hơn, đang thối từ bên trong.
+Chúng ta nghiện thông tin cũng như nghiện đồ ăn. Nhưng một thứ mình không nhìn thấy thì khó nhận ra hơn nhiều. Tâm trí chúng ta ngày càng phình to, mục ruỗng từ bên trong.
 
 Vì sao?
 
-Não ta tiến hóa các mạch thưởng cho một môi trường săn bắt-hái lượm.
+Bộ não của chúng ta tiến hóa các mạch tưởng thưởng cho môi trường săn bắt – hái lượm.
 
-Khi ta tìm những tài nguyên khan hiếm như chất béo, đường, và muối, não phóng dopamine để báo hiệu tầm quan trọng của chúng với sự sống sót.
+Khi chúng ta tìm kiếm những nguồn tài nguyên khan hiếm như chất béo, đường và muối, bộ não tiết ra dopamine để báo hiệu tầm quan trọng của chúng đối với sự sống còn.
 
-Giống Homo xuất hiện khoảng 2 triệu năm trước.
+Chi Homo xuất hiện khoảng 2 triệu năm trước.
 
 Homo sapiens xuất hiện khoảng 300.000 năm trước.
 
-Thời Công nghiệp bắt đầu khoảng 300 năm trước (1/1000 của tiến hóa con người).
+Thời đại Công nghiệp bắt đầu khoảng 300 năm trước (bằng 1/1000 quãng tiến hóa của loài người).
 
-Đó là lúc chất béo, đường, và muối bắt đầu bớt khan, vì ta có thể sản xuất và phân phối chúng rất nhanh.
+Đó là lúc chất béo, đường và muối bắt đầu bớt khan hiếm, vì chúng ta có thể sản xuất và phân phối chúng rất nhanh.
 
-Những năm 1950, các chuỗi fast food bắt đầu mọc lên, và Thời Hoàng kim của Truyền hình cho phép thông tin lan trên quy mô lớn.
+Vào những năm 1950, các chuỗi đồ ăn nhanh bắt đầu mọc lên, và Thời hoàng kim của Truyền hình cho phép thông tin lan truyền trên quy mô lớn.
 
-Một chút sau, internet tới. Lúc đầu tuyệt, nhưng rồi Google, Facebook, và các công ty rồi sẽ khổng lồ khác tham gia một cuộc đua lên đỉnh, nơi lợi nhuận là cách thắng. Đây là một incentive kém từ đầu.
+Ít lâu sau, internet xuất hiện. Ban đầu nó thật tuyệt vời. Nhưng rồi Google, Facebook và những công ty khác — những kẻ về sau sẽ thành khổng lồ — bước vào một cuộc đua lên đỉnh, nơi lợi nhuận là cách để thắng. Ngay từ đầu, đó đã là một động cơ tồi.
 
-Các công ty fast food đã thử vô hạn tổ hợp chất béo, đường, và muối để tối đa khoái cảm cho khách, giữ họ quay lại thêm.
+Các công ty đồ ăn nhanh từ lâu đã thử nghiệm vô số tổ hợp chất béo, đường và muối để tối đa hóa khoái cảm cho khách hàng và giữ họ quay lại nhiều lần hơn.
 
-Các công ty internet làm theo, nhận mô hình quảng cáo, rồi sớm thấy rằng nội dung phân cực, kích động bắt được nhiều sự chú ý nhất. Chúng ưu tiên nó vì lợi nhuận là incentive chính.
+Các công ty internet làm theo y hệt. Họ áp dụng mô hình quảng cáo, và nhanh chóng nhận ra rằng nội dung gây chia rẽ, kích động mới thu hút được nhiều sự chú ý nhất. Họ ưu tiên nó vì lợi nhuận là động cơ chính của họ.
 
-Thuật toán mạng xã hội không hiện thứ bạn muốn, chúng hiện thứ bạn có khả năng phản ứng cao nhất — nhốt bạn ở một mức tư duy thấp hơn.
+Thuật toán mạng xã hội không cho bạn xem thứ bạn muốn. Chúng cho bạn xem thứ bạn dễ phản ứng nhất — và nhốt bạn ở một mức tư duy thấp hơn.
 
 > Since media is the mass transfer of information, this leads to a society optimized for “one-marshmallow” thinking. You can either have one marshmallow now or two marshmallows later, and we can’t help but choose now. Instant gratification. This is inherently entropic and degrades systems.
 >
@@ -166,114 +166,114 @@ Thuật toán mạng xã hội không hiện thứ bạn muốn, chúng hiện t
 >
 > Long-form writing and reading is centropic. It heals your mind, allowing it to think longer, deeper, and toward more meaningful outcomes.
 >
-> (Vì media là sự chuyển thông tin hàng loạt, điều này dẫn tới một xã hội được tối ưu cho tư duy “một kẹo marshmallow.” Bạn có thể lấy một cái bây giờ hoặc hai cái sau, và ta không thể không chọn bây giờ. Sự thỏa mãn tức thì. Đây vốn dĩ là entropic và làm suy hệ thống.
+> (Vì truyền thông là sự chuyển giao thông tin hàng loạt, điều này dẫn tới một xã hội được tối ưu cho lối tư duy “một viên kẹo dẻo”: bạn có thể lấy một viên kẹo ngay bây giờ, hoặc hai viên sau này — và chúng ta không cưỡng nổi việc chọn ngay bây giờ. Thỏa mãn tức thì. Lối tư duy này vốn mang tính hỗn loạn và làm suy thoái mọi hệ thống.
 >
-> Content ngắn hack sự chú ý không có sợi chỉ xuyên suốt. Không có mục đích lớn hơn. Không có sense-making. Hàng nghìn ý vô nghĩa tràn vào đầu, và ta không thể hiểu hỗn loạn, nhốt ta trong trạng thái ý thức thấp.
+> Nội dung ngắn, chuyên đánh cắp sự chú ý, không có sợi dây xuyên suốt. Không có mục đích lớn hơn. Không giúp người ta hiểu ra điều gì. Hàng nghìn ý tưởng vô nghĩa tràn vào tâm trí chúng ta, và chúng ta không sao hiểu nổi đống hỗn loạn đó, nên bị nhốt trong một trạng thái ý thức thấp.
 >
-> Viết và đọc dài là centropic — tạo trật tự. Nó chữa cái đầu, cho phép nó nghĩ lâu hơn, sâu hơn, và về phía những kết cục đáng kể hơn.)
+> Viết và đọc nội dung dài thì ngược lại — nó tạo ra trật tự. Nó chữa lành tâm trí bạn, giúp nó nghĩ lâu hơn, sâu hơn, và hướng về những kết quả có ý nghĩa hơn.)
 
-Giờ đừng hiểu nhầm.
+Giờ đừng hiểu lầm tôi.
 
-Tôi không phải kiểu người ngớ ngẩn đến mức tin rằng bỏ mạng xã hội là giải pháp. Tương tự với AI. Khi đổi mới mang tiến bộ, nó cũng mang vấn đề, và vấn đề phải được giải bằng tinh thần entrepreneurial, không phải tinh thần nạn nhân, người không nghĩ sáng tạo đủ để giải một vấn đề mà không phá hết mọi thứ.
+Tôi không phải kiểu người ngớ ngẩn đến mức tin rằng bỏ mạng xã hội là giải pháp. Với AI cũng vậy. Khi đổi mới mang lại tiến bộ, nó cũng mang lại vấn đề. Và vấn đề phải được giải quyết bằng tinh thần doanh nhân, chứ không phải bằng tâm thế nạn nhân — kẻ không đủ sáng tạo để giải quyết một vấn đề mà không phá bỏ mọi thứ.
 
-Thực ra, tôi nghĩ mạng xã hội *chính là* giải pháp.
+Thật ra, tôi nghĩ mạng xã hội *chính là* giải pháp.
 
-**Nó là hệ thống giáo dục mới.** Với người tự giáo dục, bạn không còn dựa vào giáo dục chính quy để thật sự giáo dục mình nữa. Bạn tự cầm việc vào tay, tìm những người đã đạt điều bạn muốn đạt, rồi tìm kiến thức cụ thể để tiến về phía tầm nhìn.
+**Nó là hệ thống giáo dục mới.** Với những người tự học, bạn không còn dựa vào giáo dục chính quy để thật sự dạy mình nữa. Bạn tự nắm lấy việc đó, tìm những người đã đạt được điều bạn muốn đạt, và tìm đúng kiến thức cụ thể để tiến về phía tầm nhìn của mình.
 
-**Nó là con đường sự nghiệp không cần xin phép.** Bạn không còn cần nhà xuất bản để viết sách, hay hãng đĩa để làm nhạc, hay ông chủ để có thu nhập. Bạn phát triển mình, coi mạng xã hội như một nhật ký công cộng, rồi xây audience quanh brand độc đáo nhất có — bạn. Bạn giải vấn đề của chính mình rồi bán giải pháp.
+**Nó là con đường sự nghiệp không cần xin phép ai.** Bạn không còn cần một nhà xuất bản để viết sách, không cần hãng đĩa để làm nhạc, cũng không cần một ông chủ để có thu nhập. Bạn phát triển bản thân, coi mạng xã hội như một cuốn nhật ký công khai, và xây dựng một lượng khán giả quanh thương hiệu độc đáo nhất trên đời — chính bạn. Bạn giải quyết vấn đề của chính mình và bán giải pháp đó.
 
-**Nó là cách sống tự nhiên.** Con người là người tạo. Quá trình xác định một vấn đề, tưởng tượng một giải pháp, rồi đưa nó vào tồn tại, là thứ mang lại sự thỏa mãn. Đó là điều ngược với đời máy móc ta bị bán bởi mô hình công nghiệp. Nhà máy và cubicle phá linh hồn.
+**Nó là cách sống tự nhiên.** Con người là những kẻ sáng tạo. Quá trình nhận ra một vấn đề, tưởng tượng ra một giải pháp, rồi đưa nó vào đời thật — đó là thứ mang lại cảm giác thỏa mãn. Nó trái ngược hẳn với cuộc sống máy móc mà mô hình công nghiệp đã bán cho chúng ta. Nhà máy và những ô làm việc chật hẹp hủy hoại tâm hồn.
 
-Làm “personal brand” hoặc “content creator” chỉ là một cách hiện đại, có leverage, để trở về bản chất. Đó là một chiếc bình biến trải nghiệm thành giá trị qua sự sáng tạo, góp vào nhân loại theo hướng tích cực. Đó là cách sống đầy ý nghĩa nhất.
+Làm “thương hiệu cá nhân” hay “người sáng tạo nội dung” chỉ là một cách hiện đại, có đòn bẩy, để quay về với bản chất của bạn. Đó là phương tiện biến trải nghiệm thành giá trị thông qua sáng tạo, đóng góp cho nhân loại theo hướng tích cực. Đó là cách sống có ý nghĩa nhất.
 
-Thế giới cần thêm value creator. Những người tận tụy khám phá một khe của thực tại, theo đuổi sự tò mò, rồi chia sẻ những gì học được nơi công cộng, theo cách có ích, không hại, cái đầu của người khác.
+Thế giới cần thêm nhiều người tạo ra giá trị. Những người dấn thân khám phá một ngóc ngách của thực tại, theo đuổi sự tò mò của mình, và chia sẻ công khai những gì họ học được — theo cách có lợi, chứ không gây hại, cho tâm trí người khác.
 
-Đây là thứ chúng tôi dạy trong [Creator Bootcamp](https://eden.so/bootcamp). Chúng tôi nói về cách tạo personal monopoly, tìm thứ để nói, và các tactic tăng trưởng mạng xã hội khác — nhưng dành cho những người không quan tâm làm “influencer.”
+Đây là điều chúng tôi dạy trong [Creator Bootcamp](https://eden.so/bootcamp). Chúng tôi bàn về cách tạo ra thế độc quyền cá nhân của bạn, cách tìm ra điều mình nên nói, và các chiến thuật tăng trưởng trên mạng xã hội khác — nhưng dành cho những người không muốn làm “influencer”.
 
-Dĩ nhiên, mạng xã hội vẫn cảm giác độc, nhưng chỉ với những người không ý thức mình yêu việc bị nhiễm độc đến mức nào.
+Dĩ nhiên, mạng xã hội vẫn cho cảm giác độc hại, nhưng chỉ với những người không nhận ra mình thích bị nhiễm độc đến mức nào.
 
-Nếu bạn thấy mình cảm giác tương tự... chán ragebait và tư duy mức thấp, đây chính xác là việc bạn làm để tránh nó, và cách đổi kiến trúc nhận thức để tăng năng lực cho tư duy phát triển hơn.
+Nếu bạn cũng thấy như vậy... chán ngấy những nội dung câu giận và lối tư duy thấp kém, thì đây chính xác là điều bạn cần làm để tránh nó, và cách thay đổi cấu trúc nhận thức của mình để tăng khả năng tư duy ở mức phát triển hơn.
 
-## III — Làm sao tăng năng lực cho tư duy cao hơn (4 thói quen đơn giản, mỗi cái 10 phút)
+## III – Làm sao tăng khả năng tư duy ở mức cao hơn (4 thói quen đơn giản, mỗi thói quen 10 phút)
 
-Nếu muốn ở lại giận, ngu, và nghèo:
+Nếu bạn muốn cứ giận dữ, ngu ngốc và nghèo mãi:
 
-- Để mọi bất đồng cảm giác như một tấn công cá nhân
-- Tiêu thụ thông tin được thiết kế để khiêu khích một phản ứng, rồi nhầm phản ứng đó với một suy nghĩ gốc
-- Lấp mọi khoảnh khắc bằng content ngắn, để cái đầu không bao giờ có đủ khoảng trống để bật năng lực sáng tạo
-- Mượn niềm tin từ bố mẹ, đảng phái, influencer yêu thích, hoặc bất cứ thứ gì thuật toán phục vụ bạn sáng nay
-- Trở nên béo phì trí tuệ, nhồi đầy ý, bất lực biến chúng thành thứ gì hữu ích
+- Cứ để mọi bất đồng đều có cảm giác như một đòn tấn công cá nhân
+- Cứ tiêu thụ thông tin được thiết kế để khơi ra một phản ứng, rồi nhầm phản ứng đó với một suy nghĩ nguyên bản của mình
+- Cứ lấp đầy mọi khoảnh khắc bằng nội dung ngắn, để tâm trí không bao giờ có đủ khoảng trống mà bật khả năng sáng tạo lên
+- Cứ mượn niềm tin từ bố mẹ, đảng phái chính trị, influencer yêu thích, hoặc bất cứ thứ gì thuật toán dâng cho bạn sáng nay
+- Cứ trở nên béo phì về trí tuệ, nhồi đầy ý tưởng nhưng không biến được chúng thành thứ gì hữu ích
 
-Đó là chỗ xã hội muốn bạn ở.
+Đó là chỗ xã hội muốn bạn ở yên.
 
-Chính phủ, trường học, và các công ty mạng xã hội có thể không nói rõ chúng muốn giữ bạn ở đó, nhưng đó là bản chất của hệ thống và incentive. Chúng hưởng lợi từ lợi nhuận và sự tuân. Vậy giáo dục công, việc làm, và media dần mang hình dạng hack tâm lý bạn, giữ bạn phụ thuộc.
+Chính phủ, trường học và các công ty mạng xã hội có thể không nói thẳng là họ muốn giữ bạn ở đó, nhưng đó là bản chất của hệ thống và các động cơ vận hành nó. Chúng hưởng lợi từ lợi nhuận và sự phục tùng. Vậy nên giáo dục công, việc làm và truyền thông dần định hình theo cách tấn công vào tâm lý của bạn và giữ bạn phụ thuộc.
 
-Giải pháp cho phần lớn vấn đề của bạn bắt đầu trong cái đầu.
+Giải pháp cho phần lớn vấn đề của bạn bắt đầu từ tâm trí.
 
-Ở các mức tâm trí thấp, vấn đề thành bản án tử.
+Ở những mức tâm trí thấp, vấn đề trở thành bản án tử.
 
-Nhưng khi bạn mở năng lực nghĩ và sự tinh tế, vấn đề thành những puzzle bạn thích giải. Vấn đề chuyển từ đau thành tò mò.
+Nhưng khi bạn mở rộng khả năng suy nghĩ và khả năng nhìn ra sự tinh tế, vấn đề trở thành những câu đố bạn thích giải. Vấn đề chuyển từ nỗi đau thành sự tò mò.
 
-Vì sao chuyện đó quan trọng?
+Vì sao điều đó quan trọng?
 
-Vì đời bạn muốn nằm ở cuối một chuỗi vấn đề. Nếu giải được những vấn đề đó (tài chính, tinh thần, cảm xúc, xã hội, thể chất, tâm linh), bạn có thể có bất cứ thứ gì muốn trong đời.
+Vì cuộc đời bạn muốn nằm ở cuối một chuỗi vấn đề. Nếu bạn giải được những vấn đề đó (về tài chính, tinh thần, cảm xúc, xã hội, thể chất, tâm linh), bạn có thể có bất cứ thứ gì mình muốn trong đời.
 
-Như một cây kỹ năng trong trò chơi điện tử. Mỗi vấn đề bạn giải bỏ một điểm vào kỹ năng đó. Giải đủ, bạn trở thành một trong những người chơi mạnh nhất trong game.
+Giống như cây kỹ năng trong trò chơi điện tử. Mỗi vấn đề bạn giải quyết sẽ cộng một điểm vào kỹ năng đó. Giải đủ nhiều, bạn trở thành một trong những người chơi mạnh nhất trong trò chơi.
 
-Cải thiện tư duy, hay năng lực nhận thức, rút lại còn hai việc:
+Cải thiện tư duy, hay năng lực nhận thức, rút gọn lại chỉ còn hai việc:
 
-1. Phá thói quen cách bạn đang nghĩ
-2. Luyện lại cái đầu để nghĩ theo hướng mới
+1. Phá vỡ thói quen tư duy hiện tại của bạn
+2. Rèn lại tâm trí để nghĩ theo một hướng mới
 
-Nói cách khác, tất cả rút lại còn thói quen.
+Nói cách khác, tất cả rút gọn lại thành thói quen.
 
-Tất cả rút lại còn *việc bạn làm mỗi ngày, và liệu nó cải thiện hay phá khả năng nghĩ của bạn.*
+Tất cả rút gọn lại thành *việc bạn làm mỗi ngày, và liệu nó cải thiện hay hủy hoại khả năng suy nghĩ của bạn*.
 
-Có 4 thói quen, trong mắt tôi, phải được đưa vào mỗi ngày trong đời bạn.
+Có 4 thói quen mà theo tôi, chúng phải có mặt trong mọi ngày của cuộc đời bạn.
 
-Nếu làm chúng mỗi ngày, cái đầu sẽ chuyển hóa.
+Nếu bạn làm được chúng mỗi ngày, tâm trí bạn sẽ thay đổi.
 
-Hãy time block chúng.
+Hãy dành khung giờ cố định cho chúng.
 
-Viết chúng ra.
+Hãy viết chúng ra.
 
-Đặt nhắc nhở.
+Hãy đặt lời nhắc.
 
-Biến chúng thành nghi thức.
+Hãy biến chúng thành một nghi thức.
 
-Bạn biết chúng sẽ không thành thói quen trừ khi bạn gần như buộc mình làm những việc này mỗi ngày.
+Bạn biết rõ chúng sẽ không thành thói quen, trừ khi bạn gần như ép mình làm những việc này mỗi ngày.
 
-Mỗi cái 10 phút. Mỗi ngày. Không nhiều. Không khó.
+Mỗi thói quen 10 phút. Mỗi ngày. Không nhiều. Không khó.
 
 Nhưng có một điều kiện tiên quyết:
 
-## Hãy ngập mình trong thông tin buộc bạn trở thành phiên bản lý tưởng
+## Hãy dìm mình trong thông tin buộc bạn trở thành con người lý tưởng của mình
 
 Hãy xé mình ra khỏi môi trường hiện tại.
 
-Vì thông tin và trải nghiệm bạn phơi mình trước đang âm thầm ảnh hưởng những ý sống trong đầu. Cái đầu như một ngôi nhà, và phần lớn người ta không quan tâm nếu người khác đột nhập rồi gọi nó là của mình. Đó là một bữa tiệc frat 24/7 mà chẳng ai muốn dọn sau.
+Vì thông tin và trải nghiệm bạn tiếp xúc đang lặng lẽ ảnh hưởng tới những ý tưởng sống trong đầu bạn. Tâm trí bạn giống như một ngôi nhà, và phần lớn mọi người chẳng quan tâm nếu có kẻ lạ đột nhập vào rồi tự nhận đó là nhà của họ. Nó là một bữa tiệc sinh viên ồn ào suốt 24/7 mà chẳng ai muốn dọn dẹp sau đó.
 
-Những ý đó ảnh hưởng hành vi. Hành vi rồi tạo một vòng phản hồi, ảnh hưởng và củng cố bản sắc. Và một khi đã thành bản sắc, chúc may mắn khi phá ra mà không có một trận bẩn.
+Những ý tưởng đó ảnh hưởng tới hành vi của bạn. Hành vi của bạn lại tạo ra một vòng lặp phản hồi, ảnh hưởng và củng cố bản sắc của bạn. Và một khi nó đã thành bản sắc của bạn, chúc bạn may mắn phá vỡ được nó mà không phải đánh một trận vất vả.
 
-Ta sống ở thiên niên kỷ thứ 3.
+Chúng ta đang sống trong thiên niên kỷ thứ 3.
 
-Thời thông tin.
+Thời đại thông tin.
 
-Tổ tiên dùng công cụ để săn và sống sót, nhưng sống sót giờ không còn trông như vậy. Sống sót hiện đại là tinh thần, không phải thể chất. Bạn đang liên tục chiến đấu trong một cuộc chiến tâm linh của các ý tưởng.
+Tổ tiên chúng ta dùng công cụ để săn bắt và sinh tồn, nhưng sinh tồn ngày nay không còn trông như vậy nữa. Sinh tồn thời hiện đại là chuyện tinh thần, không phải thể chất. Bạn đang liên tục chiến đấu trong một cuộc chiến tinh thần của các ý tưởng.
 
-Nếu muốn sống sót, bạn cần công cụ, thực hành, và routine đúng để bảo vệ cái đầu khỏi bị xâm nhập và phá hủy.
+Nếu muốn sống sót, bạn cần đúng công cụ, đúng thói quen thực hành và đúng nếp sinh hoạt để bảo vệ tâm trí khỏi bị xâm nhập và phá hủy.
 
-Bạn phải căn môi trường với mind, body, spirit, và business lý tưởng.
+Bạn phải sắp xếp môi trường của mình sao cho khớp với tâm trí, cơ thể, tinh thần và việc kinh doanh lý tưởng của bạn.
 
-Unfollow bất kỳ ai không phục vụ điều đó.
+Hãy bỏ theo dõi bất kỳ ai không phục vụ cho điều đó.
 
-Block mọi người cố kéo bạn khỏi đường mình đi.
+Hãy chặn mọi kẻ cố làm bạn chệch khỏi con đường của mình.
 
-Để ý kỹ những người, thứ, và trải nghiệm bạn phơi mình trước mỗi ngày. Đồng nghiệp không lối thoát. Bạn bè không tương lai. Tất cả.
+Hãy chú ý kỹ tới những con người, những thứ và những trải nghiệm bạn tiếp xúc mỗi ngày. Những đồng nghiệp không có lối thoát. Những bạn bè không có tương lai. Tất cả.
 
-Bạn phải tàn nhẫn về chuyện này. Đây là cái đầu chết tiệt của bạn ta đang nói. Nó là giao diện của bạn với thực tại. Đừng để những ý lang thang cướp nó.
+Bạn phải tàn nhẫn trong chuyện này. Chúng ta đang nói về tâm trí của bạn, chết tiệt. Nó là giao diện của bạn với thực tại. Đừng để những ý tưởng lạc lõng chiếm lấy nó.
 
-## Chất vấn — Sự chắc chắn là nơi tư duy đi để chết
+## Chất vấn – Sự chắc chắn là nơi tư duy đến để chết
 
 Công cụ tư duy mạnh nhất là đặt một câu hỏi.
 
@@ -283,102 +283,102 @@ Rồi một câu nữa.
 
 Rồi một câu nữa.
 
-Và cứ thế. Nhưng giây bạn ngừng chất vấn, bạn ngừng nghĩ. Điều đó không phải vấn đề — bạn không thể chỉ nghĩ suốt đời — nhưng điều này phơi dấu ấn của sự ngốc.
+Và cứ thế. Nhưng ngay giây phút bạn ngừng chất vấn, bạn ngừng suy nghĩ. Điều đó không hẳn là vấn đề — bạn không thể chỉ nghĩ suốt cả đời — nhưng nó phơi bày dấu hiệu của sự ngu ngốc.
 
-Sự ngốc bắt đầu khi bạn tìm được một câu trả lời cảm giác quá tốt, đến mức không muốn tiếp tục thử hay khám phá. Câu trả lời đóng cứng thành bản sắc, và từ đó mọi thách thức cảm giác như một tấn công.
+Sự ngu ngốc bắt đầu khi bạn tìm thấy một câu trả lời nghe quá hay, đến mức không muốn kiểm chứng hay khám phá thêm nữa. Câu trả lời cứng lại thành bản sắc, và từ đó trở đi, mọi thách thức đều có cảm giác như một đòn tấn công.
 
-Có vài archetype quá rõ:
+Có vài mẫu người quá rõ ràng:
 
-1. Chuyên gia đã ngừng học — Họ đã đi đại học hoặc từng là chuyên gia 20 năm trước, và cảm giác mình biết hết, dù đang tụt xa ngay cả những người mới bắt đầu nhưng đầu mở.
-2. Nạn nhân của mọi thứ — Họ thấy thế giới đảo ngược. Đó là trách nhiệm của mọi người khác để giải vấn đề và kết thúc sự vật lộn của họ. Họ không tin vào khả năng tác động hướng đi của đời mình. Họ chưa từng hỏi câu, “Sao mình lại không được?”
-3. Thinker nhị phân giả — Lan tràn trên mạng xã hội. Nếu không ủng hộ chúng tôi, bạn chống chúng tôi. Nếu bạn theo tôn giáo hoặc đảng này, chúng ta không thể làm quen. Nếu bạn không để một hình vuông đen làm ảnh đại diện... bạn hiểu ý rồi.
+1. Chuyên gia đã ngừng học — Họ từng học đại học, hoặc từng là chuyên gia 20 năm trước, và cảm thấy mình biết tất cả, dù họ đã tụt lại rất xa ngay cả so với những người mới bắt đầu nhưng có đầu óc cởi mở.
+2. Nạn nhân của mọi thứ — Họ nhìn thế giới ngược hẳn. Với họ, giải quyết vấn đề và chấm dứt nỗi khổ của họ là trách nhiệm của tất cả mọi người khác. Họ không tin vào khả năng của mình trong việc tác động tới hướng đi của chính cuộc đời mình. Họ chưa bao giờ tự hỏi: “Tại sao mình không làm được?”
+3. Người tư duy nhị nguyên giả tạo — Loại này tràn lan trên mạng xã hội. Nếu bạn không đứng về phía chúng tôi, bạn chống lại chúng tôi. Nếu bạn theo tôn giáo này hay đảng này, chúng ta không thể quen biết nhau. Nếu bạn không đặt một ô vuông đen làm ảnh đại diện... bạn hiểu ý rồi đấy.
 
-Cách duy nhất để thoát lối sống khổ này là đặt một câu hỏi. Rồi một câu nữa.
+Cách duy nhất để thoát khỏi lối sống khổ sở này là đặt một câu hỏi. Rồi thêm một câu nữa.
 
-Nó phải thành một quá trình tự nhiên với bạn.
+Nó phải trở thành một quá trình tự nhiên đối với bạn.
 
-Mỗi ngày một lần, hãy chừa thời gian để chất vấn cách mình nghĩ.
+Mỗi ngày một lần, hãy dành thời gian để chất vấn cách mình suy nghĩ.
 
-Sáng, tối, chiều, lúc đi bộ, tôi không quan tâm. Bạn phải làm.
+Buổi sáng, buổi tối, buổi chiều, lúc đi dạo — tôi không quan tâm. Bạn phải làm.
 
-Đặt nó lên lịch và thật sự coi nó là ưu tiên.
+Hãy đặt nó lên lịch và thật sự coi nó là một ưu tiên.
 
-Nếu không, bạn đang không cho cái đầu mảnh đất để lớn.
+Nếu không, bạn không cho tâm trí mình mảnh đất để lớn lên.
 
-## Chọn lọc — Thói quen sống sót cho thế giới hiện đại
+## Chọn lọc – Thói quen sinh tồn cho thế giới hiện đại
 
-Feed không được chọn lọc là đồ ăn vặt cho cái đầu.
+Bảng tin không được chọn lọc là đồ ăn vặt cho tâm trí.
 
-Nếu mặc định vào feed chính, bạn đang ăn bất cứ thứ gì được phục vụ tại buffet lớn nhất thế giới, và đồ ăn được thiết kế cho nghiện và dopamine rẻ.
+Nếu bạn cứ mặc định lướt bảng tin chính, bạn đang ăn bất cứ thứ gì được bày ra tại bữa tiệc buffet lớn nhất thế giới, và món ăn đó được thiết kế để gây nghiện và cho bạn dopamine rẻ tiền.
 
-Chọn lọc thông tin tương đương đi vào một chế độ ăn tinh thần, và nếu muốn cái đầu nhanh và khỏe, bạn hiểu tầm quan trọng của chuyện đó.
+Chọn lọc thông tin cũng giống như ăn kiêng cho tinh thần. Và nếu bạn muốn tâm trí mình nhanh nhẹn và khỏe mạnh, bạn sẽ hiểu tầm quan trọng của việc đó.
 
-Thêm nữa, nếu thông tin ảnh hưởng hành vi, và hành vi ảnh hưởng bản sắc, thì chọn lọc thông tin là việc gần nhất bạn có thể làm với hành vi tự tạo lại mình.
+Hơn nữa, nếu thông tin ảnh hưởng tới hành vi, và hành vi ảnh hưởng tới bản sắc, thì chọn lọc thông tin là việc gần nhất với hành động tự tái tạo bản thân mà bạn có thể làm.
 
-Thay vì lướt timeline chính:
+Thay vì lướt dòng thời gian chính:
 
-- Lưu link tới các tài khoản mạng xã hội yêu thích vào một note, rồi tự vào từng profile
-- Tạo list những tài khoản đó trong các [công cụ mạng xã hội](https://eden.so/) rồi đọc từ đó
-- Đăng ký newsletter bằng một email riêng, rồi chỉ lướt inbox đó
+- Lưu liên kết tới các tài khoản mạng xã hội yêu thích vào một ghi chú, rồi tự vào từng trang cá nhân
+- Tạo danh sách các tài khoản đó bên trong [các công cụ mạng xã hội](https://eden.so/) và đọc từ đó
+- Đăng ký nhận bản tin qua một email riêng, và chỉ lướt hộp thư đó
 
-Hoặc, làm một chuyện điên theo chuẩn hôm nay: đọc một cuốn sách thật.
+Hoặc, làm một việc nghe điên rồ theo tiêu chuẩn ngày nay: đọc một cuốn sách thật.
 
-## Đọc — Sách thật, tư duy dài
+## Đọc – Sách thật, tư duy dài
 
-Bạn chỉ nấu được với thứ trong tủ lạnh.
+Bạn chỉ nấu được bằng những nguyên liệu có trong tủ lạnh.
 
-Ý tôi là, bạn chỉ nghĩ được những suy nghĩ và nói được những từ bạn đã được phơi ra. Nếu không đọc hoặc học thông tin mới, năng lực trí tuệ ở lại nhỏ và kém phát triển.
+Ý tôi là, bạn chỉ có thể nghĩ những suy nghĩ và nói những lời mà bạn đã từng tiếp xúc. Nếu bạn không đọc hay học thông tin mới, năng lực trí tuệ của bạn sẽ mãi nhỏ bé và kém phát triển.
 
-Phần lớn người ta kẹt với kiến thức và niềm tin cũ kỹ được bố mẹ và thầy cô đưa. Nghĩa là, *những cơ hội duy nhất họ biết trong đời là những cái họ ý thức được. Họ chỉ có một số kết cục nhất định cho tương lai, và với phần lớn người, kết cục đời đó là trung bình và tầm thường.*
+Phần lớn mọi người mắc kẹt với mớ kiến thức và niềm tin cũ kỹ mà bố mẹ và thầy cô đã trao cho họ. Nghĩa là *những cơ hội duy nhất họ biết trong đời là những cơ hội họ nhận thức được. Họ chỉ có một số lượng kết cục nhất định cho tương lai của mình, và với phần lớn mọi người, kết cục cuộc đời đó là trung bình và tầm thường*.
 
-Content ngắn làm tản sự chú ý.
+Nội dung ngắn làm sự chú ý phân tán.
 
-Bạn nảy từ ý này sang ý khác rồi ý khác nữa, cách nhau 30 giây, và không cho mình thời gian tiêu hóa đồ ăn tinh thần đang ăn, và vì đó đã là đồ ăn vặt, nó đang gây hại cho ruột.
+Bạn nhảy từ ý này sang ý khác rồi sang ý khác nữa, mỗi ý cách nhau 30 giây, và không cho mình thời gian để tiêu hóa món ăn tinh thần mình vừa ăn. Mà vì đó vốn là đồ ăn vặt, nó đang gây hại cho đường ruột của bạn.
 
-Content dài sắp sự chú ý.
+Nội dung dài thì sắp xếp lại sự chú ý.
 
 > A new piece of information will either create disorder in consciousness, by getting us all worked up to face the threat, or it will reinforce our goals, thereby freeing up psychic energy.
 >
-> (Một mảnh thông tin mới hoặc sẽ tạo mất trật tự trong ý thức, bằng cách đẩy ta bùng lên để đối mặt mối đe dọa, hoặc sẽ củng cố mục tiêu, nhờ đó giải phóng năng lượng tâm lý.)
+> (Một thông tin mới hoặc sẽ tạo ra sự rối loạn trong ý thức — bằng cách khiến chúng ta sôi lên để đối mặt với mối đe dọa — hoặc sẽ củng cố các mục tiêu của chúng ta, qua đó giải phóng năng lượng tinh thần.)
 >
 > — Mihaly Csikszentmihalyi
 
-Psychic entropy — hay cái đầu có xu hướng về phía mất trật tự — xảy ra khi sự chú ý không có gì để tổ chức quanh, hoặc khi các input đang vào đánh với thứ sự chú ý đang hướng tới.
+Entropy tinh thần — tức xu hướng tâm trí trượt về rối loạn — xảy ra khi sự chú ý không có gì để tổ chức xung quanh, hoặc khi những đầu vào mới đến chống lại chính thứ mà sự chú ý đang hướng vào.
 
-Đây là thứ gây ra các trạng thái lo âu, suy nghĩ chạy đua, quá tải, hoặc mất tự chủ.
+Đó là thứ gây ra các trạng thái lo âu, suy nghĩ chạy loạn, quá tải, hoặc mất tự chủ.
 
-Dopamine rẻ quá mức đã là vấn đề, nhưng content ngắn entropic trên mạng xã hội đơn giản làm đời tệ hơn. Bạn thậm chí sẽ không biết lo âu và quá tải tới từ đâu.
+Dopamine rẻ tiền quá mức đã là một vấn đề, nhưng nội dung ngắn mang tính hỗn loạn trên mạng xã hội chỉ làm cuộc đời bạn tệ hơn. Bạn thậm chí sẽ không biết lo âu và quá tải đó đến từ đâu.
 
-Đọc là thuốc giải.
+Đọc sách là liều thuốc giải.
 
-Dù bắt đầu chỉ với 1 trang một ngày. Đủ để phơi mình trước một ý có thể đổi hướng đời.
+Dù bạn bắt đầu chỉ với 1 trang mỗi ngày. Thế là đủ để bạn tiếp xúc với một ý tưởng có thể đổi hướng cuộc đời mình.
 
-Theo thời gian, bạn luyện cái đầu ngừng nghĩ theo cách tản, mất tập trung như vậy, và sự hưởng thụ đời bắt đầu tăng rất mạnh.
+Theo thời gian, bạn rèn tâm trí ngừng suy nghĩ theo cách phân tán, mất tập trung như vậy, và niềm vui sống của bạn bắt đầu tăng lên rõ rệt.
 
-## Tạo — Bài tập cho cái đầu
+## Tạo ra – Bài tập rèn luyện cho tâm trí
 
-Bạn có thể chất vấn, chọn lọc, và đọc mỗi ngày, mà vẫn béo phì trí tuệ, vì nếu ăn mà không vận động, bạn béo.
+Bạn có thể chất vấn, chọn lọc và đọc mỗi ngày, mà vẫn béo phì về trí tuệ. Vì nếu ăn mà không vận động, bạn sẽ béo.
 
-Trạng thái flow, hay trạng thái ý thức dễ chịu nhất, đơn giản đại diện dòng chảy thông tin và trải nghiệm. Input vào nhanh bằng mức nó được tiêu hóa thành output.
+Trạng thái flow, hay trạng thái ý thức dễ chịu nhất, đơn giản là biểu hiện của dòng chảy thông tin và trải nghiệm. Đầu vào đến nhanh ngang với tốc độ nó được tiêu hóa thành đầu ra.
 
-Bạn có thể đọc ý mức 3 cả ngày mà vẫn là thinker mức 1. NPC không ngừng là NPC vì đọc Nietzsche. Anh ta thành một NPC trích dẫn Nietzsche.
+Bạn có thể đọc những ý tưởng mức 3 cả ngày mà vẫn là người tư duy mức 1. NPC không ngừng là NPC chỉ vì anh ta đọc Nietzsche. Anh ta trở thành một NPC biết trích dẫn Nietzsche.
 
-Bạn phải viết thứ đó.
+Bạn phải viết ra thứ đó.
 
-Bạn phải xây thứ đó.
+Bạn phải xây dựng thứ đó.
 
-Và đó phải là thứ của riêng bạn.
+Và nó phải là thứ của riêng bạn.
 
-Nếu có thể dành 8 giờ xây giấc mơ của người khác, bạn có thể dành 1 giờ xây giấc mơ của chính mình.
+Nếu bạn có thể dành 8 giờ để xây giấc mơ của người khác, bạn có thể dành 1 giờ để xây giấc mơ của chính mình.
 
-Không quan trọng đó là gì. Một brand, một business, một essay, một thiết kế, một phim ngắn, software.
+Nó là gì không quan trọng. Một thương hiệu, một doanh nghiệp, một bài luận, một thiết kế, một bộ phim ngắn, một phần mềm.
 
 Thế giới không cần thêm người tiêu thụ.
 
-Nó cần thêm thứ chỉ bạn mới tạo được.
+Nó cần thêm những thứ chỉ bạn mới tạo ra được.
 
-Nó cần những người tò mò, chất vấn mọi thứ, tránh bị nhốt trong tư duy ngốc, phát triển cái đầu độc đáo của chính mình, rồi chia sẻ góc nhìn với thế giới.
+Nó cần những con người tò mò, chất vấn mọi thứ, tránh bị mắc kẹt trong lối tư duy ngu ngốc, phát triển một tâm trí độc đáo của riêng mình, và chia sẻ góc nhìn đó với thế giới.
 
 — Dan
 
-Nếu muốn những article này được gửi tới bạn mỗi tuần, hoặc nếu không muốn bỏ lỡ chúng (vì thuật toán có thể không hiện chúng), [tham gia ở đây.](https://letters.thedankoe.com)
+Nếu bạn muốn những bài viết này được gửi tới bạn mỗi tuần, hoặc nếu bạn không muốn bỏ lỡ chúng (vì thuật toán có thể không hiển thị cho bạn), [hãy tham gia ở đây.](https://letters.thedankoe.com)

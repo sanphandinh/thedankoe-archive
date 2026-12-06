@@ -1,6 +1,6 @@
 ---
 title: "How to think like a strategic genius (5d thinking)"
-title_vi: "Làm sao để nghĩ như một thiên tài chiến lược (tư duy 5D)"
+title_vi: "Cách tư duy như một thiên tài chiến lược (tư duy 5D)"
 english: "../articles/2026-01-27_how-to-think-like-a-strategic-genius-5d-thinking.md"
 id: "2016200242690195509"
 article_id: "2016198124310806528"
@@ -18,319 +18,319 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Làm sao để nghĩ như một thiên tài chiến lược (tư duy 5D)
+# Cách tư duy như một thiên tài chiến lược (tư duy 5D)
 
 ![Cover](../media/2016200242690195509_cover.jpg)
 
 [Đọc bản tiếng Anh](../articles/2026-01-27_how-to-think-like-a-strategic-genius-5d-thinking.md)
 
-Khả năng nghĩ quyết định kết cục đời bạn.
+Khả năng tư duy quyết định kết cục cuộc đời bạn.
 
-Đó không phải phóng đại, và học cách nghĩ chưa bao giờ quan trọng hơn lúc này.
+Đó không phải lời nói quá. Và học cách tư duy chưa bao giờ quan trọng như lúc này.
 
-Đặc biệt nếu bạn tự xem mình là người thông minh, vì bạn chính là người dễ nghĩ như một kẻ ngốc nhất.
+Nhất là nếu bạn tự cho mình là người thông minh. Vì chính bạn là người dễ tư duy như một kẻ ngốc nhất.
 
-Ý tôi là, chuyện này đầy trên mạng xã hội. Không có ngày nào bạn không thấy một người IQ cao, kiểm chứng được, rơi vào những cái bẫy quá rõ.
+Chuyện này đầy trên mạng xã hội. Ngày nào cũng thấy một người có IQ cao, kiểm chứng được, sập những cái bẫy lộ liễu.
 
-Có vô số người thông minh sống dưới tầng hầm nhà mẹ, chỉ còn một nhánh khoai tây chiên nữa là tới cơn đau tim, và có vô số người “ngốc” lại hạnh phúc, khỏe, và giàu một cách bất thường.
+Có đầy người thông minh sống trong tầng hầm nhà mẹ, chỉ còn cách một miếng khoai tây chiên nữa là lên cơn đau tim. Và cũng có đầy người “ngốc” mà lại hạnh phúc, khỏe mạnh và giàu có một cách bất thường.
 
-Thay vì nói về first-principles thinking, systems thinking, metacognition, hay bất cứ thứ gì bạn có thể bảo ChatGPT dạy, tôi muốn đưa bạn một thứ khác.
+Thay vì nói về tư duy nguyên lý gốc, tư duy hệ thống, siêu nhận thức, hay bất cứ thứ gì bạn có thể nhờ ChatGPT dạy, tôi muốn đưa cho bạn một thứ khác.
 
-Ta sẽ bắt đầu với tư duy một chiều, rồi từ từ đi tới tư duy 5D.
+Chúng ta sẽ bắt đầu từ tư duy một chiều. Rồi đi dần lên tư duy 5D.
 
-Nếu đọc kỹ, bạn sẽ trải nghiệm cảm giác nghĩ ở một mức mới.
+Nếu đọc kỹ, bạn sẽ cảm nhận được tư duy ở một tầm mới là như thế nào.
 
-## Nếu bạn thông minh vậy, sao bạn vẫn nghèo?
+## Thông minh thế, sao vẫn nghèo?
 
 > Faith is much better than belief. Belief is when someone else does the thinking.
 >
-> (Đức tin tốt hơn niềm tin nhiều. Niềm tin là khi người khác làm phần nghĩ hộ.)
+> (Đức tin tốt hơn niềm tin nhiều. Niềm tin là khi người khác nghĩ thay cho bạn.)
 >
 > – Buckminster Fuller
 
-Mẹo nghĩ số một:
+Mẹo tư duy số một:
 
-Nếu muốn hiểu một thứ là gì, như tư duy mức thiên tài, thì hữu ích khi hiểu nó *không* là gì.
+Muốn hiểu một thứ là gì — chẳng hạn tư duy ở tầm thiên tài — thì trước hết hãy hiểu nó *không* phải là gì.
 
-Nhờ vậy, ta xác định và *tránh* tư duy ngốc.
+Nhờ vậy, chúng ta nhận ra tư duy ngốc và *tránh* được nó.
 
-Khi quan sát tư duy ngốc trông thế nào, ta đi tới vài insight:
+Khi quan sát tư duy ngốc trông như thế nào, chúng ta rút ra vài điều:
 
-- **Tư duy ngốc là một chiều.** Người ta cố nhét hết mọi thứ vào góc nhìn của chính mình, và khó nhìn ra ngoài nó.
-- **Tư duy ngốc là quy giản.** Chuyên gia ở một lĩnh vực, như business, cố thu mọi thứ về một vấn đề “chiến lược,” chẳng hạn.
-- **Tư duy ngốc là bộ tộc.** Bạn chỉ tin nhóm, đảng, hoặc tribe của mình, và xem mọi người khác là sai vì họ không tuân khuôn.
-- **Tư duy ngốc không chất vấn.** Lý do của bạn là “chuyện vốn làm vậy.”
+- **Tư duy ngốc là tư duy một chiều.** Người ta cố nhét mọi thứ vào góc nhìn của mình và rất khó nhìn ra ngoài góc nhìn đó.
+- **Tư duy ngốc là tư duy giản lược.** Chuyên gia trong một lĩnh vực, như kinh doanh, cố quy mọi thứ về một vấn đề “chiến lược”, chẳng hạn.
+- **Tư duy ngốc là tư duy phe phái.** Bạn chỉ tin nhóm, đảng hay cộng đồng của mình, và coi tất cả những người còn lại là sai vì họ không theo phe bạn.
+- **Tư duy ngốc không bao giờ chất vấn.** Lý do của bạn chỉ là “từ xưa đến nay vẫn làm vậy.”
 
-Nhìn tổng thể, tư duy ngốc là việc *khép cái đầu lại, một khi đã chạm giới hạn những gì bạn biết.*
+Nói chung, tư duy ngốc là *đóng chặt tâm trí ngay khi chạm tới giới hạn hiểu biết của mình.*
 
-Tư duy ngốc là *ngừng* nghĩ quá sớm. Tới một điểm bạn phản ứng bằng những suy nghĩ đã được lập trình sẵn, và thất bại trong việc chạm bất kỳ insight mới nào.
+Tư duy ngốc là *ngừng* nghĩ quá sớm. Bạn đi tới một điểm rồi chỉ phản ứng bằng những suy nghĩ đã được lập trình sẵn. Bạn không bao giờ chạm tới được một góc nhìn mới nào.
 
-Với điều đó, ta bắt đầu đoán được một định nghĩa đáng dùng của tư duy thiên tài, có thể là:
+Từ đó, chúng ta có thể đoán ra một định nghĩa xứng đáng cho tư duy thiên tài:
 
-Khả năng giữ những ý đe dọa trong vùng khả năng, đi kèm ý định hiểu chứ không chỉ biết. Dấu ấn của tư duy thiên tài được minh họa bằng bề rộng, chiều sâu, và chiều cao bạn có thể nghĩ, mà không bị cắt khỏi việc đi xa hơn — thường vì bám một ý như tuyệt đối. Đó là khả năng đi xuyên toàn bộ mạng lưới ý tưởng phổ quát (thực tại, mọi kiến thức tiềm năng) rồi kéo chúng lại thành thứ mạch lạc hoặc hữu ích, nếu không phải thứ hoàn toàn mới.
+Đó là khả năng giữ những ý tưởng gây khó chịu trong vùng có thể xảy ra, với ý định hiểu chứ không chỉ biết. Dấu ấn của tư duy thiên tài nằm ở bề rộng, chiều sâu và chiều cao mà bạn có thể tư duy tới. Bạn không bị chặn lại giữa đường, thường là vì bạn đã coi một ý tưởng nào đó là chân lý tuyệt đối. Đó là khả năng đi khắp mạng lưới ý tưởng rộng lớn — thực tại, toàn bộ tri thức tiềm năng — rồi kết nối chúng thành một thứ mạch lạc, hữu ích, nếu không phải là một thứ hoàn toàn mới.
 
-Câu hỏi lúc này là, khác biệt giữa biết và hiểu là gì? Và làm sao phát triển bề rộng, chiều sâu, và chiều cao của tư duy? Nếu còn đi xa hơn thế nữa thì sao?
+Vậy câu hỏi là: biết khác hiểu ở chỗ nào? Làm sao để phát triển bề rộng, chiều sâu và chiều cao của tư duy? Và liệu có thể đi xa hơn nữa không?
 
-Biết là nằm ngang. Bạn học nhiều và nhớ sự kiện về một lĩnh vực cụ thể, tới khi thành thạo. Người biết nhiều là “chuyên gia,” nhưng thế giới hôm nay không cần thêm chuyên gia.
+Biết là phát triển theo chiều ngang. Bạn học thật nhiều, ghi nhớ thật nhiều sự kiện trong một lĩnh vực cụ thể, cho tới khi thành thạo. Người biết nhiều được gọi là “chuyên gia”, nhưng thế giới hôm nay không cần thêm chuyên gia nữa.
 
-Hiểu là theo chiều dọc. Đó là mức tinh vi của toàn bộ hệ điều hành nhận thức. Một người có thể hiểu nhiều trong khi biết rất ít, rồi dùng insight đó để hành động, dẫn tới kết quả đáng hơn.
+Hiểu là phát triển theo chiều dọc. Nó nói về mức độ tinh vi của toàn bộ hệ điều hành nhận thức của bạn. Một người có thể hiểu rất nhiều dù biết rất ít. Rồi người đó dùng sự hiểu đó để hành động và đạt được kết quả đáng giá hơn.
 
-Hiện tượng “thông minh mà ngốc” bắt nguồn từ việc tiến xa theo chiều ngang nhưng kẹt theo chiều dọc. Một doanh nhân có hết tiền trên đời nhưng thấy mình bất hạnh. Một người sáng tạo có tác phẩm đẹp mà không kiếm sống được. Một meathead không giữ nổi một mối quan hệ ổn. Họ biết nhiều trong lĩnh vực của mình, nhưng không nhìn ra ngoài bọt kiến thức, và bọt đó không cung cấp đủ diện tích bề mặt để xác định và giải những vấn đề dẫn tới khổ.
+Hiện tượng “thông minh mà ngốc” sinh ra từ đó: tiến rất xa theo chiều ngang nhưng kẹt cứng theo chiều dọc. Một doanh nhân có tất cả tiền trên đời nhưng vẫn bất hạnh. Một người sáng tạo có tác phẩm đẹp mà không kiếm sống nổi. Một gã cơ bắp không giữ nổi một mối quan hệ tử tế. Họ biết rất nhiều trong lĩnh vực của mình, nhưng không nhìn ra được ngoài bong bóng kiến thức đó. Và bong bóng đó quá nhỏ để họ nhận ra và giải quyết những vấn đề đang khiến họ khổ sở.
 
-Đó là lý do học cách nghĩ quan trọng đến vậy.
+Đó là lý do học cách tư duy quan trọng đến vậy.
 
-Vì cái đầu là cách bạn tương tác với thực tại.
+Vì tâm trí là cách bạn tương tác với thực tại.
 
-Bạn xử lý thông tin → hiểu nó (nghĩ) → đưa ra lựa chọn → nhận thông tin như phản hồi → đáp lại phản hồi đó và lặp vòng.
+Bạn tiếp nhận thông tin → xử lý nó (tư duy) → đưa ra lựa chọn → nhận thông tin phản hồi → phản ứng với phản hồi đó, rồi lặp lại vòng này.
 
-Vậy thì, tư duy quyết định kết cục đời bạn.
+Vậy nên, tư duy quyết định kết cục cuộc đời bạn.
 
-Mỗi khoảnh khắc bạn tham gia tư duy ngốc góp vào một hiệu ứng cộng dồn, đào bạn vào một vũng sâu tới mức thậm chí không tiếp cận được ý sẽ dẫn bạn ra.
+Mỗi khoảnh khắc bạn tư duy một cách ngốc nghếch đều góp thêm vào một hiệu ứng tích lũy. Nó đào bạn xuống một cái rãnh sâu đến mức bạn không còn tiếp cận được ý tưởng có thể kéo mình ra.
 
-## Độ cao, mức, và các dòng tư duy
+## Độ cao, cấp độ và các dòng tư duy
 
 > You can't solve a problem from the same level of consciousness that created it.
 >
-> (Bạn không thể giải một vấn đề từ cùng mức ý thức đã tạo ra nó.)
+> (Bạn không thể giải quyết một vấn đề từ chính cấp độ ý thức đã tạo ra nó.)
 >
 > – Albert Einstein
 
-Hãy xây từ dưới lên.
+Hãy đi từ dưới lên.
 
-**Lines** — các dòng tư duy — là những lĩnh vực bạn có thể biết nhiều.
+**Các dòng** tư duy là những lĩnh vực bạn có thể biết rất nhiều về chúng.
 
-Dòng đại diện phát triển theo chiều ngang (bề rộng).
+Các dòng thể hiện sự phát triển theo chiều ngang (bề rộng).
 
-Chúng có thể là bất cứ thứ gì. Marketing, vật lý thiên văn, chính trị, động lực xã hội, tôn giáo, v.v. Khi bạn cố học kiến thức chuyên lĩnh vực, bạn đang tăng bề rộng của dòng tư duy đó. Giống tăng kinh nghiệm trong một trò chơi điện tử.
+Chúng có thể là bất cứ thứ gì. Marketing, vật lý thiên văn, chính trị, quan hệ xã hội, tôn giáo, v.v. Khi bạn học kiến thức chuyên sâu của một lĩnh vực, bạn đang mở rộng bề rộng của dòng tư duy đó. Giống như tích lũy kinh nghiệm trong một trò chơi điện tử vậy.
 
-(Nhân tiện, nếu bạn từng học Ken Wilber, bạn sẽ thấy tôi đang nhắm tới điều gì, chỉ là áp vào tư duy).
+(Nhân tiện, nếu bạn từng tìm hiểu về Ken Wilber, bạn sẽ thấy tôi đang hướng tới điều gì ở đây, chỉ là áp dụng vào tư duy.)
 
 ![article image](../media/2016200242690195509_2016198452817149952.png)
 
-**Levels** — các mức tư duy — là cách bạn nghĩ về mỗi dòng.
+**Các cấp độ** tư duy là cách bạn tư duy về mỗi dòng.
 
-Mức đại diện phát triển theo chiều dọc (chiều sâu).
+Các cấp độ thể hiện sự phát triển theo chiều dọc (chiều sâu).
 
-Khi quan sát sự phát triển nhận thức tiến hóa thế nào ở tập thể và cá nhân theo thời gian, ta nhận ra 5 pattern cốt lõi:
+Khi quan sát cách nhận thức phát triển theo thời gian, ở cả tập thể lẫn cá nhân, chúng ta nhận thấy 5 mẫu hình cốt lõi:
 
-- **Instinctual (Mức 0)** — Bạn sinh ra, hành động vì nhu cầu sống sót thuần túy. Bạn phản ứng với kích thích, với rất ít nghĩ ở giữa.
-- **Conformist (Mức 1)** — Tư duy trắng-đen. Bạn theo luật và tuân quyền uy mà không chất vấn. *Bạn nhận góc nhìn của người khác.*
-- **Individualist (Mức 2)** — Tư duy phản biện hiện ra, và bạn xây mô hình của riêng mình. *Bạn xây góc nhìn của chính mình.*
-- **Synthesist (Mức 3)** — Bạn thấy mô hình của mình là một trong nhiều. Bạn giữ các mâu thuẫn, và dùng góc nhìn như công cụ chứ không phải luật hay một sự thật không được chất vấn.
-- **Generative (Mức 4)** — Bạn tạo những góc nhìn gốc chưa từng tồn tại, hoặc đi tới những ý không cần ảnh hưởng bên ngoài.
+- **Bản năng (Cấp độ 0)** – Bạn sinh ra và hành động vì nhu cầu sinh tồn thuần túy. Bạn phản ứng với kích thích mà gần như không suy nghĩ ở giữa.
+- **Tuân thủ (Cấp độ 1)** – Tư duy trắng đen. Bạn tuân theo luật lệ và phục tùng quyền uy mà không chất vấn. *Bạn tiếp nhận góc nhìn của người khác.*
+- **Cá nhân (Cấp độ 2)** – Tư duy phản biện xuất hiện và bạn xây dựng mô hình của riêng mình. *Bạn xây dựng góc nhìn của chính mình.*
+- **Tổng hợp (Cấp độ 3)** – Bạn thấy mô hình của mình chỉ là một trong nhiều mô hình. Bạn giữ được những mâu thuẫn trong đầu và dùng các góc nhìn như công cụ, thay vì coi chúng là luật bất di bất dịch hay chân lý không được chất vấn.
+- **Sáng tạo (Cấp độ 4)** – Bạn tạo ra những góc nhìn nguyên bản chưa từng tồn tại, hoặc đi tới những ý tưởng mà không cần ảnh hưởng từ bên ngoài.
 
-Mức 1 và 2 có thể xem là tư duy “tầng một,” quá giáo điều. Tôi đúng, bạn sai.
+Cấp độ 1 và 2 có thể coi là tư duy “tầng một”, quá giáo điều. Tôi đúng, bạn sai.
 
-Mức 3 và 4 có thể xem là tư duy “tầng hai,” từ chối giáo điều và tìm sự thật tối thượng nằm ở giữa.
+Cấp độ 3 và 4 có thể coi là tư duy “tầng hai”. Tư duy này bác bỏ giáo điều và tìm kiếm sự thật tối thượng nằm ở giữa.
 
-Trong lĩnh vực ý nghĩa, bạn thường bị nhồi vào một hệ niềm tin, rồi chất vấn hệ đó và đi tới kết luận riêng (thường là từ chối cái trước), rồi bắt đầu thấy sự thật trong mọi hệ niềm tin, và cuối cùng bạn có khả năng tạo một hệ mở rộng hơn.
+Trong lĩnh vực ý nghĩa, bạn thường bị nhồi vào một hệ niềm tin. Rồi bạn chất vấn hệ niềm tin đó và đi tới kết luận của riêng mình, thường là bác bỏ hệ cũ. Rồi bạn bắt đầu thấy sự thật trong mọi hệ niềm tin. Và cuối cùng, bạn có khả năng tạo ra một hệ niềm tin rộng mở hơn.
 
-Trong chính trị, phần lớn xung đột và bạo lực ta thấy là do dân số nói chung đang vận hành trong mức 1 và 2. Nhóm tôi đối nhóm bạn. Không bên nào nghĩ được ra ngoài bọt của mình.
+Trong chính trị, phần lớn xung đột và bạo lực chúng ta thấy đều do đa số dân chúng đang vận hành ở cấp độ 1 và 2. Phe tôi đấu với phe bạn. Không bên nào nghĩ được ra ngoài bong bóng của mình.
 
-Nhắc lại, và tôi muốn nói cực rõ vì đây là cái bẫy quá dễ rơi vào:
+Tôi nhắc lại, và muốn nói thật rõ, vì đây là cái bẫy rất dễ sập:
 
-Tư duy thiên tài là khả năng tiếp tục nghĩ.
+Tư duy thiên tài là khả năng tiếp tục tư duy.
 
-Ở mỗi mức tư duy, khả năng đi trong không gian cả ý đã biết lẫn chưa biết tiếp tục mở rộng. Khi sinh ra, bạn không *thật sự* nghĩ. Khi là conformist, bạn nghĩ tới một điểm có “cái” câu trả lời, rồi bắt đầu *bảo vệ* câu trả lời đó. Khi là individualist, bạn làm cùng việc, nhưng với câu trả lời *của bạn.* Khi chạm synthesist, bạn có thể nghĩ xa và rộng, nhưng khả năng *tạo dòng tư duy mới* chưa phát triển đầy đủ.
+Ở mỗi cấp độ tư duy, khả năng di chuyển trong không gian ý tưởng — cả đã biết lẫn chưa biết — của bạn tiếp tục mở rộng. Khi mới sinh ra, bạn không *thật sự* tư duy. Khi là người tuân thủ, bạn tư duy cho tới khi tìm được “cái” đáp án, rồi bắt đầu *bảo vệ* đáp án đó. Khi là người theo chủ nghĩa cá nhân, bạn cũng làm y như vậy, chỉ khác là với đáp án *của bạn*. Khi đạt tới cấp độ tổng hợp, bạn có thể nghĩ xa và rộng, nhưng khả năng *tạo ra dòng tư duy mới* vẫn chưa phát triển đầy đủ.
 
-Chạm khả năng nghĩ cao nhất, và do đó mở đường băng cho tiềm năng cao nhất trong đời này, rút lại còn thực hành đơn giản là *nhận ra khi cái đầu cảm giác bị đe dọa, thành thật với chính mình, và tối thiểu, giữ mình mở với những góc nhìn mới.*
+Muốn đạt tới khả năng tư duy cao nhất — và từ đó mở đường cho tiềm năng cao nhất trong đời này — bạn chỉ cần một thói quen đơn giản. Đó là *nhận ra khi tâm trí mình cảm thấy bị đe dọa, thành thật với chính mình, và tối thiểu là giữ tâm trí mở với những góc nhìn mới.*
 
-**Altitude** — độ cao tư duy — là trung bình của mọi mức.
+**Độ cao** của tư duy là mức trung bình của tất cả các cấp độ của bạn.
 
-Độ cao đại diện phát triển xuyên chiều (chiều cao).
+Độ cao thể hiện sự phát triển xuyên qua các chiều (chiều cao).
 
 ![article image](../media/2016200242690195509_2016198560522342400.png)
 
-Để hiểu điều này tốt nhất, và *gần như* hoàn thiện puzzle tư duy, hữu ích khi hình dung tư duy như một cây kỹ năng.
+Để hiểu rõ điều này, và *gần như* hoàn thiện bức tranh tư duy, hãy hình dung tư duy như một cây kỹ năng.
 
-Trong trò chơi điện tử, bạn có thể bỏ “điểm” vào một số phẩm chất, cho phép làm được nhiều hơn trong game. Bạn nhận những thử thách cao hơn, vui hơn, và chơi tiếp. Điều tương tự đúng với cái đầu.
+Trong trò chơi điện tử, bạn có thể cộng “điểm” vào một số thuộc tính để làm được nhiều việc hơn trong game. Bạn nhận những thử thách khó hơn, thấy vui hơn và chơi tiếp được. Tâm trí cũng vậy.
 
-Vấn đề là, các phẩm chất mức cao hơn chỉ được mở khi bạn đạt một yêu cầu cụ thể ở các phẩm chất mức thấp hơn. Bạn không thể vào “level 3” của khéo léo nếu chưa chạm “level 4” của sức mạnh, chẳng hạn.
+Vấn đề là, thuộc tính cấp cao chỉ mở khóa khi bạn đáp ứng được một yêu cầu nhất định ở các thuộc tính cấp thấp hơn. Chẳng hạn, bạn không thể mở “level 3” khéo léo nếu chưa đạt “level 4” sức mạnh.
 
-Ngoài đời, tưởng tượng bạn mở một business. Bạn học hết về marketing, sales, và sản phẩm. Bạn thông minh, kiểm chứng được. Bạn kiếm khá. Nhưng rồi bạn cố đi xa hơn, và đụng một rào chắn vô hình. Bạn không xác định được chuyện gì sai, rồi đổ cho thứ mình biết: “thị trường chỉ chưa đủ lớn,” hoặc một biến thể của câu đó. Cái đầu đã khép, và không còn lối tới.
+Ngoài đời thật, hãy tưởng tượng bạn mở một doanh nghiệp. Bạn học hết về marketing, bán hàng và sản phẩm. Bạn thông minh, điều đó kiểm chứng được. Bạn kiếm được kha khá tiền. Nhưng rồi bạn cố tiến xa hơn và đụng phải một bức tường vô hình. Bạn không xác định được vấn đề nằm ở đâu, nên đổ lỗi cho thứ mình biết: “thị trường chưa đủ lớn”, hoặc một biến thể nào đó của câu này. Tâm trí bạn đã đóng lại và không còn đường đi tiếp.
 
-Hơn nữa, business dĩ nhiên không phải tất cả đời. Nếu phần còn lại của đời đang sụp, bạn, với tư cách người làm business, sẽ cố nhét hình tròn vào lỗ vuông. Bạn có thể giảm vấn đề tạm thời, nhưng không bao giờ hiểu nguyên nhân gốc.
+Hơn nữa, việc kinh doanh dĩ nhiên không phải tất cả cuộc đời. Nếu phần còn lại của cuộc đời bạn đang sụp đổ, bạn — với tư cách người làm kinh doanh — sẽ cố nhét hình tròn vào lỗ vuông. Bạn có thể xoa dịu vấn đề tạm thời, nhưng không bao giờ hiểu được nguyên nhân gốc rễ.
 
-> Đây phần lớn là lý do các lĩnh vực chính trị, tôn giáo, và những thứ như dinh dưỡng lại thù địch và phân cực đến vậy. Đó là một đám người thông minh mà ngốc, gọi nhau là idiot, vì họ đã ngừng nghĩ và chỉ bảo vệ điều họ tin là cách đúng duy nhất.
+> Đây phần lớn là lý do các lĩnh vực như chính trị, tôn giáo và dinh dưỡng lại thù địch và phân cực đến vậy. Đó là một đám người thông minh mà ngốc đang gọi nhau là đồ ngốc, vì họ đã ngừng tư duy và chỉ bảo vệ điều họ tin là cách đúng duy nhất.
 
-Quay lại business, vấn đề là bạn không thấy vấn đề thật. Có thể bạn không biết cách dẫn một đội. Có thể là vấn đề quản lý thời gian. Thậm chí có thể là vấn đề tâm linh, nhưng bạn quá “business-minded” để dù chỉ chơi với khả năng đó. Tối thiểu, góc nhìn đó có thể sinh ra insight dẫn tới tiến bộ tiếp. Đó là lý do generalist và polymath thắng.
+Quay lại chuyện kinh doanh. Vấn đề là bạn không nhìn thấy vấn đề thật. Có thể bạn không biết cách dẫn dắt một đội nhóm. Có thể đó là vấn đề quản lý thời gian. Thậm chí có thể là vấn đề tâm linh, nhưng bạn quá nặng tư duy kinh doanh nên không buồn cân nhắc khả năng đó. Tối thiểu, góc nhìn đó có thể sinh ra một nhận thức mới giúp bạn tiến thêm. Đó là lý do những người đa năng và uyên bác ở nhiều lĩnh vực lại thắng.
 
-Nói cách khác, bạn không chạm Mức 3 của business vì chưa “bỏ điểm” vào các lĩnh vực khác cần thiết, những lĩnh vực sẽ mở mức đó.
+Nói cách khác, bạn không đạt được Cấp độ 3 trong kinh doanh vì chưa “cộng điểm” vào các lĩnh vực khác cần thiết để mở khóa cấp độ đó.
 
-## Làm sao mở khóa tư duy 4 chiều
+## Cách mở khóa tư duy 4 chiều
 
-Có một chiều thứ tư của tư duy.
+Tư duy còn có một chiều thứ tư.
 
-À, nó không thật sự là chiều thứ tư như thời gian, nhưng nó tăng khả năng nghĩ của bạn lên lũy thừa bốn.
+À, nó không hẳn là chiều thứ tư như thời gian. Nhưng nó nhân khả năng tư duy của bạn lên gấp bốn lần.
 
-Bạn thấy đấy, thực tại có 4 “chiều.”
+Bạn thấy đấy, thực tại có 4 “chiều”.
 
-Những chiều này là các góc nhìn. Bạn có thể đổi cách nhìn một niềm tin, ý, tình huống, hoặc vấn đề theo 4 cách lớn.
+Những chiều này là các góc nhìn. Bạn có thể thay đổi cách nhìn một niềm tin, một ý tưởng, một tình huống hay một vấn đề theo 4 cách chính.
 
 ![article image](../media/2016200242690195509_2016198706618630147.png)
 
-Có thế giới bên trong và thế giới bên ngoài, và có phân đoạn tập thể và cá nhân ở cả hai.
+Có thế giới bên trong và thế giới bên ngoài. Và mỗi thế giới đều có phần tập thể và phần cá nhân.
 
-**Thế giới bên trong** là tinh thần. Ý tôi là tâm lý và văn hóa. Tâm lý *cá nhân* bên trong chứa suy nghĩ, cảm xúc, niềm tin, và ý thức. Thế giới bên trong *tập thể*, hay văn hóa, chứa niềm tin nhóm, hệ giá trị, và hệ tư tưởng.
+**Thế giới bên trong** là thế giới tinh thần, tức là tâm lý và văn hóa. Tâm lý bên trong *cá nhân* của bạn chứa suy nghĩ, cảm xúc, niềm tin và ý thức. Thế giới bên trong *tập thể*, tức văn hóa, chứa niềm tin của nhóm, hệ giá trị và hệ tư tưởng.
 
-**Thế giới bên ngoài** là vật lý, nghe ít “woo-woo” hơn, nhưng bạn không thể phủ nhận rằng bạn có thể nghĩ về cái tinh thần, mà đó chính là chuyện ta đang nói. Thế giới bên ngoài *cá nhân* là vẻ bề ngoài nhìn thấy được, hành vi, và các trạng thái hoặc đo lường vật lý của não. Thế giới bên ngoài *tập thể* gồm hệ thống, cấu trúc, và thể chế xã hội.
+**Thế giới bên ngoài** là thế giới vật lý. Nghe có vẻ bớt mơ hồ hơn, nhưng bạn không thể phủ nhận rằng bạn có thể tư duy về thế giới tinh thần, và đó chính là điều chúng ta đang bàn ở đây. Thế giới bên ngoài *cá nhân* của bạn là vẻ bề ngoài có thể nhìn thấy, hành vi, cùng các trạng thái hay số đo vật lý của bộ não. Thế giới bên ngoài *tập thể* gồm các hệ thống, cấu trúc và thể chế xã hội.
 
-Để minh họa sức mạnh của việc hiểu điều này, hãy đi qua một sự tiến của tư duy.
+Để thấy sức mạnh của việc hiểu điều này, hãy đi qua một quá trình tư duy mẫu.
 
-- Tôi học nhiều về marketing và dùng kiến thức đó (dòng tư duy)
-- Tôi luyện, thất bại, và trải nghiệm đủ để hiểu không có “một framework đã được chứng minh duy nhất,” nhưng tôi có sự hiểu đủ để tự tạo các chiến dịch marketing vượt trội (các mức tư duy)
-- Tôi theo đuổi những sở thích như tâm lý, fitness, và phát triển bản thân, điều đó cho tôi khả năng nhận pattern sâu hơn, kéo tôi xa hơn khỏi các framework giáo điều (độ cao tư duy)
+- Tôi học rất nhiều về marketing và dùng kiến thức đó (dòng tư duy)
+- Tôi thực hành, thất bại và trải nghiệm đủ để hiểu rằng không có “một khung mẫu đã được chứng minh duy nhất”. Nhưng tôi hiểu đủ sâu để tự tạo ra những chiến dịch marketing hiệu quả hơn hẳn (các cấp độ tư duy)
+- Tôi theo đuổi những sở thích như tâm lý học, thể hình và phát triển bản thân. Điều đó cho tôi khả năng nhận diện mẫu hình sâu hơn và kéo tôi ra xa hơn khỏi các khung mẫu giáo điều (độ cao tư duy)
 
-Từ đó, chuyện bắt đầu thú vị, và có thể đi theo rất nhiều hướng khác nhau.
+Từ đó, mọi thứ bắt đầu thú vị. Và nó có thể đi theo rất nhiều hướng khác nhau.
 
-Một điều ta quên nói: tư duy thường được làm vì mục đích giải một vấn đề. Đó là việc con người làm. Đó là cách ta lớn. Đó là thứ ta thấy thỏa mãn. Và phút bạn ngừng lớn (và do đó ngừng nghĩ), vấn đề nhân lên, đời ngày càng hỗn loạn hơn.
+Có một điều chúng ta quên chưa nói: người ta tư duy thường là để giải quyết một vấn đề. Đó là việc con người làm. Đó là cách chúng ta trưởng thành. Đó là nơi chúng ta tìm thấy sự thỏa mãn. Và ngay khi bạn ngừng trưởng thành — tức là ngừng tư duy — vấn đề nhân lên và cuộc sống ngày càng hỗn loạn.
 
-Vậy, nếu ta xác định một vấn đề như “thế giới đang trở nên tha hóa và vô nghĩa,” ta có thể tiếp tục nghĩ theo hướng đó.
+Vậy nên, nếu chúng ta xác định một vấn đề như “thế giới đang trở nên tha hóa và vô nghĩa”, chúng ta có thể tiếp tục tư duy theo hướng đó.
 
-Xã hội kiểm soát sự chú ý và marketing ý của họ tới đám đông thế nào? (thế giới bên trong tập thể)
+Xã hội kiểm soát sự chú ý và tiếp thị ý tưởng của họ tới đám đông như thế nào? (thế giới bên trong tập thể)
 
-Hành vi của bạn có thể đổi thế nào, hơn mức đã đổi trong quá trình này, để có tác động tích cực lên xã hội? Các bước để chạm một điểm ảnh hưởng đủ để để lại dấu ấn sẽ là gì? (thế giới bên ngoài cá nhân)
+Hành vi của bạn có thể thay đổi như thế nào — ngoài những thay đổi đã có trong quá trình này — để tạo tác động tích cực lên xã hội? Bạn cần những bước nào để đạt tới mức ảnh hưởng đủ lớn để để lại dấu ấn? (thế giới bên ngoài cá nhân)
 
-Thị trường việc làm hiện tại trông thế nào? Một công việc có thật sự là con đường đạt điều đó không? Còn AI thì sao? Tôi có thể dùng công nghệ sẵn có để tạo tác động đó không? (thế giới bên ngoài tập thể)
+Thị trường việc làm hiện tại trông như thế nào? Một công việc có thật sự là con đường để đạt được điều đó không? Còn AI thì sao? Tôi có thể tận dụng công nghệ sẵn có để tạo ra tác động đó không? (thế giới bên ngoài tập thể)
 
-Tôi có đang nghĩ về chuyện này đúng cách không? Hay còn nữa? Tôi đang thiếu gì, và điều này khiến tôi cảm thấy thế nào? Có động lực? Được truyền cảm hứng? Căm ghét? (thế giới bên trong cá nhân)
+Tôi có đang nhìn vấn đề này đúng cách không? Hay còn điều gì nữa? Tôi đang bỏ sót điều gì, và điều này khiến tôi cảm thấy thế nào? Có động lực? Được truyền cảm hứng? Căm ghét? (thế giới bên trong cá nhân)
 
-Ta có thể đi mãi, nhưng tôi nghĩ bạn hiểu ý rồi.
+Chúng ta có thể đi tiếp mãi, nhưng tôi nghĩ bạn đã hiểu ý.
 
-Tư duy thiên tài là khả năng hướng sự chú ý theo một hướng hữu ích. Bạn dần khuyến khích cái đầu zoom ra xa hơn nữa, và từ đó bạn có một điểm nhìn tỉnh táo hơn để zoom vào vấn đề gốc bạn muốn giải.
+Tư duy thiên tài là khả năng hướng sự chú ý theo một hướng hữu ích. Bạn dần tập cho tâm trí phóng tầm nhìn ra xa hơn, xa hơn nữa. Từ điểm nhìn rộng mở đó, bạn quay lại thu hẹp vào đúng vấn đề ban đầu mình muốn giải quyết.
 
-## Làm sao chạm chiều thứ năm
+## Cách khai mở chiều thứ năm
 
-> It is no measure of health to be well-adjusted to a profoundly sick society.
+> It is no measure of health to be well‑adjusted to a profoundly sick society.
 >
-> (Thích nghi tốt với một xã hội bệnh sâu không phải thước đo của sức khỏe.)
+> (Thích nghi tốt với một xã hội bệnh hoạn sâu sắc không phải là thước đo của sức khỏe.)
 >
 > – Krishnamurti
 
 Đúng, tôi biết, đây không thật sự là chiều thứ năm.
 
-Nó là chiều thứ tư (thời gian), nhưng tôi đang cố luyện tư duy của mình bằng cách bịa ra, và khi bạn áp thời gian lên cả bốn chiều thực tại ta vừa nói, khả năng nghĩ của bạn tiếp tục phóng lên.
+Nó là chiều thứ tư (thời gian). Nhưng tôi đang cố rèn tư duy của mình bằng cách tự sáng tạo ra khái niệm. Và khi bạn áp thời gian lên cả bốn chiều thực tại chúng ta vừa nói, khả năng tư duy của bạn tiếp tục tăng vọt.
 
-Trong mọi ví dụ trước, ta chưa từng chạm sức mạnh của lịch sử. Và nếu bạn hiểu lịch sử, cụ thể là các pattern tiến hóa chứ không phải nhớ sự kiện, bạn có thể *nhắm* tư duy theo hướng chính xác hơn.
+Trong mọi ví dụ trước, chúng ta chưa hề khai thác sức mạnh của lịch sử. Nếu bạn hiểu lịch sử — cụ thể là các mẫu hình tiến hóa, thay vì chỉ ghi nhớ sự kiện — bạn có thể *định hướng* tư duy của mình chính xác hơn nhiều.
 
-Điều này minh họa khác biệt giữa biết và hiểu. Bạn có thể biết rất nhiều sự kiện về những khoảnh khắc cụ thể trong lịch sử, và đó là điều tốt, nhưng nếu không zoom ra để thấy bản chất khoảnh khắc đó đại diện điều gì, bạn có thể thất bại trong việc phát hiện pattern đó xuyên các lĩnh vực khác nhau.
+Điều này cho thấy rõ sự khác biệt giữa biết và hiểu. Bạn có thể biết rất nhiều sự kiện về những khoảnh khắc cụ thể trong lịch sử, và đó là điều tốt. Nhưng nếu bạn không phóng tầm nhìn ra để thấy bản chất mà khoảnh khắc đó đại diện, bạn có thể không nhận ra mẫu hình đó khi nó xuất hiện trong các lĩnh vực khác.
 
-Có 5 điều bạn cần biết để bắt đầu nghĩ hiệu quả về lịch sử. Chúng không đầy đủ, và còn nhiều hơn thế, nhưng đây là điểm bắt đầu đủ tốt.
+Có 5 điều bạn cần biết để bắt đầu tư duy hiệu quả về lịch sử. Danh sách này chưa đầy đủ, và còn nhiều điều hơn thế. Nhưng đây là điểm khởi đầu đủ tốt.
 
-**1) Pattern chủ là Transcend and Include — vượt lên và bao gồm**
+**1) Mẫu hình chủ đạo là Vượt lên và Bao gồm**
 
-Một materialist sẽ nói thực tại được cấu thành từ nguyên tử, và họ đúng.
+Một người theo chủ nghĩa duy vật sẽ nói thực tại được tạo thành từ nguyên tử, và họ đúng.
 
-Một mentalist sẽ nói thực tại được cấu thành từ qualia, và họ đúng.
+Một người theo chủ nghĩa duy tâm sẽ nói thực tại được tạo thành từ qualia (các tính chất cảm nhận chủ quan), và họ cũng đúng.
 
-Nhưng nếu ta zoom ra vì mục đích *hiểu*, pattern rõ ràng là thực tại được cấu thành từ các phần-toàn thể (những toàn thể cũng là phần của một toàn thể lớn hơn).
+Nhưng nếu chúng ta phóng tầm nhìn ra để *hiểu*, mẫu hình hiện ra rất rõ: thực tại được tạo thành từ những phần-toàn thể — những toàn thể đồng thời là một phần của một toàn thể lớn hơn.
 
 Vật chất → Sự sống → Tâm trí
 
-Từ → Câu → Đoạn
+Từ → Câu → Đoạn văn
 
 Máy móc → Máy tính → Trí tuệ nhân tạo
 
 Con người → Nhà → Thành phố → Bang → Quốc gia → Lục địa → Hành tinh → Hệ mặt trời → Thiên hà
 
-Mỗi cái là một toàn thể vượt lên và bao gồm cái trước. Nghĩa là, nếu bạn bỏ thứ cho phép một thứ khác tồn tại, cả chuỗi tự hủy (đó là lý do những người môi trường lo về biến đổi khí hậu đến vậy. Nếu sinh quyển sụp, con người sụp theo).
+Mỗi thứ là một toàn thể vượt lên và bao gồm thứ trước nó. Nghĩa là, nếu bạn loại bỏ thứ cho phép một thứ khác tồn tại, toàn bộ chuỗi sẽ tự sụp đổ. Đó là lý do các nhà môi trường lo lắng về biến đổi khí hậu đến vậy. Nếu sinh quyển sụp đổ, con người cũng sụp theo.
 
-Điều này sẽ rõ hơn với ví dụ.
+Điều này sẽ rõ hơn qua các ví dụ.
 
-**2) Cá nhân tiến hóa về thể chất thế nào**
+**2) Cá nhân tiến hóa về mặt thể chất như thế nào**
 
-Cái này đơn giản, vì phần lớn người ta thấy, chạm, ngửi được, v.v.
+Điều này đơn giản, vì hầu hết mọi người có thể nhìn, sờ, ngửi được, v.v.
 
 Nguyên tử → Tế bào → Phân tử → Cơ quan → Cơ thể
 
-Bạn có thể nghĩ về thế giới vật lý theo cách từng thứ riêng lẻ phát triển, không chỉ con người.
+Bạn có thể tư duy về thế giới vật lý qua cách từng thứ riêng lẻ phát triển, không chỉ con người.
 
-**3) Cá nhân tiến hóa về tinh thần thế nào**
+**3) Cá nhân tiến hóa về mặt tinh thần như thế nào**
 
-Con người phát triển qua một vòng quan tâm ngày càng mở.
+Con người phát triển qua một vòng quan tâm ngày càng mở rộng.
 
-Trước hết, ta quan tâm bản thân và sự sống sót (egocentric — vị kỷ).
+Đầu tiên, chúng ta quan tâm tới bản thân và sự sinh tồn của mình (lấy mình làm trung tâm).
 
-Rồi ta quan tâm tribe, nhóm, hoặc văn hóa (ethnocentric — vị tộc).
+Rồi chúng ta quan tâm tới cộng đồng, nhóm hay văn hóa của mình (lấy dân tộc/nhóm của mình làm trung tâm).
 
-Tiếp theo, ta quan tâm mọi nhóm, bất kể khác biệt (worldcentric — vị thế giới), nhưng vì pattern chủ là *vượt lên và bao gồm,* ta vẫn quan tâm bản thân và tribe, và điều đó phải được tính trong tư duy. Ta không hy sinh bản thân hay giá trị chỉ vì việc quan tâm người khác nghe đức hạnh. Đây thường là chỗ các nhóm tranh cãi, vì một số dùng “quan tâm sự bình đẳng của mọi người” như cao điểm đạo đức, thứ thường có thể tự hủy, điều ngược với việc quan tâm mọi người.
+Tiếp theo, chúng ta quan tâm tới mọi nhóm, bất kể khác biệt (lấy thế giới làm trung tâm). Nhưng vì mẫu hình chủ đạo là *vượt lên và bao gồm*, chúng ta vẫn quan tâm tới bản thân và cộng đồng của mình. Và điều đó phải được tính vào khi tư duy. Chúng ta không hy sinh bản thân hay giá trị của mình chỉ vì quan tâm tới người khác nghe có vẻ đạo đức. Đây thường là nơi các nhóm cãi nhau, vì một số người dùng “quan tâm tới sự bình đẳng của mọi người” làm thế thượng phong đạo đức. Cách làm đó thường tự hủy hoại chính mình, và như vậy lại phản tác dụng với việc quan tâm tới mọi người.
 
-Ở các mức phát triển nhất, ta quan tâm thực tại như toàn thể tối thượng. Việc này rõ ràng đòi một người phải nghĩ xuyên lượng phức tạp khổng lồ mới rút ra được thứ gì thực tế.
+Ở các cấp độ phát triển cao nhất, chúng ta quan tâm tới thực tại như một toàn thể tối thượng. Rõ ràng, điều này đòi hỏi bạn phải tư duy xuyên qua một lượng phức tạp khổng lồ mới rút ra được điều gì thực tế.
 
-**4) Xã hội tiến hóa về thể chất thế nào**
+**4) Xã hội tiến hóa về mặt thể chất như thế nào**
 
 Cấu trúc xã hội đi theo công nghệ.
 
-Ta đi từ tribe tới làng với phát minh cái cuốc, cho phép nông nghiệp quy mô nhỏ.
+Chúng ta đi từ các cộng đồng nhỏ tới làng xã nhờ phát minh ra cái cuốc, thứ cho phép canh tác quy mô nhỏ.
 
-Ta đi từ làng tới đế chế với phát minh lưỡi cày kéo bằng ngựa (vì dư thực phẩm cho phép người ta bớt tập trung vào trồng trọt, hơn là khám phá, phát hiện và chinh phục).
+Chúng ta đi từ làng xã tới đế chế nhờ phát minh ra cày kéo bằng ngựa. Vì lượng thực phẩm dư thừa cho phép người ta bớt tập trung vào canh tác và dành sức cho khám phá, phát hiện và chinh phục.
 
-Ta đi từ đế chế tới quốc gia-dân tộc với phát minh nông nghiệp máy móc.
+Chúng ta đi từ đế chế tới quốc gia-dân tộc nhờ phát minh ra nông nghiệp cơ giới.
 
-Giờ, với máy tính trong túi và AI ngay trước cửa, tôi để bạn nghĩ chuyện có thể đi đâu.
+Giờ đây, với máy tính trong túi và AI ngay trước cửa, tôi để bạn tự nghĩ xem mọi thứ có thể đi tới đâu.
 
-**5) Xã hội tiến hóa về tinh thần thế nào**
+**5) Xã hội tiến hóa về mặt tinh thần như thế nào**
 
-Vì cá nhân cấu thành tập thể, xã hội tiến hóa theo một pattern tương tự: egocentric, ethnocentric, và worldcentric.
+Vì cá nhân cấu thành tập thể, xã hội tiến hóa theo một mẫu hình tương tự: lấy mình làm trung tâm, lấy nhóm của mình làm trung tâm, rồi lấy thế giới làm trung tâm.
 
 Tập thể cũng có bản sắc.
 
-Tribe chỉ có thể quan tâm bản thân và sự sống sót của nó. Rồi nó có thể mở thành một đế chế hoặc quốc gia lớn hơn, chứa nhiều nhóm con bên trong.
+Một cộng đồng nhỏ chỉ có thể quan tâm tới chính nó và sự sinh tồn của nó. Rồi nó có thể mở rộng thành một đế chế hay quốc gia lớn hơn, chứa nhiều nhóm nhỏ bên trong.
 
-Trong trường hợp này, ta gọi các thế giới quan này là tiền-lý tính, lý tính, và hậu-lý tính. Trước hết ta tuân quyền uy, rồi tìm tiến bộ qua khoa học (thời Khai sáng), rồi bắt đầu nhận ra điểm mù của cả hai, đồng thời tích hợp những phần tốt.
+Trong trường hợp này, chúng ta gọi các thế giới quan này là tiền duy lý, duy lý và hậu duy lý. Đầu tiên chúng ta tuân theo quyền uy. Rồi chúng ta tìm kiếm tiến bộ qua khoa học (thời Khai sáng). Rồi chúng ta bắt đầu nhận ra điểm mù của cả hai, đồng thời tích hợp những phần tốt của chúng.
 
-Nhưng bạn sẽ thật sự dùng kiến thức này để “nghĩ” thế nào?
+Nhưng bạn sẽ thật sự dùng kiến thức này để “tư duy” như thế nào?
 
 Đây là vài cách trong *rất nhiều* cách:
 
-1. Xác định cá nhân đang ở đâu khi bạn gặp một ý, một phong trào, hoặc một xung đột. Bạn muốn ai làm chính trị gia khi bước vào thời AI?
-2. Khi tranh luận (chính trị, business, cá nhân), hãy nhận ra mức người ta đang vận hành. Cá nhân ở mức phát triển cao hơn thường cần gặp người ta ở chỗ họ đang đứng.
-3. Nhìn công nghệ của xã hội và tổ chức. Một business vẫn vận hành theo phương pháp thời công nghiệp (và quá giáo điều để thích nghi) có lẽ sẽ thất bại.
+1. Xác định vị trí của mỗi cá nhân khi bạn gặp một ý tưởng, một phong trào hay một xung đột. Bạn muốn mẫu chính trị gia nào khi bước vào thời đại AI?
+2. Khi tranh luận (chính trị, kinh doanh, cá nhân), hãy nhận ra người ta đang vận hành ở cấp độ nào. Những cá nhân ở cấp độ phát triển cao hơn thường cần gặp người khác ở đúng vị trí của họ.
+3. Nhìn vào công nghệ của các xã hội và tổ chức. Một doanh nghiệp vẫn vận hành theo phương pháp thời công nghiệp — và quá giáo điều để thích nghi — thì có lẽ sẽ thất bại.
 
-Ứng dụng hữu ích nhất là định vị trọng tâm hấp dẫn của chính bạn. Tôi khuyến khích bạn đọc lại lá thư này vào lúc khác, trong lúc nghĩ về sự phát triển của chính mình.
+Ứng dụng hữu ích nhất là xác định trọng tâm của chính bạn đang ở đâu. Tôi khuyến khích bạn đọc lại lá thư này vào một dịp khác, trong lúc suy ngẫm về sự phát triển của chính mình.
 
-## Ta đã bỏ sót một điều quan trọng
+## Chúng ta đã bỏ sót một điều quan trọng
 
-Tư duy ngốc là khi bạn ngừng nghĩ.
+Tư duy ngốc là khi bạn ngừng tư duy.
 
-Ta biết điều đó.
+Chúng ta biết điều đó.
 
-Nhưng điều gì khiến một người ngừng nghĩ? Điều gì khiến họ chuyển từ mở sang phòng vệ, khép mình khỏi việc học và lớn thêm?
+Nhưng điều gì khiến một người ngừng tư duy? Điều gì khiến họ chuyển từ cởi mở sang phòng vệ, khép mình lại trước việc học hỏi và trưởng thành thêm?
 
 Câu trả lời là bản sắc.
 
-Cụ thể, bám chặt vào ý, niềm tin, hoặc cấu trúc, rồi biến chúng thành một phần của việc bạn là ai.
+Cụ thể là bám chặt vào các ý tưởng, niềm tin hay cấu trúc nào đó và biến chúng thành một phần con người bạn.
 
-Vì nếu bạn là một đảng viên Republican hoặc Democrat chết vì đảng, bạn sẽ không bao giờ nghĩ ra ngoài bọt đó. Do đó, bạn sẽ không bao giờ tìm được sự thật của tình huống. Điều đó không có nghĩa bạn không thể nhận một số giá trị từ mỗi bên, nó chỉ nghĩa là bạn không cần cảm giác bị đe dọa khi người khác không đồng ý với bạn.
+Vì nếu bạn là một đảng viên Cộng hòa hay Dân chủ trung thành đến chết, bạn sẽ không bao giờ tư duy ra ngoài bong bóng đó được. Do đó, bạn sẽ không bao giờ tìm được sự thật của tình huống. Điều đó không có nghĩa là bạn không thể tiếp nhận một số giá trị từ mỗi bên. Nó chỉ có nghĩa là bạn không cần cảm thấy bị đe dọa khi người khác không đồng ý với bạn.
 
-Điều tương tự áp vào việc đồng nhất với một tôn giáo, nhóm, nghề, hoặc bất kỳ thứ gì ta đã bàn trước đó.
+Điều tương tự cũng áp dụng khi bạn đồng nhất mình với một tôn giáo, một nhóm, một nghề nghiệp, hay bất cứ thứ gì chúng ta đã bàn trước đó.
 
-Bạn cũng phải xét cách mình đi tới những niềm tin đó.
+Bạn cũng phải xem xét mình đã đi tới những niềm tin đó bằng cách nào.
 
-Phần lớn người, trong thế giới hôm nay, chưa từng tự nghĩ dù chỉ một ngày trong đời.
+Phần lớn mọi người trong thế giới hôm nay chưa từng tự tư duy lấy một ngày trong đời.
 
-Họ được sinh ra ở một phần cụ thể của thế giới.
+Họ sinh ra ở một vùng cụ thể của thế giới.
 
-Phần thế giới đó đang ở một mức phát triển cụ thể.
+Vùng thế giới đó đang ở một cấp độ phát triển cụ thể.
 
-Họ được bảo phải tin gì bởi bố mẹ, những người có lẽ chưa từng chất vấn niềm tin của chính mình.
+Họ được dạy phải tin điều gì bởi cha mẹ — những người có lẽ chưa từng chất vấn niềm tin của chính mình.
 
-Những niềm tin đó định hình bạn có thể nghĩ xa tới đâu, mà có lẽ không xa lắm.
+Những niềm tin đó định hình việc bạn có thể tư duy xa tới đâu, mà có lẽ là không xa lắm.
 
-Và nhớ, cái đầu là cách bạn tương tác với thực tại.
+Và hãy nhớ, tâm trí là cách bạn tương tác với thực tại.
 
-Bạn xử lý thông tin → hiểu nó (nghĩ) → đưa ra lựa chọn → nhận thông tin như phản hồi → đáp lại phản hồi đó và lặp vòng.
+Bạn tiếp nhận thông tin → xử lý nó (tư duy) → đưa ra lựa chọn → nhận thông tin phản hồi → phản ứng với phản hồi đó, rồi lặp lại vòng này.
 
-Không gian bạn có thể nghĩ quyết định kết cục đời bạn.
+Không gian bạn có thể tư duy trong đó quyết định kết cục cuộc đời bạn.
 
-Nếu bạn chỉ nghĩ trong những giới hạn được đặt bởi bố mẹ, thầy cô, chủ, và bạn bè trên mạng xã hội, kết cục đời có thể không đẹp lắm. Chỉ cần quan sát người bình thường kết thúc ở đâu, không khó để thấy.
+Nếu bạn chỉ tư duy trong những giới hạn do cha mẹ, thầy cô, người sử dụng lao động và bạn bè trên mạng xã hội đặt ra, kết cục cuộc đời bạn có thể không đẹp lắm. Chỉ cần quan sát người bình thường kết thúc ở đâu là thấy, không khó.
 
-Vậy, lần tới khi cảm giác bị đe dọa, đừng sụp vào chính mình.
+Vậy nên, lần tới khi bạn cảm thấy bị đe dọa, đừng co rúm lại vào trong.
 
-Ngồi với nó. Chất vấn nó. Nhận ra cái đầu muốn cảm giác an toàn, vì nó được nối dây như vậy.
+Hãy ngồi lại với cảm giác đó. Chất vấn nó. Nhận ra rằng tâm trí bạn muốn cảm thấy an toàn, vì nó được lập trình như vậy.
 
-Não ta vẫn được nối dây như tổ tiên săn bắt-hái lượm, nhưng ta không còn sống trong thế giới đó nữa, và thế giới sẽ chỉ đổi nhanh hơn.
+Bộ não của chúng ta vẫn được lập trình như tổ tiên săn bắt, hái lượm. Nhưng chúng ta không còn sống trong thế giới đó nữa, và thế giới sẽ chỉ thay đổi nhanh hơn.
 
-Những người luyện tư duy sẽ thắng.
+Những người chịu rèn luyện tư duy sẽ thắng.
 
 – Dan

@@ -1,6 +1,6 @@
 ---
 title: "Full guide: how to unlock extreme focus on command"
-title_vi: "Hướng dẫn đầy đủ: cách bật sự tập trung cực hạn khi cần"
+title_vi: "Hướng dẫn đầy đủ: cách tập trung cực độ bất cứ khi nào bạn muốn"
 english: "../articles/2026-01-18_full-guide-how-to-unlock-extreme-focus-on-command.md"
 id: "2012956603297964167"
 article_id: "2012947890956869632"
@@ -18,149 +18,149 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Hướng dẫn đầy đủ: cách bật sự tập trung cực hạn khi cần
+# Hướng dẫn đầy đủ: cách tập trung cực độ bất cứ khi nào bạn muốn
 
 ![Cover](../media/2012956603297964167_cover.jpg)
 
 [Đọc bản tiếng Anh](../articles/2026-01-18_full-guide-how-to-unlock-extreme-focus-on-command.md)
 
-Bạn chưa trải nghiệm gần bất cứ thứ gì gần mức mình làm được.
+Bạn chưa từng trải nghiệm bất cứ điều gì gần với khả năng thật sự của mình.
 
-Và nếu học cách mở khóa sức mạnh đó, bạn có thể làm những điều phần lớn người ta coi là bất khả.
+Và nếu bạn học được cách mở khóa sức mạnh đó, bạn có thể làm những điều hầu hết mọi người coi là không thể.
 
-Đáng tiếc, phần lớn người ta hiểu thành công hoàn toàn ngược.
+Đáng tiếc, hầu hết mọi người đều hiểu về thành công hoàn toàn ngược.
 
-Họ nghĩ mình cần cày 12 giờ một ngày như entrepreneur yêu thích, mới thấy bất kỳ dạng kết quả nào.
+Họ nghĩ mình cần cày 12 giờ một ngày như doanh nhân yêu thích của họ mới thấy được bất kỳ kết quả nào.
 
-Thực tế là, bạn có trách nhiệm. Tôi hiểu. Một số bạn không thể kỳ diệu moi lại thời gian. Bạn có thể có việc, con, vợ/chồng. Những thứ đó quan trọng. Nghĩa là, bạn có lẽ có **một giờ** mỗi ngày để bỏ vào một tương lai tốt hơn.
+Thực tế là bạn có những trách nhiệm của riêng mình. Tôi hiểu. Một số bạn không thể bỗng dưng lấy lại thời gian một cách thần kỳ. Bạn có thể có công việc, con cái, vợ/chồng. Những thứ đó đều quan trọng. Nghĩa là bạn có lẽ chỉ có **một giờ** mỗi ngày để dành cho một tương lai tốt hơn.
 
-Và đó là điều tốt, vì *bạn có thể đổi đời rất mạnh trong 365 giờ.*
+Và đó là điều tốt. Vì *bạn có thể thay đổi cuộc đời mình một cách ngoạn mục trong 365 giờ.*
 
-Một giờ một ngày.
+Một giờ mỗi ngày.
 
-Một dự án đáng kể.
+Một dự án ý nghĩa.
 
-Một tầm nhìn cho tương lai.
+Một tầm nhìn cho tương lai của bạn.
 
-Nếu có thể dành 8 giờ xây giấc mơ của người khác, bạn có thể dành 1 giờ xây giấc mơ của chính mình.
+Nếu bạn có thể dành 8 giờ để xây giấc mơ của người khác, bạn có thể dành 1 giờ để xây giấc mơ của chính mình.
 
-Và nếu còn thời gian thừa, càng tốt, nhưng đừng nghĩ mình “cần thêm thời gian.” Bạn cần một sự rõ ràng sâu, cho phép tận dụng tối đa thời gian hiện có. Và bạn cần *cảm giác nỗ lực của mình đang tạo khác biệt trong đời.*
+Và nếu bạn có thêm thời gian rảnh, càng tốt. Nhưng đừng nghĩ rằng bạn "cần thêm thời gian". Bạn cần một sự rõ ràng sâu sắc, thứ cho phép bạn tận dụng tối đa thời gian bạn đang có. Và bạn cần *cảm thấy nỗ lực của mình đang tạo ra khác biệt trong cuộc đời mình.*
 
-Một pattern tôi nhận ra ở những người sáng tạo và CEO thành công — những người không hy sinh đời cho thành công — là họ làm việc thể chất rất ít, vậy mà người ta thấy họ là người chăm. Về tinh thần, họ luôn nghĩ, tính, và mưu. Họ làm việc trong đầu. Và khi đã rõ về ý, họ thực thi với tốc độ người khác không cạnh tranh nổi.
+Một khuôn mẫu tôi nhận thấy ở những người sáng tạo và CEO thành công — những người không hy sinh cuộc đời mình cho thành công — là họ làm việc tay chân rất ít, vậy mà người ta vẫn coi họ là người chăm chỉ. Về mặt tinh thần, họ luôn suy nghĩ, tính toán và mưu tính. Họ làm việc trong tâm trí. Và một khi đã rõ ràng về ý tưởng của mình, họ thực thi với tốc độ mà người khác không thể cạnh tranh nổi.
 
-Năng suất giống fitness, và bạn sẽ không tập 8 giờ một ngày không ăn không ngủ rồi kỳ vọng tiến bộ. Điều tương tự áp vào cái đầu.
+Năng suất giống như thể chất. Bạn sẽ không tập luyện 8 giờ một ngày, không ăn không ngủ, rồi kỳ vọng mình tiến bộ. Điều tương tự cũng đúng với tâm trí.
 
-Với điều đó, có 3 kiểu việc:
+Cùng với đó, có 3 loại công việc:
 
-1. **Building** — Xây. Những đợt deep work *dữ dội* để đưa một dự án vào đời, như một sản phẩm, dịch vụ, hoặc brand.
-2. **Maintenance** — Bảo trì. Công việc *đều đặn* và thường lặp lại, bạn đã hệ thống hóa để giữ thứ đã xây còn sống, như marketing hoặc chăm khách.
-3. **Recovery** — Phục hồi. Công việc *tiềm thức* gần như mọi người bỏ qua. Sự nghỉ, sự thư giãn, và sự thiếu stress tập trung hẹp, cho phép những ý đột phá hình thành tương lai của công việc.
+1. **Xây dựng** – Những đợt deep work *dữ dội* để đưa một dự án vào đời, như một sản phẩm, dịch vụ hay thương hiệu.
+2. **Duy trì** – Công việc *đều đặn* và thường lặp lại mà bạn đã hệ thống hóa để giữ cho thứ mình đã xây tiếp tục sống, như marketing hay chăm sóc khách hàng.
+3. **Phục hồi** – Công việc *tiềm thức* mà gần như mọi người đều bỏ qua. Sự nghỉ ngơi, thư giãn, và việc không bị căng thẳng tập trung hẹp đè nặng — thứ cho phép những ý tưởng đột phá hình thành nên tương lai công việc của bạn.
 
-Mục tiêu của bạn, lúc này, là *xây* một giờ mỗi ngày, cho tới khi có thể theo đuổi thứ mình muốn toàn thời gian. *Rồi* bạn mới bắt đầu nghĩ tới việc chuyển sang công việc bảo trì.
+Vậy mục tiêu của bạn là *xây dựng* trong một giờ mỗi ngày, cho tới khi bạn có thể theo đuổi điều mình muốn toàn thời gian. *Sau đó* bạn mới bắt đầu nghĩ tới việc chuyển sang công việc duy trì.
 
-Nhưng bạn xây gì?
+Nhưng bạn xây dựng cái gì?
 
-Làm sao xuyên qua sự xao nhãng và giọng bên trong dường như là kẻ thù?
+Làm sao để xuyên qua những xao nhãng và giọng nói nội tâm dường như là kẻ thù của bạn?
 
-Bạn tìm nguồn động lực không bao giờ cạn để có mặt mỗi ngày ở đâu?
+Bạn tìm ở đâu một nguồn động lực không bao giờ cạn để xuất hiện mỗi ngày?
 
-Câu trả lời cho những câu hỏi đó quyết định phần lớn đời bạn.
+Câu trả lời cho những câu hỏi đó quyết định phần lớn cuộc đời bạn.
 
-Tôi có 6 ý muốn chia sẻ về năng suất sâu. Không chỉ “ngồi xuống và làm việc,” vì chuyện đó đã được chạy đủ, và rõ ràng chưa sửa vấn đề của mọi người. Bạn cần sự hiểu. Ta cần mổ tâm lý của sự tập trung, sự xao nhãng vận hành thế nào, và cuối cùng một protocol bạn có thể dùng để làm một giờ mỗi ngày đáng giá.
+Tôi có 6 ý tưởng muốn chia sẻ về năng suất sâu. Không chỉ là "ngồi xuống và làm việc đi", vì chuyện đó đã được nói quá nhiều rồi và rõ ràng nó chưa giải quyết được vấn đề của mọi người. Bạn cần sự thấu hiểu. Chúng ta cần mổ xẻ tâm lý của sự tập trung, cách xao nhãng vận hành, và cuối cùng là một quy trình bạn có thể dùng để khiến một giờ mỗi ngày của mình trở nên đáng giá.
 
-Bài này sẽ toàn diện. Một masterclass tập trung đầy đủ, để bạn lấy kiến thức tương đương 10 cuốn sách từ một article.
+Bài này sẽ toàn diện. Một khóa học đầy đủ về sự tập trung, để bạn nhận được kiến thức bằng 10 cuốn sách chỉ từ một bài viết.
 
-Hy vọng của tôi là tôi để bạn không còn lựa chọn nào ngoài việc cảm giác rõ về thứ muốn từ đời, và cách có được nó.
+Hy vọng của tôi là tôi sẽ khiến bạn không còn lựa chọn nào khác ngoài việc cảm thấy rõ ràng về điều bạn muốn từ cuộc đời và cách đạt được nó.
 
-Vì vậy, bài này sẽ dài. Tất cả tôi xin là bạn dành trọn sự chú ý. Nếu không có thời gian, hãy bookmark rồi quay lại.
+Vì vậy, bài này sẽ dài. Tôi chỉ xin bạn dành trọn sự chú ý cho nó. Nếu bạn không có thời gian, hãy lưu lại và quay lại sau.
 
 Bắt đầu nào.
 
-## I – Vì sao ngồi xuống và làm việc khó đến vậy
+## I – Vì sao ngồi xuống và làm việc lại khó đến vậy
 
 > The optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy—or attention—is invested in realistic goals, and when skills match the opportunities for action. The pursuit of a goal brings order in awareness because a person must concentrate attention on the task at hand and momentarily forget everything else.
 >
-> (Trạng thái tối ưu của trải nghiệm bên trong là trạng thái có trật tự trong ý thức. Điều này xảy ra khi năng lượng tâm lý — hay sự chú ý — được đầu tư vào các mục tiêu thực tế, và khi kỹ năng khớp với các cơ hội hành động. Việc theo đuổi một mục tiêu đưa trật tự vào nhận thức, vì một người phải tập trung sự chú ý vào task trước mắt, rồi tạm quên mọi thứ khác.)
+> (Trạng thái tối ưu của trải nghiệm nội tâm là trạng thái ý thức có trật tự. Điều này xảy ra khi năng lượng tâm lý — hay sự chú ý — được đầu tư vào những mục tiêu thực tế, và khi kỹ năng khớp với cơ hội hành động. Việc theo đuổi một mục tiêu mang lại trật tự cho nhận thức, vì con người phải tập trung sự chú ý vào nhiệm vụ trước mắt và tạm thời quên đi mọi thứ khác.)
 >
 > – Mihaly Csikszentmihalyi
 
-Cái đầu là một siêu máy tính đang chạy trò chơi đời.
+Tâm trí của bạn là một siêu máy tính đang vận hành trò chơi cuộc đời.
 
-Sự chú ý của bạn (một tài nguyên cực kỳ khan) là RAM.
+Sự chú ý của bạn (một nguồn lực vô cùng khan hiếm) chính là RAM.
 
-RAM, với người không kỹ thuật, nghĩa là “bộ nhớ truy cập ngẫu nhiên.” Nó quyết định hiệu suất của máy tính.
+RAM, với những người không rành kỹ thuật, nghĩa là "bộ nhớ truy cập ngẫu nhiên". Nó quyết định hiệu năng của máy tính.
 
-Bạn càng mở nhiều chương trình và tab trình duyệt, máy càng chậm. Cái đầu vận hành tương tự, nhưng có một caveat lớn... bạn có một ngưỡng về lượng cái đầu có thể xử lý.
+Bạn càng mở nhiều chương trình và tab trình duyệt, máy tính càng chậm. Tâm trí cũng vận hành tương tự, nhưng có một điểm khác biệt lớn... bạn có một ngưỡng về lượng thông tin tâm trí có thể xử lý.
 
-Con người có thể xử lý khoảng 50 bit thông tin có ý thức mỗi giây. Tâm trí vô thức có thể *quản* khoảng 11 triệu bit mỗi giây (dành cho những việc như đi bộ, cảm nhận, truy cập thói quen hoặc pattern đã lưu), nhưng đó không phải điểm chính.
+Con người có thể xử lý khoảng 50 bit thông tin có ý thức mỗi giây. Tâm trí vô thức có thể *xử lý* khoảng 11 triệu bit mỗi giây (cho những việc như đi bộ, cảm nhận, truy cập những thói quen hay khuôn mẫu đã lưu), nhưng đó không phải điểm chính.
 
-Nói cách khác, khi cộng lại, bạn có khoảng 125 tỷ bit thông tin để “dùng hết” trong đời. Thế thôi. *Đó là tiềm năng của bạn.* Mỗi thứ bạn đưa sự chú ý vào đều hạ con số đó một chút. Điều đó nên làm bạn sợ.
+Nói cách khác, cộng dồn lại, bạn có khoảng 125 tỷ bit thông tin để "dùng hết" trong đời mình. Chỉ vậy thôi. *Đó là tiềm năng của bạn.* Mỗi thứ bạn dành sự chú ý vào đều làm con số đó giảm đi một chút. Điều đó nên khiến bạn sợ.
 
-Đáng buồn, phần lớn người ta sống với nhiều chương trình đòi hỏi cao chạy cùng lúc. Bảo sao họ không tập trung được. Sự chú ý bị chia giữa những suy nghĩ về sai lầm quá khứ đáng tiếc, suy nghĩ về các task tương lai đầy stress, ham muốn khoái cảm và giải trí để thoát những cái đó, và các vòng mở của những task lẽ ra phải hoàn thành nhưng đã quên (tôi đang nhìn các ông quên đổ rác đó).
+Đáng buồn là hầu hết mọi người sống với nhiều chương trình nặng chạy cùng lúc. Bảo sao họ không tập trung được. Sự chú ý của họ bị chia ra giữa những suy nghĩ về sai lầm đáng tiếc trong quá khứ, những suy nghĩ về công việc căng thẳng trong tương lai, ham muốn khoái lạc và giải trí để trốn khỏi những thứ đó, và những vòng lặp còn dang dở — những việc lẽ ra họ phải hoàn thành nhưng đã quên (tôi đang nói mấy ông quên đổ rác đấy).
 
-Danh sách sự xao nhãng còn dài, và đó là mối nguy.
+Danh sách xao nhãng còn dài, và đó chính là mối nguy.
 
-Nếu hiểu entropy, bạn hiểu rằng bằng cách chẳng làm gì với đời, nó chỉ ngày càng hỗn loạn và choáng hơn.
+Nếu bạn hiểu entropy, bạn hiểu rằng khi bạn không làm gì với cuộc đời mình, nó chỉ ngày càng hỗn loạn và choáng ngợp hơn.
 
-Bạn không đứng yên.
+Bạn không đứng yên tại chỗ.
 
-Bạn đào mình sâu hơn vào một vũng, mà không cần cố.
+Bạn tự đào mình sâu hơn vào vũng lầy mà không cần cố gắng.
 
-Đời tốt đòi hỏi nỗ lực đều đặn về phía các mục tiêu *của chính bạn.* Bạn biết cảm giác đó. Khi mọi thứ căn chỉnh, và bạn bước vào một màn làm việc thỏa mãn mờ đi. Tôi muốn chỉ bạn cách tái lập nó.
+Một cuộc đời tốt đẹp đòi hỏi nỗ lực đều đặn hướng về những mục tiêu *của chính bạn.* Bạn biết cảm giác đó. Khi mọi thứ ăn khớp và bạn bước vào một mạch làm việc thỏa mãn đến mờ cả thời gian. Tôi muốn chỉ cho bạn cách tái tạo lại nó.
 
-Entropy, với ai đang thắc mắc, là một trong những nguyên tắc căn bản nhất trong vật lý. Bản đơn giản là có nhiều cách hơn rất nhiều để mọi thứ mất trật tự so với có trật tự, nên hệ thống tự nhiên có xu hướng về các trạng thái lộn xộn hơn, và thường hỗn loạn hơn. Năng lượng cần được bỏ vào để giữ mọi thứ có trật tự.
+Entropy, với ai đang thắc mắc, là một trong những nguyên tắc cơ bản nhất của vật lý. Hiểu đơn giản: số cách để mọi thứ mất trật tự nhiều hơn rất nhiều so với số cách để chúng có trật tự. Vậy nên các hệ thống tự nhiên có xu hướng trôi về những trạng thái lộn xộn hơn, và thường hỗn loạn hơn. Cần phải bỏ năng lượng vào để giữ mọi thứ có trật tự.
 
-Như một ví dụ đời thường, nếu không bỏ năng lượng bảo trì giá sách, sách sẽ nằm khắp nhà, ở nhà bạn, và ở những nơi bạn không nghĩ chúng có thể tới. *Bạn càng lâu không sắp giá, càng tốn sức khi cuối cùng quyết định làm.*
+Lấy một ví dụ đời thường: nếu bạn không bỏ năng lượng vào việc duy trì giá sách, sách sẽ nằm khắp nhà bạn, ở nhà bạn bè, và ở những nơi bạn không nghĩ chúng có thể tới được. *Bạn càng lâu không sắp xếp lại giá sách, bạn càng tốn sức khi cuối cùng quyết định làm.*
 
-Hơn nữa, nếu không bỏ nỗ lực dọn phòng, nó sẽ từ từ lộn hơn, lộn hơn, tới khi bạn đi làm muộn vì đôi tất đẹp nằm dưới hộp pizza tuần trước.
+Hơn nữa, nếu bạn không bỏ công dọn phòng, nó sẽ từ từ lộn xộn hơn, lộn xộn hơn nữa, cho tới khi bạn đi làm muộn vì đôi tất đẹp nằm dưới hộp pizza từ tuần trước.
 
-Psychic entropy (hay cái đầu có xu hướng về phía mất trật tự) lúc này có thể là một ẩn dụ hữu ích để nhìn sự tập trung và sự xao nhãng. Điều này có thể hữu ích cho sáng tạo, như ta sẽ học khi nói về một kiểu routine tốt hơn, nhưng khi nói tới công việc tập trung, rõ ràng vì sao bạn không laser vào một thứ.
+Entropy tâm lý (hay xu hướng tâm trí trôi về mất trật tự) khi đó có thể là một ẩn dụ hữu ích để nhìn sự tập trung và xao nhãng. Nó có thể hữu ích cho sáng tạo, như chúng ta sẽ thấy khi nói về một kiểu thói quen tốt hơn. Nhưng khi nói tới công việc tập trung, rõ ràng vì sao bạn không thể dồn hết tâm trí vào một thứ duy nhất.
 
 Bạn không năng suất vì bạn không có sự rõ ràng.
 
-Bạn không có sự rõ ràng vì bạn để sự chú ý trôi về một sự xao nhãng, rồi trước khi kịp nhận ra, cái đầu như cuối một bữa tiệc frat. Người nằm ngổn ngang khắp nơi, và bạn thậm chí không biết bắt đầu dọn từ đâu.
+Bạn không có sự rõ ràng vì bạn để sự chú ý trôi về một xao nhãng nào đó. Và trước khi bạn kịp nhận ra, tâm trí bạn giống như cuối một bữa tiệc sinh viên: người nằm ngổn ngang khắp nơi, và bạn thậm chí không biết bắt đầu dọn từ đâu.
 
-Điều tốt là giải pháp đơn giản, nhưng mạnh.
+Điều tốt là giải pháp rất đơn giản, nhưng mạnh mẽ.
 
-## II – Làm sao bật sự tập trung điên rồ khi cần
+## II – Cách mở khóa sự tập trung điên rồ bất cứ khi nào bạn muốn
 
 ![article image](../media/2012956603297964167_2012948767637463041.png)
 
-*Sự rõ ràng, tầm quan trọng, và tính cấp thiết.*
+*Sự rõ ràng, tầm quan trọng, và tính cấp bách.*
 
-Đó là những nguyên liệu then chốt ngăn sự xao nhãng xuyên vào cái đầu. Đó là các điều kiện cần cho công việc tập trung *sâu.*
+Đó là những thành phần then chốt ngăn xao nhãng xâm nhập vào tâm trí bạn. Đó là những điều kiện cần cho công việc tập trung *sâu.*
 
-- Để có sự rõ ràng, bạn cần chọn một task đủ khó để *mới.*
-- Nếu task đó làm bạn choáng, bạn cần tách nó thành các mục tiêu con mà *bạn đã rõ.* Rồi bạn thực thi và thu kỹ năng cho phép tiếp tục đi tới task chính.
-- Để thấy một thứ quan trọng, bạn cần hiểu đầy đủ (1) đời sẽ kết thúc ở đâu nếu không đạt mục tiêu, và (2) tiềm năng của bạn có thể là gì nếu đạt mục tiêu.
+- Để có sự rõ ràng, bạn cần chọn một nhiệm vụ đủ thách thức để *mới mẻ.*
+- Nếu nhiệm vụ đó khiến bạn choáng ngợp, bạn cần chia nó thành những mục tiêu con mà *bạn đã rõ ràng.* Sau đó, bạn thực thi và nắm được kỹ năng cho phép mình tiếp tục tiến tới nhiệm vụ chính.
+- Để thấy một điều gì đó quan trọng, bạn cần hiểu đầy đủ (1) cuộc đời bạn sẽ kết thúc ở đâu nếu không đạt được mục tiêu, và (2) tiềm năng của bạn có thể là gì nếu bạn đạt được mục tiêu.
 
-Tính cấp thiết là thứ khiến bạn ngồi xuống và làm ngay lúc này chứ không phải sau, nhưng ta sẽ bàn protocol chính xác cho tất cả việc này trong vài đoạn nữa.
+Tính cấp bách là thứ khiến bạn ngồi xuống và làm việc ngay bây giờ thay vì để sau. Nhưng chúng ta sẽ bàn quy trình chính xác cho tất cả những điều này trong vài đoạn nữa.
 
-Công thức đơn giản nhất để chạm trạng thái flow, hay trạng thái trải nghiệm tối ưu nhất, là bảo đảm thử thách bạn nhận vừa hơi trên mức kỹ năng.
+Công thức đơn giản nhất để đạt trạng thái dòng chảy (flow), hay trạng thái trải nghiệm tối ưu nhất, là đảm bảo thử thách bạn đảm nhận chỉ vừa cao hơn một chút so với trình độ kỹ năng của bạn.
 
-Vì hãy nghĩ xem.
+Vì hãy nghĩ mà xem.
 
-Nếu thử thách của một mục tiêu quá cao so với mức kỹ năng, bạn lo âu. Nếu thử thách quá thấp, bạn chán. Trong trò chơi điện tử, bạn sẽ không đánh một nhân vật level 100 khi mình đang level 1. Sẽ chẳng vui, rõ rồi.
+Nếu thử thách của một mục tiêu quá cao so với trình độ của bạn, bạn sẽ lo âu. Nếu thử thách quá thấp, bạn sẽ chán. Trong một trò chơi điện tử, bạn sẽ không đánh một nhân vật level 100 khi mình đang ở level 1. Rõ ràng là sẽ chẳng vui gì.
 
-Tưởng tượng bạn đang ở một công việc. Việc lặp lại và chẳng thử thách bạn chút nào. Bạn **chán**, và sự chán đó dẫn tới sự hướng vào mình. *Sự tập trung gãy, và bạn bắt đầu nghĩ những việc tốt hơn mình có thể đang làm.*
+Hãy tưởng tượng bạn đang ở chỗ làm. Công việc lặp đi lặp lại và không thách thức bạn chút nào. Bạn **chán**, và sự chán đó dẫn tới việc chỉ nghĩ về bản thân. *Sự tập trung của bạn gãy, và bạn bắt đầu nghĩ tới những việc tốt hơn mình có thể đang làm.*
 
-Giờ tưởng tượng bạn bị buộc phải nói trước một nghìn người. Bạn chưa luyện trước. Nó choáng, nên bạn trở nên **lo âu.** Sự lo âu đó dẫn tới sự tự ý thức. Sự tập trung quay vào trong, và *những suy nghĩ tiêu cực tràn vào đầu về việc mình không đủ tốt.*
+Giờ hãy tưởng tượng bạn bị buộc phải nói trước một nghìn người. Bạn chưa từng luyện tập. Việc đó quá choáng ngợp, nên bạn trở nên **lo âu**. Sự lo âu đó dẫn tới việc quá ý thức về bản thân. Sự tập trung của bạn quay vào trong, và *những suy nghĩ tiêu cực tràn vào tâm trí về việc mình không đủ giỏi.*
 
-Nhưng những cái này không luôn xấu.
+Nhưng những điều này không phải lúc nào cũng xấu.
 
-Chúng chỉ là kẻ thù khi bạn đang cố tập trung. Và chính là vậy... Người ta không tập trung vào những task thật sự sẽ tạo đời họ muốn. Họ kẹt trong “chế độ làm” (một trạng thái stress hẹp, ngăn bạn đăng ký những ý hoặc cơ hội có thể đổi đời) và cảm giác mình vô giá trị nếu không đang năng suất, vì xã hội đã thuyết phục họ rằng năng suất là giá trị cao nhất.
+Chúng chỉ là kẻ thù khi bạn đang cố tập trung. Và vấn đề chính là ở đó... Người ta không tập trung vào những nhiệm vụ thật sự sẽ tạo ra cuộc đời họ muốn. Họ kẹt trong "chế độ làm việc" (một trạng thái căng thẳng hẹp, ngăn bạn nhận ra những ý tưởng hay cơ hội có thể đổi đời) và cảm thấy mình vô giá trị nếu không năng suất. Vì xã hội đã thuyết phục họ rằng năng suất là giá trị cao nhất.
 
-Sự chán, thực ra, có thể là cổng vào sự mới.
+Sự chán, thực ra, có thể là cánh cổng dẫn tới điều mới mẻ.
 
-Lo âu hoàn toàn có thể là hỗn loạn bạn cần cho sự sáng tạo tối thượng.
+Lo âu hoàn toàn có thể là sự hỗn loạn bạn cần cho sáng tạo ở mức cao nhất.
 
-Sự bất lực ngồi một mình trong một căn phòng có lẽ là nguồn của phần lớn vấn đề của bạn.
+Việc bạn không thể ngồi một mình trong một căn phòng rất có thể là nguồn gốc của hầu hết vấn đề của bạn.
 
-Vậy thiếu gì?
+Vậy còn thiếu điều gì?
 
 Câu trả lời nằm ở chỗ mọi người làm việc *quá nhiều.*
 
-## III – Routine của những người sáng tạo cực kỳ thành công
+## III – Thói quen của những người sáng tạo cực kỳ thành công
 
 > Fill your brain in the afternoons with books, learning, and socialization
 >
@@ -168,327 +168,327 @@ Câu trả lời nằm ở chỗ mọi người làm việc *quá nhiều.*
 >
 > Use your brain in the morning with creation, output, and focus
 >
-> (Đổ đầy cái đầu buổi chiều bằng sách, việc học, và giao tiếp xã hội
+> (Nạp đầy đầu óc vào buổi chiều bằng sách vở, học hỏi và giao tiếp xã hội
 >
-> Làm trống cái đầu trước khi ngủ bằng nhật ký, hoạch định, và thiền
+> Làm trống đầu óc trước khi ngủ bằng cách viết nhật ký, lên kế hoạch và thiền
 >
-> Dùng cái đầu buổi sáng với sự sáng tạo, output, và sự tập trung)
+> Dùng đầu óc vào buổi sáng để sáng tạo, tạo ra thành quả và tập trung)
 
-Tôi luôn có một dạng ác cảm với văn hóa làm việc phương Tây.
+Tôi luôn có một kiểu ác cảm với văn hóa làm việc phương Tây.
 
 - Tuần làm việc 80 giờ
 - Môi trường áp lực cao
-- Ít thời gian nghỉ và phục hồi
+- Ít thời gian nghỉ ngơi và phục hồi
 
-Với tôi, nó chưa bao giờ “đúng.” Nó máy móc. Robot. Không hồn. Vì sao tôi lại làm một thứ mình không thích, cho những người mình không thích, khi biết hành động không góp vào tương lai *của tôi*? Vì nếu có, tôi sẽ không thấy vấn đề khi làm, vì nó sẽ không cảm giác như làm việc.
+Với tôi, nó chưa bao giờ cảm thấy "đúng". Nó máy móc. Như robot. Vô hồn. Vì sao tôi lại làm một thứ mình không thích, cho những người mình không thích, trong khi biết hành động của mình không đóng góp gì cho tương lai *của tôi*? Vì nếu chúng có đóng góp, tôi sẽ không thấy có vấn đề gì khi làm việc cả. Vì khi đó nó sẽ không còn cảm giác là làm việc nữa.
 
-Phần lớn người ta đeo việc làm quá mức như một huy hiệu danh dự.
+Hầu hết mọi người đeo việc làm quá sức như một huy hiệu danh dự.
 
-Nhưng những nghệ sĩ, người sáng tạo, và visionary ta *thật sự nhớ* không tham gia cuộc đua tưởng tượng đó.
+Nhưng những nghệ sĩ, người sáng tạo và người có tầm nhìn mà chúng ta *thật sự nhớ tới* không tham gia vào cuộc đua tưởng tượng đó.
 
-Người Hy Lạp cổ, chẳng hạn, thấy sự nghỉ như một món quà. Đó là đỉnh của đời văn minh. Gần như mọi xã hội cổ đều nhận ra rằng *cả* làm lẫn nghỉ đều cần cho một đời tốt. Một cái cung cấp phương tiện để sống, cái kia cho đời ý nghĩa. Phải tới thời công nghiệp hóa, việc 9-5 mới thành chuyện có thật, và giờ ta không tưởng tượng đời theo cách nào khác. Trước đó, phần lớn người ta là nông dân và thợ thủ công tự làm. Họ *tự chỉ đạo công việc của mình,* điều sẽ là một quyết định then chốt người ta phải đưa ra khi AI tiếp tục tăng tốc tự động hóa việc làm.
+Người Hy Lạp cổ đại, chẳng hạn, coi nghỉ ngơi là một món quà. Đó là đỉnh cao của đời sống văn minh. Gần như mọi xã hội cổ đại đều nhận ra rằng *cả* làm việc *lẫn* nghỉ ngơi đều cần thiết cho một cuộc đời tốt đẹp. Một thứ cung cấp phương tiện để sống, thứ kia mang lại ý nghĩa cho cuộc sống. Phải tới thời công nghiệp hóa, công việc 9 giờ tới 5 giờ mới trở thành một thứ có thật. Và giờ chúng ta không thể tưởng tượng cuộc đời mình theo cách nào khác. Trước đó, hầu hết mọi người là nông dân và thợ thủ công tự làm chủ. Họ *tự định hướng công việc của mình* — điều sẽ là một quyết định then chốt mà mỗi người phải đưa ra khi AI tiếp tục tăng tốc việc tự động hóa các công việc.
 
-Khi ta kỹ thuật ngược lối sống của những người sáng tạo cực kỳ thành công, ta thấy cùng một pattern.
+Khi chúng ta phân tích ngược lối sống của những người sáng tạo cực kỳ thành công, chúng ta thấy cùng một khuôn mẫu.
 
 ![article image](../media/2012956603297964167_2012949567545982976.jpg)
 
-Họ không cày 16 giờ một ngày (à, đôi khi họ có, nhưng vì họ chọn, không vì bị buộc, khác biệt lớn).
+Họ không cày 16 giờ một ngày (à, đôi khi họ có làm vậy, nhưng vì họ chọn thế, không phải vì bị ép buộc — khác biệt rất lớn).
 
-Thực ra, phần lớn thời gian của họ dành cho sự thư giãn, vậy mà họ góp một số ý quan trọng nhất cho xã hội, đã tác động đời ta hôm nay. Họ nằm bên hồ bơi, chơi tennis, hoặc đi quanh khuôn viên Apple, vì họ là một trong số ít người nhận ra chuyện gì xảy ra trong não lúc nghỉ. Đó là lúc “công việc” tốt nhất của họ được làm.
+Thực ra, phần lớn thời gian của họ dành cho thư giãn. Vậy mà họ đóng góp một số ý tưởng quan trọng nhất cho xã hội, những ý tưởng đã tác động tới cuộc đời chúng ta ngày nay. Họ nằm dài bên hồ bơi, chơi tennis, hoặc đi dạo quanh khuôn viên Apple, vì họ là một trong số ít người nhận ra điều gì xảy ra trong não bộ khi nghỉ ngơi. Đó là lúc "công việc" tốt nhất của họ được hoàn thành.
 
-(Nhân tiện, khi tôi nói “nghỉ,” tôi không muốn nói bồn tắm bọt và rượu vang. Phần lớn người ta dùng những khoái cảm rẻ như lối thoát khỏi đời họ ghét, rồi gọi đó là nghỉ.)
+(Nhân tiện, khi tôi nói "nghỉ ngơi", tôi không có ý nói tắm bồn tạo bọt và uống rượu vang. Hầu hết mọi người dùng những khoái lạc rẻ tiền như một lối thoát khỏi cuộc đời họ ghét, rồi gọi đó là nghỉ ngơi.)
 
-*Nghỉ xảy ra khi sự tập trung dịch vào trong.*
+*Nghỉ ngơi xảy ra khi sự tập trung hướng vào trong.*
 
-Khi bạn ngừng tập trung vào các task bên ngoài, não tự động chuyển sang Default Mode Network, nối các vùng não liên quan tới tư duy hình ảnh và sáng tạo.
+Khi bạn ngừng tập trung vào những nhiệm vụ bên ngoài, não bộ tự động chuyển sang Mạng Chế độ Mặc định (Default Mode Network), kết nối những vùng não liên quan tới tư duy hình ảnh và sáng tạo.
 
-Điều thú vị là, não ta không dùng ít năng lượng hơn nhiều trong chế độ này. Nghĩa là, *trong lúc bạn nghỉ, não vẫn đang làm việc, và làm khá nặng.* Đây là bí mật của những người sáng tạo thành công. Họ *tự lấy* sự nghỉ của mình, vì xã hội sẽ không đưa cho họ, và não họ sáng lên với những ý họ có thể ghi nhanh. Rồi, khi tới lúc một phiên tập trung sâu, họ đưa những ý đó vào đời bằng cách áp chúng vào một dự án đáng kể, dẫn tới tương lai họ muốn.
+Điều thú vị là não của chúng ta không dùng ít năng lượng hơn bao nhiêu trong chế độ này. Nghĩa là, *trong lúc bạn nghỉ ngơi, não bạn vẫn đang làm việc, và làm việc khá vất vả*. Đây là bí mật của những người sáng tạo thành công. Họ *chủ động giành lấy* thời gian nghỉ của mình, vì xã hội sẽ không trao nó cho họ. Và não của họ bừng sáng với những ý tưởng mà họ có thể ghi lại nhanh chóng. Sau đó, khi đến lúc cho một phiên tập trung sâu, họ đưa những ý tưởng đó vào đời bằng cách áp dụng chúng vào một dự án ý nghĩa, dẫn tới tương lai họ mong muốn.
 
-Với điều đó, routine hàng ngày tốt nhất không tới từ podcast mới nhất bạn nghe. Nó tới từ 3 hoạt động.
+Cùng với đó, thói quen hằng ngày tốt nhất không đến từ podcast mới nhất bạn vừa nghe. Nó đến từ 3 hoạt động.
 
-- **Một cái đổ đầy cái đầu** — bạn cần giáo dục, ý, và tài nguyên mới có thể áp vào mục tiêu. Điều này dẫn tới động lực nội tại.
-- **Một cái làm trống cái đầu** — bạn không muốn bị nhốt trong một bọt hỗn loạn của suy nghĩ và ý hữu ích. Đó đúng là cách bạn tiến được số không. Hãy viết mọi thứ ra.
-- **Một cái dùng cái đầu** — bạn cần một chiếc bình để tập trung nỗ lực. Một dự án. Một business. Thứ của riêng bạn, nơi bạn có thể áp giáo dục và ý vào.
+- **Một hoạt động nạp đầy tâm trí bạn** – bạn cần giáo dục, ý tưởng và những nguồn tài nguyên mới mẻ có thể áp dụng cho mục tiêu của mình. Điều này dẫn tới động lực nội tại.
+- **Một hoạt động làm trống tâm trí bạn** – bạn không muốn bị kẹt trong một bong bóng hỗn loạn của những suy nghĩ và ý tưởng hữu ích. Đó chính xác là cách bạn đạt được con số không. Hãy viết mọi thứ ra giấy.
+- **Một hoạt động sử dụng tâm trí bạn** – bạn cần một nơi để dồn nỗ lực của mình vào. Một dự án. Một doanh nghiệp. Một thứ của riêng bạn, nơi bạn có thể áp dụng kiến thức và ý tưởng của mình.
 
-Ta sẽ bàn cái cuối để bạn vào trạng thái làm việc tập trung sâu, nhưng lúc này, bạn có sự cho phép của tôi để nghỉ, vì đó là thứ làm công việc có tác động.
+Chúng ta sẽ bàn về hoạt động cuối để bạn bước vào trạng thái deep work. Nhưng lúc này, bạn có sự cho phép của tôi để nghỉ ngơi, vì đó là thứ khiến công việc của bạn có tác động.
 
 Hãy đi bộ.
 
-Lái xe lên rừng một ngày.
+Lái xe lên rừng chơi một ngày.
 
-Lấy một cuốn sổ và tưởng tượng một tương lai tốt hơn.
+Lấy một cuốn sổ ra và tưởng tượng một tương lai tốt đẹp hơn.
 
-Dĩ nhiên, tất cả nghe dễ thương, nhưng vẫn không giúp những người không biết phải làm gì. Và đặc biệt không giúp những người không có động lực bước vào một đời mới.
+Dĩ nhiên, tất cả những điều này nghe rất dễ thương. Nhưng chúng vẫn không giúp được những người không biết phải làm gì. Và đặc biệt không giúp được những người không có động lực để bước vào một cuộc đời mới.
 
-## IV – Bạn cần cực đoan nếu muốn đời đổi
+## IV – Bạn cần phải cực đoan nếu muốn cuộc đời mình thay đổi
 
-Có vài khoảnh khắc trong đời tôi nhớ rõ như in.
+Có vài khoảnh khắc trong đời tôi nhớ rất rõ.
 
-Chúng luôn đi theo cùng một pattern.
+Chúng luôn tuân theo cùng một khuôn mẫu.
 
-Thứ nhất, tôi cảm nhận một sự căng với sự thiếu tiến bộ mình đang có. Tôi biết thứ gì đó phải đổi.
+Thứ nhất, tôi cảm nhận được một sự căng thẳng trước việc mình không tiến bộ. Tôi biết có điều gì đó phải thay đổi.
 
-Thứ hai, sự căng đó thành không chịu nổi. Tôi biết mình đang làm phiên bản tương lai thất vọng.
+Thứ hai, sự căng thẳng đó trở nên không thể chịu nổi. Tôi biết mình đang khiến phiên bản tương lai của mình thất vọng.
 
-Thứ ba, tôi biến mất. Tôi bắt đầu lại từ trắng. Đời dường như lật trong một khoảnh khắc, và tôi bước vào một mùa ám ảnh sâu về phía một mục tiêu.
+Thứ ba, tôi biến mất. Tôi bắt đầu lại từ đầu. Cuộc đời tôi dường như lật ngược trong chớp mắt, và tôi bước vào một mùa ám ảnh sâu sắc hướng về một mục tiêu.
 
-Tôi muốn hiểu quy trình này, nên tôi đi tìm. Đây là thứ tôi tìm ra.
+Tôi muốn hiểu quy trình này, nên tôi đi tìm. Đây là những gì tôi tìm ra.
 
-**1) Việc cực đoan đổi não bạn**
+**1) Sự cực đoan thay đổi não bộ của bạn**
 
-“Neurons that fire together, wire together.” — Nơ-ron cùng bắn, cùng nối.
+"Neurons that fire together, wire together." (Những nơ-ron cùng kích hoạt sẽ cùng kết nối với nhau.)
 
-Đó là Luật Hebb, một câu nổi tiếng tóm một lý thuyết thần kinh-tâm lý liên quan tới neuroplasticity.
+Đó là Định luật Hebb, một câu nói nổi tiếng tóm tắt một lý thuyết tâm lý thần kinh liên quan tới tính dẻo thần kinh (neuroplasticity).
 
-Neuroplasticity, như bạn có thể biết, là khả năng não tự nối lại bằng cách tạo các kết nối thần kinh mới suốt đời. Não không cố định và cứng. Nó có thể thích nghi, học, và đổi dựa trên trải nghiệm, suy nghĩ, và hành động.
+Tính dẻo thần kinh, như bạn có thể đã biết, là khả năng não bộ tự tái kết nối bằng cách hình thành những kết nối thần kinh mới trong suốt cuộc đời. Não bộ của bạn không cố định và cứng nhắc. Nó có thể thích nghi, học hỏi và thay đổi dựa trên trải nghiệm, suy nghĩ và hành động của bạn.
 
-Việc cực đoan về đổi đời giúp tăng tốc quá trình này.
+Việc cực đoan trong việc thay đổi cuộc đời giúp quá trình này diễn ra nhanh hơn.
 
-Người ta la “sự đều đặn là then chốt,” điều đúng vì sự lặp củng cố các đường thần kinh qua nỗ lực đều, nhưng ta có thể đi thêm một bước.
+Người ta cứ gào lên rằng "sự đều đặn là chìa khóa". Điều đó đúng, vì lặp lại củng cố các đường dẫn thần kinh qua nỗ lực đều đặn. Nhưng chúng ta có thể đi thêm một bước nữa.
 
-Sự mới và thử thách kích thích neuroplasticity còn hơn nữa.
+Sự mới mẻ và thử thách kích thích tính dẻo thần kinh còn mạnh hơn.
 
-Vậy, khi bạn lật công tắc và theo đuổi một mục tiêu hết sức, bạn đặt não vào một môi trường nhanh chóng thích nghi, rồi giúp điều đó thành *chuẩn mới* của bạn.
+Vậy nên, khi bạn bật công tắc và theo đuổi một mục tiêu bằng tất cả sức lực, bạn đặt não bộ vào một môi trường khiến nó thích nghi nhanh chóng, và giúp điều đó trở thành *tiêu chuẩn mới* của bạn.
 
-**2) Cường độ và sự ám ảnh tạo một cocktail thần kinh hóa**
+**2) Cường độ và sự ám ảnh tạo ra một hỗn hợp hóa chất thần kinh**
 
-Phần lớn người rơi vào vũng vì họ tìm *các động lực ngoại tại.*
+Hầu hết mọi người rơi vào vũng lầy vì họ tìm kiếm *những động lực bên ngoài.*
 
-Nhưng khi bạn ám ảnh trong ngữ cảnh cuộc bàn này, bạn được nuôi bởi *các động lực nội tại.*
+Nhưng khi bạn ám ảnh theo nghĩa chúng ta đang bàn ở đây, bạn được tiếp nhiên liệu bởi *những động lực nội tại.*
 
-Mỗi cái chồng lên và củng cố lẫn nhau theo cách duy trì một mức flow nhất định (trải nghiệm tối ưu, hay một trong những trạng thái tâm trí dễ chịu nhất):
+Mỗi động lực chồng lên và củng cố lẫn nhau theo cách duy trì một mức độ dòng chảy nhất định (trải nghiệm tối ưu, hay một trong những trạng thái tâm trí dễ chịu nhất):
 
-1. **Curiosity** — Sự tò mò. Ham muốn khám phá cái chưa biết, học cách đổi, và lấp các lỗ kiến thức. Cho ra dopamine tốt từ sự mới, và norepinephrine làm sắc sự chú ý, chuẩn bị bạn để học.
-2. **Passion** — Đam mê. Một nhiệt huyết dữ dội được xây cho con đường cho phép đổi đời. Cho ra thêm dopamine tốt và norepinephrine.
-3. **Purpose** — Mục đích. Cảm giác hành động của bạn góp vào thứ lớn hơn bản thân. Đạt mục tiêu cho ra thêm dopamine, củng cố hành vi. Serotonin tới từ sự quan trọng và sự thuộc về. Oxytocin tới từ kết nối.
-4. **Autonomy** — Quyền tự chủ. Ham muốn tự chỉ đạo đời và công việc. Kiểm soát lựa chọn, hành động, và môi trường. Lại cho ra thêm dopamine, và giảm cortisol (stress từ cảm giác bị nhét vào hộp), cho phép ra quyết định sáng tạo.
-5. **Mastery** — Sự làm chủ. Quá trình học và lớn tự nó là phần thưởng. Cho ra dopamine tốt bền, giữ bạn ở lại cuộc chơi.
+1. **Sự tò mò** – Mong muốn khám phá điều chưa biết, học cách thay đổi, và lấp đầy những khoảng trống kiến thức. Nó tạo ra dopamine tốt từ sự mới mẻ, và norepinephrine làm tăng sự chú ý, chuẩn bị cho bạn học hỏi.
+2. **Đam mê** – Một nhiệt huyết mãnh liệt được xây dựng cho con đường cho phép bạn thay đổi cuộc đời. Nó tạo ra thêm dopamine tốt và norepinephrine.
+3. **Mục đích** – Cảm giác rằng hành động của bạn đóng góp cho điều gì đó lớn hơn bản thân. Đạt được mục tiêu tạo ra thêm dopamine, củng cố hành vi. Serotonin đến từ cảm giác mình quan trọng và thuộc về một nơi nào đó. Oxytocin đến từ sự kết nối.
+4. **Quyền tự chủ** – Mong muốn tự định hướng cuộc đời và công việc của mình. Kiểm soát lựa chọn, hành động và môi trường của bạn. Nó lại tạo ra thêm dopamine, và làm giảm cortisol (căng thẳng đến từ cảm giác bị nhét vào một cái hộp), cho phép bạn ra quyết định sáng tạo.
+5. **Sự tinh thông** – Quá trình học hỏi và trưởng thành tự nó đã là phần thưởng. Nó tạo ra dopamine tốt và bền vững, giữ bạn ở lại trong cuộc chơi.
 
-Bạn bắt đầu với sự tò mò và thí nghiệm, cho tới khi tìm một thứ kéo bạn sâu hơn.
+Bạn bắt đầu với sự tò mò và thử nghiệm, cho tới khi tìm thấy một thứ kéo bạn vào sâu hơn.
 
-Bạn *trở nên* đam mê mục tiêu khi đã đầu tư đủ nỗ lực. Bạn không chỉ chọn đam mê.
+Bạn *trở nên* đam mê mục tiêu một khi đã đầu tư đủ nỗ lực. Bạn không chỉ đơn giản chọn đam mê của mình.
 
-Bạn gắn đam mê đó vào thứ lớn hơn bản thân — một mục đích.
+Bạn gắn đam mê đó với điều gì đó lớn hơn bản thân — một mục đích.
 
-Bạn tách khỏi con đường mặc định và thu kỹ năng để tự chủ và tự chỉ đạo công việc, thường qua entrepreneurship.
+Bạn tách khỏi con đường mặc định và nắm được kỹ năng để tự chủ và tự định hướng công việc của mình, thường là qua khởi nghiệp.
 
-Bạn dịch từ lý do nông (kiếm tiền, v.v.) sang một cảm thức triết học về sự làm chủ, cho phép ở lại cuộc chơi.
+Bạn chuyển từ những lý do nông cạn (kiếm tiền, v.v.) sang một cảm thức triết học về sự tinh thông, cho phép bạn ở lại trong cuộc chơi.
 
-Bạn sẽ hiểu tất cả những cái này vào cuộc thế nào khi ta đưa chúng vào một block làm việc tập trung hàng ngày.
+Bạn sẽ hiểu tất cả những điều này phát huy tác dụng thế nào khi chúng ta đưa chúng vào một khối thời gian làm việc tập trung hằng ngày.
 
-**3) Cái đầu lọc thực tại dựa trên thứ bạn đang ám ảnh**
+**3) Tâm trí lọc thực tại dựa trên điều bạn đang ám ảnh**
 
 > The man who conceives himself to be a "failure-type person" will find some way to fail, in spite of all his good intentions, or his willpower, even if opportunity is literally dumped in his lap. The person who conceives himself to be a victim of injustice, one "who was meant to suffer," will invariably find circumstances to verify his opinions.
 >
-> (Người tự hình dung mình là “kiểu người thất bại” sẽ tìm ra cách thất bại, dù mọi thiện ý, hay ý chí, ngay cả khi cơ hội đúng nghĩa được đặt ngay vào lòng. Người tự hình dung mình là nạn nhân của sự bất công, “kẻ sinh ra để khổ,” sẽ luôn tìm thấy hoàn cảnh để xác nhận ý kiến của mình.)
+> (Người tự coi mình là "kiểu người thất bại" sẽ tìm ra cách để thất bại, bất chấp mọi thiện ý hay ý chí của anh ta, ngay cả khi cơ hội thật sự được đặt ngay vào lòng anh ta. Người tự coi mình là nạn nhân của bất công, một kẻ "sinh ra để chịu khổ", sẽ luôn tìm thấy hoàn cảnh để chứng minh quan điểm của mình là đúng.)
 >
 > – Maxwell Maltz
 
-Não bạn vận hành trên một mạng salience — mạng nổi bật.
+Não bộ của bạn vận hành trên một mạng lưới nổi bật (salience network).
 
-Nghĩa là, thứ đưa nhiều dopamine nhất thành thứ quan trọng nhất.
+Nghĩa là, bất cứ thứ gì mang lại nhiều dopamine nhất sẽ trở thành thứ quan trọng nhất.
 
-Với tổ tiên, mục tiêu duy nhất là tình dục và sống sót. Đó là thứ quan trọng với họ. Cái đầu họ thiên về nhận ra những tài nguyên khan, như chất béo, đường, hoặc muối.
+Với tổ tiên của chúng ta, mục tiêu duy nhất của họ là tình dục và sinh tồn. Đó là điều quan trọng với họ. Tâm trí họ thiên về việc chú ý tới những nguồn lực khan hiếm, như chất béo, đường hay muối.
 
-Trong thế giới hôm nay, các tập đoàn và công ty mạng xã hội đã cướp phần não này. *Chất béo, đường, và muối số.* Chúng đã nghiên cứu cơ chế này vận hành thế nào không ngừng, rồi vũ khí hóa nó để giữ bạn trên nền tảng của chúng.
+Trong thế giới ngày nay, các tập đoàn và công ty mạng xã hội đã chiếm đoạt phần não bộ này. *Chất béo, đường và muối phiên bản số.* Họ đã nghiên cứu không ngừng cách cơ chế này vận hành, và vũ khí hóa nó để giữ bạn ở lại nền tảng của họ.
 
-Điều đó đã dẫn tới dịch dopamine rẻ ta đang ở trong.
+Điều đó đã dẫn tới đại dịch dopamine rẻ tiền mà chúng ta đang sống trong đó.
 
-Não từng chỉ ra các tài nguyên cho phép ta sống sót và thịnh vượng, nhưng giờ có quá nhiều sự xao nhãng, ta bị nhốt trong bọt choáng của hư không này. Đời chỉ tệ đi đáng kể, trừ khi ta xé băng dán và laser vào một mục tiêu tự chọn.
+Não bộ từng chỉ ra những nguồn lực giúp chúng ta sinh tồn và phát triển. Nhưng giờ có quá nhiều xao nhãng, chúng ta bị kẹt trong một bong bóng choáng ngợp của hư vô. Cuộc đời chúng ta chỉ trở nên tệ hơn đáng kể, trừ khi chúng ta dứt khoát xé miếng băng dán ra và dồn hết tâm trí vào một mục tiêu do chính mình chọn.
 
-Rồi, khi bạn ám ảnh mục tiêu đó, cái đầu bắt đầu lành, và sự tò mò mới tìm được sẽ dẫn bạn về phía kiến thức, kỹ năng, và hành động cần cho dạng thành công độc đáo của bạn.
+Sau đó, khi bạn ám ảnh với mục tiêu đó, tâm trí bạn bắt đầu chữa lành. Và sự tò mò mới mẻ của bạn sẽ dẫn bạn tới kiến thức, kỹ năng và hành động cần thiết cho hình thức thành công độc đáo của riêng bạn.
 
-Điều đó dẫn ta tới cách cấu trúc đời để tối đa hiệu ứng này.
+Điều đó dẫn chúng ta tới cách cấu trúc cuộc đời để tối đa hóa hiệu ứng này.
 
-## V – Routine deep work đã đổi đời tôi
+## V – Thói quen deep work đã thay đổi cuộc đời tôi
 
-Bạn cần một routine.
+Bạn cần một thói quen.
 
-Và nếu nghĩ mình không cần, bạn có thể không nhận ra mình đã có một routine mà *bạn* không tạo. Bố mẹ, thầy cô, ông chủ, và xã hội đã tạo.
+Và nếu bạn nghĩ mình không cần, có thể bạn chưa nhận ra rằng bạn đã có một thói quen mà *bạn* không tạo ra. Bố mẹ, thầy cô, người sử dụng lao động và xã hội đã tạo ra nó.
 
-Hoặc “routine” của bạn là không có routine, mà đó vẫn là một routine.
+Hoặc "thói quen" của bạn là không có thói quen nào cả — và đó vẫn là một thói quen.
 
-Nhưng ta không chỉ muốn bất kỳ routine cũ nào.
+Nhưng chúng ta không chỉ muốn bất kỳ thói quen cũ nào.
 
-Ta muốn bảo đảm thứ bạn đang làm dịch kim về phía đời muốn.
+Chúng ta muốn đảm bảo điều bạn đang làm thật sự đưa bạn tiến gần tới cuộc đời bạn muốn.
 
-Đặc biệt nếu bạn chỉ có một giờ rảnh.
+Đặc biệt nếu bạn chỉ có một giờ rảnh rỗi.
 
-Protocol dưới đây sẽ giúp bạn xác định thứ gì đáng với một giờ đó.
+Quy trình dưới đây sẽ giúp bạn xác định điều gì xứng đáng với một giờ đó.
 
-Ngoài ra, tôi cực khuyến khích bạn chủ động nghỉ suốt các ngày.
+Ngoài ra, tôi rất khuyến khích bạn chủ động nghỉ ngơi trong ngày.
 
-Cá nhân tôi, tôi cấu trúc ngày như một thang ưu tiên.
+Cá nhân tôi cấu trúc ngày của mình như một thang ưu tiên.
 
-Tôi viết việc đầu tiên buổi sáng, vì đó là task có leverage cao nhất. Trong các business, tôi là người phân phối. Thành công của công ty phụ thuộc vào việc viết của tôi chạy tốt đến đâu. 1 post có thể chạm hàng triệu người, một lượng leverage phi lý (dĩ nhiên, không phải mọi lần đều vậy).
+Tôi viết vào việc đầu tiên buổi sáng, vì đó là nhiệm vụ có đòn bẩy cao nhất của tôi. Trong các doanh nghiệp của mình, tôi là người phụ trách phân phối. Thành công của công ty phụ thuộc vào việc bài viết của tôi hiệu quả đến đâu. Một bài viết có thể tiếp cận hàng triệu người — một mức đòn bẩy phi lý (dĩ nhiên, không phải lần nào cũng vậy).
 
-Với người khác, đặc biệt nếu họ chưa bắt đầu trên đường của riêng mình, xây sản phẩm có thể là task quan trọng nhất để dành một giờ. Rồi, khi đã xây xong (nhớ rằng có 3 kiểu việc — xây, bảo trì, phục hồi), họ có thể bắt đầu dịch các ưu tiên quanh.
+Với những người khác, đặc biệt nếu họ chưa bắt đầu con đường của riêng mình, xây dựng sản phẩm có thể là nhiệm vụ quan trọng nhất để dành một giờ đó. Sau đó, khi sản phẩm đã được xây xong (hãy nhớ có 3 loại công việc — xây dựng, duy trì, phục hồi), họ có thể bắt đầu xáo trộn lại các ưu tiên của mình.
 
-Tôi có xu hướng cấu trúc các block làm việc theo hai cách — block năng suất và block sáng tạo. Hai chế độ tập trung hoàn toàn khác. Một hẹp, một mở.
+Tôi thường cấu trúc các khối thời gian làm việc theo hai cách — khối năng suất và khối sáng tạo. Hai chế độ tập trung hoàn toàn khác nhau. Một hẹp, một mở.
 
-Tôi làm task ưu tiên cao nhất cho block một, việc đầu tiên buổi sáng, rồi đi bộ như một block sáng tạo (nhớ Default Mode Network trong não). Trong buổi đi bộ đó, đôi khi tôi đọc, đôi khi tôi nghĩ, lúc khác tôi cố giải một vấn đề. Rồi tôi lặp quy trình thêm vài vòng, cho tới khi việc ngày đó xong. Điều đó hoạt động như một điểm dừng cứng cho việc nghĩ về công việc, cho phép cái đầu làm việc nó làm tốt nhất.
+Tôi làm nhiệm vụ ưu tiên cao nhất trong khối đầu tiên, vào việc đầu tiên buổi sáng. Sau đó tôi đi bộ như một khối sáng tạo (hãy nhớ Mạng Chế độ Mặc định trong não bộ). Trong buổi đi bộ đó, đôi khi tôi đọc, đôi khi tôi suy nghĩ, lúc khác tôi cố giải quyết một vấn đề. Sau đó tôi lặp lại quy trình thêm vài vòng nữa, cho tới khi công việc của ngày hôm đó hoàn thành. Điều đó đóng vai trò như một điểm dừng cứng cho việc suy nghĩ về công việc, cho phép tâm trí tôi làm điều nó làm tốt nhất.
 
-Với điều đó đã nói, đây là protocol để phóng vào một mùa tiến bộ dữ dội về phía mục tiêu.
+Nói xong phần đó, đây là quy trình để phóng mình vào một mùa tiến bộ mạnh mẽ hướng về mục tiêu của bạn.
 
 ![article image](../media/2012956603297964167_2012950433593982977.png)
 
-**1) Tầm nhìn & Phản-tầm nhìn**
+**1) Tầm nhìn & Tầm nhìn đối nghịch**
 
-Hãy nhận thức tàn nhẫn về 2 việc:
+Hãy nhận thức một cách tàn khốc về 2 điều:
 
-- Thứ bạn không muốn
-- Chỗ bạn sẽ kết thúc nếu cứ thực hiện cùng các hành động
+- Điều bạn không muốn
+- Nơi bạn sẽ kết thúc nếu cứ tiếp tục làm những hành động như hiện tại
 
-Hãy quan sát đám đông và xem hành động vô thức dẫn tới đâu. Không đẹp đâu. Hãy ngồi với các suy nghĩ ở đây. Dễ biết thứ mình không muốn (từ trải nghiệm) hơn thứ mình muốn (từ trí tưởng tượng).
+Hãy quan sát đám đông và xem hành động vô thức dẫn tới đâu. Không đẹp đẽ gì đâu. Hãy ngồi lại với những suy nghĩ này. Biết điều mình không muốn thì dễ hơn (từ trải nghiệm) so với biết điều mình muốn (từ trí tưởng tượng).
 
-Vậy, hãy tạo một anti-vision cho tương lai.
+Vậy nên, hãy tạo một tầm nhìn đối nghịch cho tương lai của bạn.
 
-Ngồi với một cuốn sổ và đi vào cụ thể.
+Ngồi với một cuốn sổ và viết thật cụ thể.
 
-Viết ra mọi thứ bạn không muốn, và vì sao. Bạn nên bắt đầu cảm nhận sự khó chịu sâu này khi làm. Đừng ngừng viết cho tới khi cảm nhận được.
+Viết ra mọi điều bạn không muốn, và lý do vì sao. Bạn nên bắt đầu cảm thấy một sự khó chịu sâu sắc khi làm việc này. Đừng ngừng viết cho tới khi bạn cảm thấy nó.
 
-Với sự khó chịu đó, hãy nhỏ nhen. *Thật sự* nhỏ nhen. Viết đúng đời sẽ trông thế nào nếu bạn có thể tạo nó từ trắng. Nghĩ tới những mục tiêu lớn bạn luôn nghĩ tới việc đạt, nhưng đã đặt lên giá vì chúng không “hợp lý.”
+Với sự khó chịu đó, hãy trở nên nhỏ nhen. *Thật sự* nhỏ nhen. Viết ra chính xác cuộc đời bạn sẽ trông như thế nào nếu bạn có thể tạo ra nó từ đầu. Hãy nghĩ tới những mục tiêu lớn bạn luôn nghĩ tới việc đạt được, nhưng đã gác lên giá sách vì chúng không "hợp lý".
 
-Nếu bạn bè và gia đình nghĩ bạn sẽ không đạt những mục tiêu này, càng tốt.
+Nếu bạn bè và gia đình nghĩ bạn sẽ không đạt được những mục tiêu này, càng tốt.
 
-Trong cùng cuốn sổ ở trên, viết đúng việc bạn sẽ làm để đạt những thứ đó. Viết ra mọi thứ nhỏ bạn sẽ cần học. Từ trên xuống — tương lai lý tưởng tới bước chính xác phải thực hiện — hãy vẽ những gì cần được làm.
+Trong cùng cuốn sổ đó, hãy viết ra chính xác những gì bạn sẽ làm để đạt được những điều đó. Viết ra mọi điều nhỏ nhặt bạn sẽ cần học. Từ trên xuống dưới — từ tương lai lý tưởng tới bước đi chính xác bạn phải thực hiện — hãy vạch ra những gì cần làm.
 
-Thứ cuối bạn sẽ viết ra là tất cả sự xao nhãng tiềm năng đang đứng trên đường tới đời muốn.
+Điều cuối cùng bạn sẽ viết ra là tất cả những xao nhãng tiềm ẩn đang đứng chắn đường tới cuộc đời bạn muốn.
 
-Thành công ít liên quan tới việc kỷ luật, hơn là việc bỏ những sự xao nhãng làm kỷ luật khó.
+Thành công ít liên quan tới kỷ luật, mà liên quan nhiều hơn tới việc loại bỏ những xao nhãng khiến kỷ luật trở nên khó khăn.
 
 Tiếp theo, hãy biến mất.
 
-Không phải khỏi đời, mà khỏi thứ đang buộc bạn vào lối cũ.
+Không phải biến mất khỏi cuộc đời, mà biến mất khỏi những thứ đang trói bạn vào lối cũ.
 
-Những cái đó có thể là người, game, app. Dễ hơn khi bỏ hết cùng lúc rồi chịu đau, so với bảo mọi người kế hoạch của mình (rồi nghe ý kiến kiểu cua trong xô của họ).
+Đó có thể là con người, trò chơi, ứng dụng. Loại bỏ mọi thứ cùng lúc và chịu đựng nỗi đau sẽ dễ hơn là kể cho mọi người nghe kế hoạch của bạn (rồi phải nghe những ý kiến kiểu "cua trong giỏ" của họ).
 
-Nói cách khác, hãy phá cơn nghiện cảm giác tệ hại.
+Nói cách khác, hãy phá vỡ cơn nghiện cảm thấy tồi tệ.
 
-Thường vì dành thời gian và năng lượng cho những người, hoạt động, và thứ không quan tâm tới hạnh phúc của bạn.
+Cơn nghiện đó thường đến từ việc dành thời gian và năng lượng cho những người, hoạt động và thứ không quan tâm tới hạnh phúc của bạn.
 
-Bạn không cần giải thích mình.
+Bạn không cần phải giải thích về bản thân.
 
-**2) Tạo một hệ phân cấp mục tiêu**
+**2) Tạo một hệ thống phân cấp mục tiêu**
 
-Cái đầu khao khát trật tự.
+Tâm trí khao khát trật tự.
 
-Bạn cần tạo một khung tinh thần mới, có thể chạm vào bất kỳ lúc nào. Và nhớ, bạn cần bỏ năng lượng vào hệ thống sẽ tạo đời muốn, không thì cái đầu sẽ từ từ mất trật tự và hỗn loạn hơn, dù thích hay không.
+Bạn cần tạo ra một khuôn khổ tinh thần mới mà bạn có thể quay lại dùng bất cứ lúc nào. Và hãy nhớ: bạn cần bỏ năng lượng vào hệ thống sẽ tạo ra cuộc đời bạn muốn. Nếu không, tâm trí bạn sẽ từ từ trở nên mất trật tự và hỗn loạn hơn, dù bạn có thích hay không.
 
-Đó là việc ta đang làm ở đây.
+Đó là điều chúng ta đang làm ở đây.
 
-Ta đang tạo một khung không xuyên thủng được.
+Chúng ta đang tạo ra một khuôn khổ không thể xuyên thủng.
 
-Ta không đặt mục tiêu với hy vọng đạt chúng.
+Chúng ta không đặt mục tiêu với hy vọng sẽ đạt được chúng.
 
-Mục tiêu lớn dành cho *hướng.* Mục tiêu nhỏ dành cho *sự rõ ràng.* Bạn chỉ đang đưa ra một đoán có căn về con đường cần đi. Khi nói tới việc thật sự đi trên con đường đó, bạn sẽ cần thích nghi trong thời gian thực, đó là thứ ta sẽ học cuối cùng.
+Mục tiêu lớn là để *định hướng.* Mục tiêu nhỏ là để *rõ ràng.* Bạn chỉ đơn giản đang đưa ra một phỏng đoán có căn cứ về con đường bạn cần đi. Khi thật sự bước đi trên con đường đó, bạn sẽ cần thích nghi trong thời gian thực — điều chúng ta sẽ học cuối cùng.
 
-Bạn không cần động lực vô tận khi task trước mặt đơn giản tới mức ngốc, đến mức bạn không thể không hoàn thành nó.
+Bạn không cần động lực vô tận khi nhiệm vụ trước mặt đơn giản tới mức ngớ ngẩn, đến mức bạn không thể không hoàn thành nó.
 
-Hãy tách tầm nhìn thành những mảnh nhỏ.
+Hãy chia nhỏ tầm nhìn của bạn thành những mảnh nhỏ.
 
 Tạo một mục tiêu 10 năm.
 
-Rồi một mục tiêu 1 năm.
+Sau đó là mục tiêu 1 năm.
 
-Rồi một mục tiêu 1 tháng.
+Sau đó là mục tiêu 1 tháng.
 
-Rồi một mục tiêu 1 tuần.
+Sau đó là mục tiêu 1 tuần.
 
-Nhưng giờ ta cần thứ đáng để làm. Đó có lẽ là mảnh thiếu trong đời phần lớn người ta.
+Nhưng giờ chúng ta cần một thứ xứng đáng để làm. Đó có lẽ là mảnh ghép còn thiếu trong cuộc đời hầu hết mọi người.
 
-**3) Học dựa trên dự án**
+**3) Học qua dự án**
 
-Bạn biết thứ mình không muốn từ đời.
+Bạn biết điều mình không muốn từ cuộc đời.
 
-Bạn có một ý về thứ muốn từ đời.
+Bạn đã có ý tưởng về điều mình muốn từ cuộc đời.
 
-Giờ bạn cần thu *kỹ năng* và *kiến thức* bắc cầu giữa hai cái.
+Giờ bạn cần nắm được *kỹ năng* và *kiến thức* bắc cầu nối giữa hai điều đó.
 
-Làm sao bắt đầu chậm vào cái chưa biết, bằng cách có một cách sắp bất kỳ hỗn loạn tiềm năng nào trên đường?
+Làm sao để từ từ bước vào điều chưa biết, đồng thời có một cách để sắp xếp bất kỳ sự hỗn loạn tiềm ẩn nào trên đường đi?
 
-*Các dự án cá nhân.*
+*Những dự án cá nhân.*
 
-Cách tốt nhất để học là xây một dự án đời thật, và chỉ tìm thông tin khi cần. Lượng bạn học tương quan trực tiếp với lượng tiến bộ bạn làm trên dự án.
+Cách tốt nhất để học là xây dựng một dự án thực tế, và chỉ tìm kiếm thông tin khi bạn cần nó. Lượng bạn học được tỷ lệ trực tiếp với lượng tiến bộ bạn tạo ra trên dự án.
 
-Khi xem tutorial không ngừng, bạn đổ đầy cái đầu bằng tiếng ồn. Phần lớn thông tin đó bị lãng phí. Nó dẫn tới choáng, lo âu, và làm chậm tốc độ học. Khi tới lúc thật sự xây dự án, bạn cảm giác như chẳng học được gì, vì vẫn không biết phải làm gì. Tiêu thụ vô tận tạo lựa chọn vô tận. Ta không muốn vậy.
+Khi bạn xem hướng dẫn không ngừng, bạn nạp đầy tâm trí bằng tiếng ồn. Hầu hết thông tin đó bị lãng phí. Nó dẫn tới choáng ngợp, lo âu, và làm chậm tốc độ học của bạn. Khi đến lúc thật sự xây dựng dự án, bạn cảm thấy như mình chẳng học được gì, vì bạn vẫn không biết phải làm gì. Tiêu thụ vô tận tạo ra lựa chọn vô tận. Chúng ta không muốn điều đó.
 
-Ví dụ, hiếm người chỉ học Photoshop từ xem tutorial. Họ có một hình muốn tạo. Họ thử và thất bại, và từ thất bại đó, họ có thứ *cụ thể* để học, có thể áp *trực tiếp.* Không kiến thức nào bị lãng phí. Bạn thử, thất bại, rồi tìm thông tin cần đúng lúc cần.
+Ví dụ, hiếm khi có ai chỉ học Photoshop bằng cách xem hướng dẫn. Họ có một hình ảnh họ muốn tạo ra. Họ thử và thất bại. Và từ thất bại đó, họ có một thứ *cụ thể* để học, có thể áp dụng *trực tiếp.* Không kiến thức nào bị lãng phí. Bạn thử, thất bại, và tìm kiếm thông tin bạn cần ngay khi bạn cần nó.
 
-Với ai đang thắc mắc, một “dự án” có thể là bất cứ thứ gì. Sức khỏe có thể là một dự án. Business có thể là một dự án. Một dự án đơn giản là một cách có cấu trúc để đạt một mục tiêu, hoặc tiến về phía một mục tiêu.
+Với những ai đang thắc mắc, một "dự án" có thể là bất cứ thứ gì. Sức khỏe của bạn có thể là một dự án. Việc kinh doanh của bạn có thể là một dự án. Một dự án đơn giản là một cách có cấu trúc để đạt được một mục tiêu, hoặc tiến gần hơn tới một mục tiêu.
 
-Cây cầu giữa chỗ bạn đang đứng và chỗ muốn tới là một chuỗi dự án phản ánh giá trị bạn đã phát triển trong chính mình. Nếu muốn, bạn có thể biến dự án đó thành một sản phẩm, vì bạn đã giải một vấn đề trong đời mình, rồi giờ có thể giúp người khác làm tương tự. Một dự án chất lượng là tư cách duy nhất bạn cần để mở một business ngày nay, hoặc thậm chí được thuê bằng cách đăng về nó online, điều tuyệt vời nếu nghĩ rằng đó là một trong những lựa chọn cuối cùng còn lại, một khi mọi thứ bị tự động hóa khỏi tồn tại.
+Cầu nối giữa nơi bạn đang đứng và nơi bạn muốn tới là một chuỗi dự án phản ánh giá trị bạn đã phát triển trong chính mình. Nếu muốn, bạn có thể biến dự án đó thành một sản phẩm. Vì bạn đã giải quyết một vấn đề trong đời mình, và giờ có thể giúp người khác làm điều tương tự. Một dự án chất lượng là tư cách duy nhất bạn cần để bắt đầu một doanh nghiệp ngày nay, hoặc thậm chí để được tuyển dụng bằng cách đăng bài về nó trên mạng — một điều tuyệt vời, khi xét rằng đó là một trong những lựa chọn cuối cùng còn lại một khi mọi thứ bị tự động hóa tới mức không còn tồn tại.
 
 **Đây là cách bạn bắt đầu:**
 
-Chọn một thứ để xây, dịch kim về phía thứ muốn trong đời. Hãy nghĩ nó như một mục tiêu truyền thống, nhưng một dự án biến mục tiêu đó thành một hệ thống. Tạo một note và brain dump mọi thứ hiện ra trong đầu. Lưu 3–5 nguồn cảm hứng muốn bắt chước. Nghiên cứu những nguồn đó và tách cấu trúc của chúng. Outline dự án thành các phần, cột mốc, và những gì cần học.
+Chọn một thứ để xây dựng, thứ đưa bạn tiến gần tới điều bạn muốn trong đời. Hãy nghĩ về nó như một mục tiêu truyền thống, nhưng một dự án biến mục tiêu đó thành một hệ thống. Tạo một ghi chú và trút hết mọi thứ nảy ra trong đầu vào đó. Lưu 3–5 nguồn cảm hứng bạn muốn học theo. Nghiên cứu những nguồn đó và phân tích cấu trúc của chúng. Phác thảo dự án thành các phần, các cột mốc, và những gì bạn cần học.
 
-Giờ đã sẵn sàng bắt đầu, đừng bắt đầu học. Hãy bắt đầu với thứ bạn biết.
+Giờ bạn đã sẵn sàng bắt đầu, đừng bắt đầu bằng việc học. Hãy bắt đầu với những gì bạn đã biết.
 
-Học tới từ sự vật lộn, không phải sự nhớ. Bắt đầu dự án. Để nó phơi các lỗ trong kiến thức. Cố lần ra. Tìm câu trả lời khi cái đầu có khả năng nhớ nó cao nhất.
+Học hỏi đến từ sự vật lộn, không phải từ ghi nhớ. Hãy bắt đầu dự án. Để nó phơi bày những khoảng trống trong kiến thức của bạn. Cố gắng tự tìm ra. Tìm kiếm câu trả lời khi tâm trí bạn có khả năng ghi nhớ nó cao nhất.
 
-**4) Các task dịch đòn bẩy**
+**4) Những nhiệm vụ tạo đòn bẩy**
 
-Mỗi ngày, hãy hoàn thành ít nhất 1–3 task ưu tiên, dịch kim về phía hoàn thành dự án.
+Mỗi ngày, hãy hoàn thành ít nhất 1–3 nhiệm vụ ưu tiên giúp bạn tiến gần tới việc hoàn thành dự án.
 
-Đó là mảnh lời khuyên năng suất duy nhất bạn cần.
+Đó là lời khuyên năng suất duy nhất bạn cần.
 
-Một quy tắc ngón tay cái là thế này:
+Một quy tắc thực tế tốt là thế này:
 
-Sau 2 tuần, nếu chưa có tiến bộ đáng chú ý về phía mục tiêu, bạn không đang dịch đúng đòn bẩy. Bạn đang làm sai thứ gì đó. Phần lớn người sẽ không thú nhận điều đó, hoặc họ sẽ cố ý làm việc bận rộn để tránh tiến bộ, vì thầm họ muốn thất bại.
+Sau 2 tuần, nếu bạn chưa tạo ra tiến bộ đáng chú ý nào hướng về mục tiêu, bạn đang không tác động đúng đòn bẩy. Bạn đang làm sai điều gì đó. Hầu hết mọi người sẽ không thừa nhận điều đó. Hoặc họ sẽ cố ý làm những việc bận rộn để tránh tạo ra tiến bộ, vì trong thâm tâm họ muốn thất bại.
 
 Đó là một vấn đề còn lớn hơn.
 
-Cái đầu nhận ra các cơ hội để đạt mục tiêu, và nhiều người có một mục tiêu vô thức hoặc được lập trình sâu là ở lại nguyên. Họ muốn thất bại.
+Tâm trí bạn nhận ra những cơ hội để đạt được mục tiêu. Và nhiều người có một mục tiêu vô thức, hoặc được lập trình rất sâu, là giữ nguyên như cũ. Họ muốn thất bại.
 
-Tới giờ, khung chống xao nhãng của ta gồm tầm nhìn → anti-vision → hệ phân cấp mục tiêu → các dự án → các task dịch đòn bẩy.
+Tới nay, khuôn khổ chống xao nhãng của chúng ta gồm: tầm nhìn → tầm nhìn đối nghịch → hệ thống phân cấp mục tiêu → dự án → những nhiệm vụ tạo đòn bẩy.
 
-Điều này tạo một vòng phản hồi chặt, khuyến khích thêm trạng thái flow, sự hưởng thụ, và tiến bộ.
+Điều này tạo ra một vòng phản hồi chặt chẽ, khuyến khích thêm nhiều trạng thái dòng chảy, niềm vui và tiến bộ.
 
-Đó là nền. Đó là thứ đẩy bạn sâu hơn vào cái chưa biết.
+Đó là nền tảng. Đó là thứ đẩy bạn sâu hơn vào điều chưa biết.
 
-Cuối cùng, làm sao thật sự đi xuyên các cao, thấp, cảm xúc, và sự bất định trên đường?
+Cuối cùng, làm sao để thật sự vượt qua những lúc lên xuống, cảm xúc và sự không chắc chắn trên đường đi?
 
-## VI – Tiềm năng của bạn được quyết định bởi lượng sự bất định bạn sẵn sàng ôm
+## VI – Tiềm năng của bạn được quyết định bởi lượng bất định bạn sẵn sàng đón nhận
 
 Sự bất định là tín hiệu, không phải tiếng ồn.
 
-Bạn lẽ ra phải cảm giác lạc.
+Bạn *được phép* cảm thấy lạc lối.
 
-Bạn lẽ ra phải cảm giác choáng.
+Bạn *được phép* cảm thấy choáng ngợp.
 
-Bạn lẽ ra phải cảm giác chẳng biết mình đang làm gì.
+Bạn *được phép* cảm thấy mình không biết mình đang làm gì.
 
-Bạn kỳ vọng chuyện gì trên đời xảy ra khi quyết định đổi đời? Bạn nghĩ mọi kiến thức và kỹ năng khả thi sẽ được đổ vào đầu phút bạn cố làm một thứ sao?
+Bạn kỳ vọng điều gì trên đời sẽ xảy ra khi bạn quyết định thay đổi cuộc đời mình? Bạn nghĩ mọi kiến thức và kỹ năng có thể sẽ được đổ vào đầu bạn ngay khoảnh khắc bạn cố làm điều gì đó sao?
 
-Khi cam kết xây thứ của riêng mình, bạn cam kết một đời bất định, vì bạn cam kết một đời *học.*
+Khi bạn cam kết xây dựng thứ của riêng mình, bạn cam kết với một cuộc đời đầy bất định. Vì bạn cam kết với một cuộc đời *học hỏi.*
 
-Vấn đề là, những người thành công nhất không giật mình trước chuyện này. Họ không cảm nhận sự bất định như thứ nguy hiểm, nên phản ứng fight or flight không kêu. Họ có thể đi vào cái chưa biết với cái đầu rõ, cho phép ra quyết định đúng.
+Vấn đề là, những người thành công nhất không hề nao núng trước điều này. Họ không cảm nhận sự bất định như một thứ nguy hiểm, nên phản ứng chiến đấu hay bỏ chạy của họ không kích hoạt. Họ có thể bước vào điều chưa biết với một tâm trí tỉnh táo, cho phép họ đưa ra quyết định đúng đắn.
 
-Làm sao?
+Làm sao họ làm được?
 
-Vì họ nhận ra mọi lợi ích vượt bậc nằm ở khả năng *ôm, quản, và kéo dài* sự bất định. Họ nhận ra đời “chắc chắn” là đời ít thưởng nhất.
+Vì họ nhận ra mọi lợi ích vượt trội đều nằm ở khả năng *đón nhận, quản lý và mở rộng* sự bất định của họ. Họ nhận ra cuộc đời "chắc chắn" là cuộc đời ít được tưởng thưởng nhất.
 
-Một công việc thì chắc chắn. Phiếu lương phản ánh điều đó. Một business thì bất định, tùy mức bạn đang vận hành. Bắt đầu với một business địa phương, việc agency, freelance, hoặc thậm chí sản phẩm thông tin là mức một. Nó bất định, nhưng đơn giản, và bạn có một trần khoảng 1 tới 5 triệu đô một năm trước khi cần tăng cược thêm, bằng cách thuê một đội hoặc mở mô hình business sang thứ như software hoặc sản phẩm vật lý.
+Một công việc làm thuê thì chắc chắn. Bảng lương của bạn phản ánh điều đó. Một doanh nghiệp thì bất định, tùy thuộc vào cấp độ bạn đang vận hành. Bắt đầu với một doanh nghiệp địa phương, công việc agency, làm tự do, hay thậm chí sản phẩm thông tin là cấp độ một. Nó bất định, nhưng đơn giản. Và bạn có một trần khoảng 1 tới 5 triệu đô một năm, trước khi cần tăng mức cược lên cao hơn nữa bằng cách thuê một đội ngũ hoặc mở rộng mô hình kinh doanh sang thứ như phần mềm hay sản phẩm vật lý.
 
-Tương tự với đầu tư. Bạn có thể đầu tư tiền tiết kiệm vào một 401k “chắc chắn.” Đó là mức 1. Bạn có thể đầu tư vào thị trường chứng khoán. Đó là mức 2. Bạn có thể đầu tư vào business, Bitcoin, hoặc thậm chí những tài sản bất định hơn. Tự nhiên, những cái đó có lợi nhuận trên đầu tư cao nhất, nhưng cũng rủi ro cao nhất.
+Điều tương tự cũng đúng với đầu tư. Bạn có thể đầu tư tiền tiết kiệm vào một quỹ hưu trí 401k "chắc chắn". Đó là cấp độ 1. Bạn có thể đầu tư vào thị trường chứng khoán. Đó là cấp độ 2. Bạn có thể đầu tư vào doanh nghiệp, Bitcoin, hay những tài sản còn bất định hơn nữa. Đương nhiên, những thứ đó có lợi nhuận đầu tư cao nhất, nhưng cũng có rủi ro cao nhất.
 
-Người ta sợ sai đến mức họ phạm sai lầm lớn nhất trong tất cả: *không phạm sai lầm.*
+Người ta sợ mắc sai lầm tới mức họ mắc sai lầm lớn nhất trong tất cả: *không mắc sai lầm nào.*
 
-Hãy tưởng tượng một xe tự lái.
+Hãy tưởng tượng một chiếc xe tự lái.
 
-Suốt nhiều năm, nó đã nhận phản hồi tiêu cực, tinh chỉnh hệ thống định hình “cái đầu” của xe.
+Trong nhiều năm, nó đã nhận phản hồi tiêu cực, thứ tinh chỉnh hệ thống định hình nên "tâm trí" của chiếc xe.
 
-Nó có thể đi trên đường một cách dễ dàng, và có lẽ an toàn hơn một người đang lái.
+Nó có thể di chuyển trên đường một cách dễ dàng, và có lẽ còn an toàn hơn một con người đang lái xe.
 
-Dù ta thường không nghĩ vậy, xe tự lái đã phạm hàng triệu nếu không phải hàng tỷ sai lầm, trước khi thật sự có thể chạm một đích đáng kể.
+Dù chúng ta thường không nghĩ theo cách này, chiếc xe tự lái đã mắc hàng triệu, nếu không phải hàng tỷ, sai lầm trước khi thật sự có thể đến được một đích đến ý nghĩa.
 
-Tôi ước có thể bảo mọi người đọc bài này chỉ việc thấy thành công lần đầu họ bắt đầu làm việc về phía một mục tiêu. Nhưng nếu vậy, mục tiêu sẽ mất hết ý nghĩa.
+Tôi ước mình có thể nói với mọi người đọc bài này rằng họ sẽ thấy thành công ngay lần đầu tiên bắt đầu làm việc hướng về một mục tiêu. Nhưng nếu vậy, mục tiêu sẽ mất hết ý nghĩa.
 
-Mọi thứ ta vừa làm đều hữu ích, nhưng tôi không thể cầm tay bạn suốt quy trình, cũng không ai khác làm được.
+Mọi thứ chúng ta vừa làm đều hữu ích. Nhưng tôi không thể cầm tay bạn suốt quá trình, và cũng không ai khác có thể.
 
-Bạn phải đi qua đúng cùng quy trình như mọi người thành công khác.
+Bạn phải đi qua đúng quy trình như mọi người thành công khác.
 
-Bạn phải đầu tư vào danh mục thất bại của mình, cho tới khi đủ khả năng để thành công.
+Bạn phải đầu tư vào danh mục thất bại của mình, cho tới khi bạn đủ khả năng để thành công.
 
 – Dan

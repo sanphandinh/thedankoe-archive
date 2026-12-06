@@ -1,6 +1,6 @@
 ---
 title: "How to become so creative it feels illegal"
-title_vi: "Làm sao để sáng tạo đến mức gần như... quá lố"
+title_vi: "Sáng tạo đến mức tưởng như phạm pháp"
 english: "../articles/2026-03-25_how-to-become-so-creative-it-feels-illegal.md"
 id: "2036824811712942576"
 article_id: "2036821104418029568"
@@ -18,307 +18,307 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Làm sao để sáng tạo đến mức gần như... quá lố
+# Sáng tạo đến mức tưởng như phạm pháp
 
 ![Cover](../media/2036824811712942576_cover.jpg)
 
 [Đọc bản tiếng Anh](../articles/2026-03-25_how-to-become-so-creative-it-feels-illegal.md)
 
-Vài tuần gần đây, tôi thấy cái đầu như bị chiên chín.
+Mấy tuần gần đây, tôi thấy đầu óc mình như bị nướng chín.
 
-Bạn biết cảm giác đó. Cảm giác vừa chẳng nghĩ gì, vừa nghĩ hết mọi thứ cùng lúc.
+Bạn biết cảm giác đó mà. Cảm giác vừa chẳng nghĩ gì, vừa nghĩ đến mọi thứ cùng một lúc.
 
-Cảm giác khi bạn cố nghĩ, brainstorm, hoặc nghĩ ra một ý hay, mà chẳng có gì hiện ra, dù cố đến đâu.
+Cảm giác khi bạn cố suy nghĩ, cố động não hay cố nảy ra một ý tưởng hay, mà chẳng có gì hiện ra, dù cố đến đâu.
 
-Đây thiên về kiệt sức nhận thức hơn là cảm xúc. Tôi vẫn làm việc được, ừ, nhưng không cảm thấy mình còn rất... người.
+Đó là kiểu kiệt sức về nhận thức hơn là về cảm xúc. Tôi vẫn làm việc được, đúng vậy, nhưng tôi không thấy mình còn là con người cho lắm.
 
-Có thể là stress.
+Có thể là do căng thẳng.
 
-Có thể là quá nhiều AI (gần đây tôi đã kéo cần máy đánh bạc “vibe coding” khá nhiều).
+Có thể là do dùng AI quá nhiều (gần đây tôi chơi máy đánh bạc “vibe coding” hơi nhiều).
 
-Có thể là tụt khỏi routine viết (bắt nguồn từ việc dồn tiêu điểm sang các vấn đề khác của công ty, rồi dẫn tới thêm stress).
+Có thể là do tôi trượt khỏi thói quen viết (vì phải dồn sức sang các vấn đề khác của công ty, rồi lại càng căng thẳng hơn).
 
-Ý hay và việc viết, chỉ tháng trước, với tôi còn như trò trẻ. Tôi có thể ngồi xuống, viết hết mình, và *cảm giác* đó là chất lượng, gần tư duy gốc.
+Mới tháng trước thôi, ý tưởng hay và việc viết với tôi còn dễ như ăn kẹo. Tôi có thể ngồi xuống, viết hết mình và *cảm thấy* đó là những dòng chất lượng, gần như là tư duy nguyên bản.
 
-Càng kéo dài, cảm giác đó càng cộng dồn.
+Càng kéo dài, cảm giác đó càng nặng thêm.
 
-Sao mình viết không được? Ý tưởng đi đâu hết rồi? *Làm sao quay lại?*
+Sao tôi viết không nổi? Ý tưởng của tôi đi đâu hết rồi? *Làm sao để quay lại?*
 
 Đó là mục tiêu chính của lá thư này.
 
-Tôi muốn đưa cho cả bạn lẫn tôi một hướng dẫn giúp ta trở về trạng thái sáng tạo nhất, và điều đó rất quan trọng, như bạn sẽ thấy.
+Tôi muốn đưa cho cả bạn lẫn tôi một hướng dẫn giúp chúng ta trở lại trạng thái sáng tạo nhất. Và điều đó rất quan trọng, như bạn sẽ thấy.
 
-Mục tiêu thứ hai là chỉ cho bạn rằng, dù bạn không nghĩ mình là “người sáng tạo,” bạn vẫn có thể bước vào một trạng thái ý thức cực kỳ dễ chịu. Giống flow, nhưng có thể mạnh hơn. Bạn không tập trung vào việc lướt nhanh một đống việc. Thay vào đó, bạn nhìn thế giới theo một cách hoàn toàn khác, như con chó thấy cỏ lần đầu.
+Mục tiêu thứ hai của tôi là cho bạn thấy: dù bạn không nghĩ mình là “người sáng tạo”, bạn vẫn có thể bước vào một trạng thái ý thức cực kỳ dễ chịu. Giống trạng thái dòng chảy, nhưng có thể còn mạnh hơn. Bạn không tập trung để lướt cho xong một loạt công việc. Thay vào đó, bạn nhìn thế giới theo một cách hoàn toàn khác, như một chú chó lần đầu thấy cỏ.
 
-Mục tiêu thứ ba là đưa bạn một protocol 7 ngày. Nếu làm đúng từng chữ, bạn sẽ đi từ cảm giác cái đầu bị chiên tới cảm giác sống. Rất đơn giản. Bạn có thể khinh. Nhưng tôi khuyên bạn thử, vì phần lớn sẽ không thử. Dù đơn giản, nó sẽ khó làm, nhưng chất lượng công việc của bạn sẽ cải thiện rất mạnh.
+Mục tiêu thứ ba của tôi là đưa cho bạn một quy trình 7 ngày. Nếu bạn làm đúng y như vậy, bạn sẽ đi từ cảm giác đầu óc cháy khét tới cảm giác thật sự sống. Quy trình rất đơn giản. Bạn có thể cười khẩy. Nhưng tôi khuyên bạn nên thử, vì hầu hết mọi người sẽ không thử. Nó đơn giản, nhưng sẽ khó làm. Bù lại, chất lượng công việc của bạn sẽ cải thiện rõ rệt.
 
-Vì trong thế giới hôm nay, sự sáng tạo là tài nguyên khan hiếm nhất.
+Vì trong thế giới hôm nay, sự sáng tạo của bạn là tài nguyên khan hiếm nhất.
 
-Ai cũng xây được bất cứ thứ gì. Ai cũng nghĩ được bất cứ thứ gì. Ai cũng viết được bất cứ thứ gì. Người thắng trong business, viết, nghệ thuật, và chất lượng đời nói chung, như mọi khi, sẽ là những người đi con đường sáng tạo nhất. Con đường chẳng ai nghĩ tới để đi.
+Ai cũng xây được bất cứ thứ gì. Ai cũng nghĩ được bất cứ thứ gì. Ai cũng viết được bất cứ thứ gì. Những người sẽ thắng trong kinh doanh, viết lách, nghệ thuật và chất lượng cuộc sống nói chung, như mọi khi, sẽ là những người chọn được con đường sáng tạo nhất. Con đường không ai khác nghĩ tới.
 
-## I – Bạn không có ý tưởng vì nhiễu quá nhiều.
+## I – Bạn không có ý tưởng vì có quá nhiều nhiễu
 
 “Mình không phải người sáng tạo.”
 
-Câu nói đáng tiếc, và thường chưa được nghĩ thấu đó, khiến sáng tạo nghe như một dạng tài năng hoặc kỹ năng.
+Câu nói đáng tiếc, và thường được thốt ra mà không suy nghĩ kỹ đó, khiến sáng tạo nghe như một dạng tài năng hay kỹ năng nào đó.
 
-Theo một số cách, đúng là vậy, nhưng ở lõi, sáng tạo là một cách tồn tại tự nhiên. Nó là một trạng thái ý thức. Nó là một năng lực ai cũng có, nhưng năng lực đó *bị chôn theo thời gian.*
+Theo một nghĩa nào đó thì đúng là vậy. Nhưng ở cốt lõi, sáng tạo là một cách sống tự nhiên. Nó là một trạng thái ý thức. Nó là một năng lực ai cũng có, nhưng năng lực đó *bị chôn vùi dần theo thời gian.*
 
-Nó bị chôn thế nào?
+Nó bị chôn vùi như thế nào?
 
-Bằng bất cứ thứ gì làm hẹp cái đầu. Sáng tạo là một trạng thái rất mở, thư giãn, nơi bạn thấy những kết nối, pattern, và khả năng không hiện ra ngay. Đó là hành vi *nhận ra thứ chưa được nhận ra,* không giống thứ phần lớn người ta nghĩ sáng tạo là: tạo ra cái gì đó từ hư không.
+Bởi bất cứ thứ gì làm thu hẹp tâm trí bạn. Sáng tạo là một trạng thái rất cởi mở, thư giãn, nơi bạn thấy được những kết nối, mẫu hình và khả năng không hiện ra ngay trước mắt. Đó là việc *nhận ra điều chưa ai nhận ra*. Nó không giống điều hầu hết mọi người nghĩ về sáng tạo: tạo ra thứ gì đó từ hư không.
 
-Trong mắt tôi, có Ba Thứ Làm Hẹp Cái Đầu:
+Theo tôi, có Ba Thứ Làm Thu Hẹp Tâm Trí:
 
-**1) Conditioning là kẻ thù của sự ngạc nhiên.**
+**1) Sự khuôn mẫu hóa là kẻ thù của sự ngạc nhiên.**
 
 Khi nghĩ tới sáng tạo, bạn nghĩ tới trẻ con.
 
-Chúng nhìn thế giới bằng đôi mắt quá mới. Nếu một đứa trẻ bảo ChatGPT xây một thiết bị dịch chuyển tức thời để đưa bạn nó sang thiên hà khác, chẳng ai nhướn mày, nhưng nếu bạn làm vậy, người ta sẽ nghĩ bạn chỉ là thằng ngốc không hiểu “thế giới vận hành thế nào.”
+Chúng nhìn thế giới bằng đôi mắt còn rất mới. Nếu một đứa trẻ nhờ ChatGPT chế tạo thiết bị dịch chuyển tức thời để đưa bạn bè sang một thiên hà khác, chẳng ai chớp mắt. Nhưng nếu bạn làm vậy, người ta sẽ nghĩ bạn chỉ là một kẻ ngốc không hiểu “thế giới vận hành như thế nào”.
 
-Trẻ chưa nhận phản hồi tiêu cực cộng dồn từ bố mẹ, thầy cô, và bạn bè. Chúng chưa nội tâm hóa rằng mình *phải* hành xử theo một cách nhất định để khớp vào một xã hội gãy và chán.
+Trẻ con chưa nhận đủ phản hồi tiêu cực tích lũy từ cha mẹ, thầy cô và bạn bè. Chúng chưa ngấm vào người ý nghĩ rằng mình *phải* cư xử theo một cách nhất định để hòa nhập vào một xã hội hỏng hóc và nhàm chán.
 
 *Bạn phải đi học.*
 
-*Bạn phải cố hết sức để có một việc lương cao.*
+*Bạn phải cố hết sức để kiếm một công việc lương cao.*
 
-*Bạn phải ca ngợi vị Chúa này, và nếu không tuân, bạn sẽ xuống địa ngục.*
+*Bạn phải tôn thờ vị Thần này, và nếu không vâng lời, bạn sẽ xuống địa ngục.*
 
-Tới lúc phần lớn người ta 20 tuổi, họ giống hết mọi người khác. Cùng suy nghĩ, hành động, và kiểu niềm tin. Họ đang đi con đường đời được giao sẵn, chứ không phải con đường họ chọn để tạo.
+Đến lúc hầu hết mọi người bước sang tuổi 20, họ đã giống hệt mọi người khác. Cùng suy nghĩ, cùng hành động, cùng kiểu niềm tin. Họ đang đi trên con đường đời được chỉ định sẵn, thay vì con đường họ tự chọn và tự tạo ra.
 
-Sáng tạo đòi hỏi giữ niềm tin lỏng, và chơi với một ý mà không lập tức từ chối hay đóng đinh nó (như mọi người làm trên mạng xã hội, nơi chuyện đó kéo engagement và nuôi groupthink).
+Sáng tạo đòi hỏi bạn giữ niềm tin một cách lỏng lẻo. Bạn cần cân nhắc một ý tưởng mà không lập tức bác bỏ hay bêu xấu nó — như mọi người vẫn làm trên mạng xã hội, nơi cách làm đó kéo tương tác và nuôi dưỡng tư duy bầy đàn.
 
-**2) Đưa năng suất lên hàng ưu tiên là một cuộc chơi chắc thua.**
+2**) Đặt năng suất lên hàng đầu là một cuộc chơi chắc thua.**
 
-Khi công việc 9-5 thành chuyện thường trong thời công nghiệp hóa, năng suất thành giá trị cao nhất. Ai cũng thành chuyên gia chỉ học cách đặt một mảnh ghép, vì nếu họ hiểu cách giải cả bức tranh, họ sẽ là entrepreneur chứ không phải nhân viên.
+Khi công việc 9 giờ sáng đến 5 giờ chiều trở thành chuẩn mực trong thời công nghiệp hóa, năng suất trở thành giá trị cao nhất. Ai cũng trở thành chuyên gia chỉ biết đặt đúng một mảnh ghép. Vì nếu họ hiểu cách giải quyết toàn bộ bức tranh, họ đã là doanh nhân chứ không phải nhân viên.
 
-Hôm nay, ai cũng cảm giác mình đang tụt lại (và nếu thành thật, bạn sẽ không bao giờ bắt kịp trong một trò chơi không phải do bạn tạo. Sáng tạo là lối thoát duy nhất).
+Hôm nay, ai cũng cảm thấy mình đang tụt lại phía sau. Và nói thật, bạn sẽ không bao giờ đuổi kịp trong một cuộc chơi không phải do bạn tạo ra. Sáng tạo là lối thoát duy nhất.
 
-Bạn có một deadline vĩnh viễn, luôn lơ lửng.
+Bạn luôn có một hạn chót vĩnh viễn lơ lửng trên đầu.
 
-Một cái đầu đang stress chỉ lo sống sót, và bạn không thể thấy kết nối mới khi hệ thần kinh bị deadline thống trị.
+Một tâm trí căng thẳng chỉ lo sinh tồn. Và bạn không thể thấy những kết nối mới khi hệ thần kinh của bạn bị các hạn chót chi phối.
 
-Nếu đời bạn không được cấu trúc quanh tối ưu và hiệu suất (nói cách khác, nếu bạn không phải robot), mọi người nghĩ bạn vô dụng. Nhưng đúng là thứ sáng tạo đòi hỏi. Lang thang “vô dụng.” Sự chán thật sự. Tạo khoảng trống để ý đúng hiện ra, ý sẽ đưa bạn đi xa hơn nhiều so với đám productivity bros kẹt trong cùng cuộc đua với mọi người.
+Nếu cuộc sống của bạn không được sắp xếp quanh việc tối ưu và hiệu quả — nói cách khác, nếu bạn không phải là robot — mọi người sẽ nghĩ bạn vô dụng. Nhưng đó chính là điều sáng tạo đòi hỏi. Lang thang một cách “vô dụng”. Chán thật sự. Tạo khoảng trống để ý tưởng đúng xuất hiện, ý tưởng sẽ đưa bạn đi xa hơn nhiều so với đám “cuồng năng suất” đang kẹt trong cùng một cuộc đua với tất cả mọi người.
 
-Người lên lịch từng giờ không vấp phải thứ gì.
+Những người lên lịch cho từng giờ một sẽ không tình cờ vấp phải điều gì cả.
 
-Bản thân các ưu tiên đang can thiệp vào những điều kiện tư duy sáng tạo cần.
+Chính các ưu tiên đó đang cản trở những điều kiện mà tư duy sáng tạo cần.
 
-**3) Input vô hạn và thời gian xử lý bằng không.**
+**3) Đầu vào vô hạn và thời gian xử lý bằng không.**
 
-Metabolism của bạn chỉ nhanh được tới một mức.
+Quá trình trao đổi chất của bạn chỉ nhanh được tới một mức nào đó.
 
-Rõ ràng là nếu ăn quá nhiều, bạn bắt đầu thấy chậm và nhìn chậm.
+Rõ ràng, nếu bạn ăn quá nhiều, bạn bắt đầu thấy chậm chạp và trông cũng chậm chạp.
 
-Đúng, bạn béo.
+Đúng vậy, bạn béo lên.
 
-Nhưng phần lớn người ta không nhận ra điều này cũng áp vào cái đầu.
+Nhưng hầu hết mọi người không nhận ra điều này cũng đúng với tâm trí.
 
-Họ cảm giác nếu không tiêu thụ 10 podcast một tuần, họ sẽ không “theo kịp,” dù sự thật ngược lại. Metabolism tinh thần của họ không có thời gian tiêu hóa thông tin.
+Họ cảm thấy nếu không nghe 10 podcast mỗi tuần, họ sẽ không “theo kịp”. Dù sự thật ngược lại. Quá trình trao đổi chất tinh thần của họ không có thời gian tiêu hóa thông tin.
 
-Có lúc cho thông tin được chọn lọc, giúp nhen thêm ý, nhưng nếu không giữ dưới kiểm soát chặt, nó nguy hiểm rất nhanh.
+Có thời điểm dành cho thông tin được chọn lọc kỹ, giúp khơi thêm ý tưởng. Nhưng nếu không kiểm soát chặt chẽ, nó sẽ trở nên nguy hiểm rất nhanh.
 
-Sáng tạo hiếm khi là vấn đề input, nhưng nói vậy rồi, bạn chỉ nấu được với thứ trong tủ lạnh. Vấn đề là tủ lạnh của phần lớn người ta đang tràn kem và nước ngọt.
+Sáng tạo hiếm khi là vấn đề về đầu vào. Dù vậy, bạn chỉ nấu được với những gì có trong tủ lạnh. Vấn đề là tủ lạnh của hầu hết mọi người đang tràn ngập kem và nước ngọt.
 
-> À, nhân tiện, chúng tôi sắp làm một challenge nữa, đúng 2 tuần nữa bắt đầu.
+> À, nhân tiện, chúng tôi sắp tổ chức một thử thách nữa, bắt đầu đúng 2 tuần nữa.
 >
-> Tên nó: Build a 2-Hour Content System In 14 Days.
+> Tên thử thách là: Build a 2-Hour Content System In 14 Days.
 >
-> (Nó cũng đi kèm 14 prompt, mỗi ngày một cái, và không, chúng *không* viết content hộ bạn. Chúng tôi chưa tuyệt vọng tới mức đó.)
+> (Thử thách cũng đi kèm 14 gợi ý viết, mỗi ngày một cái. Và không, chúng *không* viết nội dung thay cho bạn. Chúng tôi chưa tuyệt vọng đến mức đó.)
 >
-> Đây là một challenge dày đặc, làm dòng sáng tạo chảy. Tới cuối, bạn sẽ có giọng riêng, một lô post mạng xã hội không phải slop, một newsletter/article đã được đánh bóng (nếu bạn từng muốn viết X Articles) mà bạn tự hào, và một kỹ năng AI sẽ không thay thế sớm.
+> Đây là một thử thách tập trung, giúp dòng chảy sáng tạo của bạn tuôn ra. Đến cuối, bạn sẽ có giọng văn riêng, một loạt bài đăng mạng xã hội không phải rác, một bản tin/bài viết hoàn chỉnh (nếu bạn từng muốn viết bài trên X) mà bạn tự hào, và một kỹ năng mà AI sẽ không thay thế được trong thời gian gần.
 >
 > [Tham gia ở đây để vào sớm.](https://stan.store/thedankoe/p/build-a-2hour-content-ecosystem-in-30-days)
 >
-> Giá early bird hết trong 3 ngày.
+> Giá ưu đãi cho người đăng ký sớm kết thúc trong 3 ngày.
 
-## II – Bạn không chán. Bạn đang bị kích thích quá mức.
+## II – Bạn không chán, bạn đang bị kích thích quá mức
 
-“Dan, mình *chán suốt,* mà mình không sáng tạo.”
+“Dan, mình *chán suốt* mà mình đâu có sáng tạo.”
 
-Bị kích thích mãn tính và caffeine quá liều không phải là chán. Bạn đã bị chiên tới mức đi hết đầu kia, rồi gắn cái đó với chán, vì đã quen với cảm giác hưng phấn tới mức chính sự hưng phấn cũng thành chán. Đúng nghĩa đen, bạn không thể đi xa hơn nữa, phải quay lại hướng kia.
+Bị kích thích quá mức mãn tính và nạp quá nhiều caffeine không phải là chán. Bạn đã cháy khét đến mức đi vòng qua đầu bên kia, rồi gắn nhãn cảm giác đó là chán, vì bạn đã quen với sự hưng phấn đến mức chính sự hưng phấn cũng trở nên nhàm chán. Theo đúng nghĩa đen, bạn không thể đi xa hơn nữa. Bạn buộc phải quay lại theo hướng ngược lại.
 
-Sự chán thật sự (sau giai đoạn cai) làm vài việc.
+Sự chán thật sự (sau giai đoạn cai) làm được vài điều.
 
-**1) Chán là cổng vào sự mới.**
+**1) Sự chán mở ra cánh cửa dẫn tới điều mới mẻ.**
 
-Carl Jung, ông tổ tâm lý học, nhấn mạnh tầm quan trọng của *shadow work* — đối diện những khía cạnh khó chịu của bản thân mà ta thường tránh.
+Carl Jung, nhà tâm lý học kỳ cựu, luôn nhấn mạnh tầm quan trọng của *shadow work* (làm việc với phần bóng tối trong mình) – đối diện với những khía cạnh khó chịu của bản thân mà chúng ta thường né tránh.
 
-Ngồi với sự chán làm đúng việc đó.
+Ngồi lại với sự chán cũng làm đúng điều đó.
 
-Nó kích hoạt những insight đột phá khi cái đầu lý tính ngừng cố giải hết mọi thứ.
+Nó kích hoạt những nhận thức đột phá khi tâm trí duy lý ngừng cố giải quyết mọi thứ.
 
-Nó lộ những ham muốn chân thật nằm dưới conditioning bên ngoài.
+Nó để lộ những ham muốn chân thật của chúng ta, nằm bên dưới lớp khuôn mẫu từ bên ngoài.
 
-Nó dựng bối cảnh cho 3 trigger của flow, khiến bạn dễ bước vào một mùa học và xây dữ dội:
+Nó tạo bối cảnh cho 3 yếu tố kích hoạt trạng thái dòng chảy, khiến bạn dễ bước vào một giai đoạn học hỏi và xây dựng mãnh liệt:
 
-- **Deep embodiment** — hiện diện với sự khó chịu
-- **Novelty** — sự chán buộc bạn tìm kích thích mới, lành hơn
-- **Unpredictability** — không biết thứ gì sẽ hiện ra từ khoảng trống
+- **Hiện diện sâu trong cơ thể** – có mặt trọn vẹn với sự khó chịu
+- **Điều mới mẻ** – sự chán buộc bạn tìm kiếm kích thích mới, lành mạnh hơn
+- **Tính khó đoán** – không biết điều gì sẽ xuất hiện từ khoảng trống
 
-Nếu bạn không biết nên làm gì trong đời, có lẽ bạn nên chẳng làm gì.
+Nếu bạn không biết nên làm gì với cuộc đời mình, có lẽ bạn nên không làm gì cả.
 
-Không phải cái “chẳng làm gì” mặc định mọi người rơi vào, mà *thật sự* chẳng làm gì.
+Không phải kiểu “không làm gì” mặc định mà mọi người vẫn rơi vào. Mà là *thật sự* không làm gì cả.
 
-**2) Não sẽ upregulate thụ thể dopamine khi bị thiếu.**
+**2) Bộ não sẽ tăng độ nhạy của các thụ thể dopamine khi bị tước đoạt**.
 
-*Hedonic adaptation* — thích nghi khoái lạc — là thermostat tâm lý của bạn.
+*Thích nghi khoái lạc* là bộ điều nhiệt tâm lý của bạn.
 
-Dù nhiệt độ lên cao hay xuống thấp, nó luôn cố quay về điểm đặt.
+Dù nhiệt độ lên cao hay xuống thấp đến đâu, nó luôn cố quay về điểm đã đặt sẵn.
 
-Điều này tạo ra thứ các nhà tâm lý gọi là “hedonic treadmill” — máy chạy bộ khoái lạc. Bạn luôn chạy về nguồn vui tiếp theo, nhưng sự thỏa mãn không bao giờ bền. Mỗi trải nghiệm thành “bình thường mới,” đòi kích thích mạnh hơn để đạt cùng cao trào cảm xúc.
+Điều này tạo ra thứ các nhà tâm lý học gọi là “vòng quay khoái lạc”. Bạn luôn chạy về phía nguồn vui tiếp theo, nhưng sự thỏa mãn không bao giờ kéo dài. Mỗi trải nghiệm trở thành mức bình thường mới của bạn. Bạn cần kích thích mạnh hơn để đạt được cùng một mức hưng phấn cảm xúc.
 
-Nhưng khi bạn tự thiếu vui, điều ngược lại xảy ra. Máy chạy bộ khoái lạc đảo chiều.
+Nhưng khi bạn tự tước đi niềm vui của mình, điều ngược lại xảy ra. Vòng quay khoái lạc đảo chiều.
 
-Chậm thôi, rồi nhanh, những niềm vui đơn giản lại dễ chịu. Bạn trải nghiệm thứ Phật giáo gọi là *beginner’s mind* — tâm người mới bắt đầu.
+Chậm rãi, rồi nhanh dần, những niềm vui đơn giản lại trở nên dễ chịu. Bạn trải nghiệm điều Phật giáo gọi là *tâm của người mới bắt đầu.*
 
-Bạn nhận ra chi tiết trên bầu trời khi đi bộ ngoài trời. Bạn nhận ra thoáng hương rosemary trong bữa ăn được nấu kỹ. Đời thành điện, như lẽ ra phải vậy.
+Bạn nhận ra chi tiết trên bầu trời khi đi dạo bên ngoài. Bạn nhận ra thoang thoảng hương thảo trong một bữa ăn được nấu kỹ. Cuộc sống trở nên sống động, như nó vốn phải vậy.
 
-**3) Bạn không cần động lực, bạn cần sự rõ ràng.**
+**3) Bạn không cần động lực, bạn cần sự rõ ràng**.
 
 > All of humanity’s problems stem from man’s inability to sit quietly in a room alone.
 >
-> (Mọi vấn đề của nhân loại bắt nguồn từ việc con người không ngồi yên một mình trong một căn phòng được.)
+> (Mọi vấn đề của nhân loại đều bắt nguồn từ việc con người không thể ngồi yên một mình trong một căn phòng.)
 >
 > – Naval Ravikant
 
-Sự chán tạo khoảng trống cho sensemaking. Tức là, *xử lý và tích hợp trải nghiệm.* Sự tiêu hóa mà phần lớn người ta không nhận ra là quan trọng.
+Sự chán tạo khoảng trống để bạn hiểu và sắp xếp lại trải nghiệm. Tức là *xử lý và tích hợp trải nghiệm.* Đó là quá trình tiêu hóa mà hầu hết mọi người không nhận ra là quan trọng.
 
-Trong Thời Thông tin, công nghệ hiện đại tạo ra “context collapse” — sự sụp ngữ cảnh. Não ta chỉ xử lý được khoảng 50 bit thông tin mỗi giây qua sự chú ý có ý thức.
+Trong Thời đại Thông tin, công nghệ hiện đại tạo ra “sự sụp đổ ngữ cảnh”. Bộ não của chúng ta chỉ xử lý được khoảng 50 bit thông tin mỗi giây qua sự chú ý có ý thức.
 
-Khi bạn tự thiếu tới mức chán, bạn gần như bị buộc phải đối diện mọi vấn đề đã bị dìm xuống suốt nhiều năm.
+Khi bạn tự tước đoạt đến mức chán, bạn gần như buộc phải đối diện với mọi vấn đề mình đã kìm nén suốt nhiều năm.
 
-Bạn cần ngồi, và nhận ra chuyện gì xảy ra trong đầu.
+Bạn cần ngồi xuống và quan sát điều gì đang xảy ra trong tâm trí mình.
 
-Sẽ đau, nhưng nếu ngồi với nó đủ lâu, bạn sẽ nhận một cú rõ ràng, phóng bạn vào một pha đời mới.
+Sẽ đau đấy. Nhưng nếu bạn ngồi lại với nó đủ lâu, bạn sẽ nhận được một luồng sáng rõ ràng, phóng bạn vào một giai đoạn mới của cuộc đời.
 
-Qua hỗn loạn, hoặc qua một sự đổi góc nhìn về hỗn loạn, trật tự hiện ra.
+Qua hỗn loạn, hoặc qua một cách nhìn mới về hỗn loạn, trật tự sẽ xuất hiện.
 
-## III – Protocol 7 ngày để chậm lại, chết tiệt (làm sao để thấy mình sống lại)
+## III – Quy trình 7 ngày để chậm lại, chết tiệt (cách để thấy mình sống lại)
 
 Được rồi, bạn hiểu rồi.
 
-Sáng tạo là thứ tuyệt, và có lẽ bạn nên ưu tiên nó hơn.
+Sáng tạo là một điều tuyệt vời, và có lẽ bạn nên ưu tiên nó nhiều hơn.
 
-Nhưng làm sao?
+Nhưng làm thế nào?
 
-À, ta nhìn *vấn đề* (bị kích thích quá mức, cam kết quá tải, đầu óc phình lên) rồi thiết kế một *hệ thống* dẫn tới việc giảm những thứ đó. Đó là việc bạn làm khi thứ gì đó không chạy tốt, nhưng khi đang kẹt trong trạng thái đầu hẹp này, đã khó xác định vấn đề là gì, lại càng khó đổi hành vi. Đó là lý do một lá thư như thế này có ích. Nó soi một tia ý thức (bạn không thể hỏi ChatGPT thứ mình không nghĩ tới để hỏi).
+Chúng ta nhìn vào *vấn đề* (bị kích thích quá mức, cam kết quá nhiều, đầu óc phình to vì quá tải) và thiết kế một *hệ thống* giúp giảm bớt những điều đó. Đó là việc bạn làm khi có gì đó không ổn. Nhưng khi bạn đang kẹt trong trạng thái đầu óc hẹp hòi này, việc xác định vấn đề của mình đã khó, thay đổi hành vi còn khó hơn. Đó là lý do một lá thư như thế này có ích. Nó rọi một tia ý thức vào vấn đề (bạn không thể hỏi ChatGPT điều bạn không nghĩ tới để hỏi).
 
-Giờ thì, ta không cần một “dopamine detox” đầy đủ ở đây, nhưng ta cần cam kết.
+Ở đây, chúng ta không cần một đợt “cai dopamine” toàn diện. Nhưng chúng ta cần cam kết.
 
 Như tôi đã nói, việc này rất đơn giản.
 
-Điều đó sẽ khiến người ta nghĩ mình “trên” nó, rồi không thử. Tôi cực không khuyến khích cách nghĩ đó. Đó là một lý do bạn không sáng tạo lắm.
+Điều đó sẽ khiến nhiều người nghĩ mình ở trên tầm này và không thèm thử. Tôi cực kỳ không khuyến khích cách nghĩ đó. Đó là một lý do khiến bạn không sáng tạo cho lắm.
 
-**Ngày 1–2: Giảm input thật nhanh**
+**Ngày 1-2: Cắt giảm đầu vào thật nhanh**
 
-Đây tương đương intermittent fasting, nhưng cho cái đầu.
+Việc này giống như nhịn ăn gián đoạn, nhưng dành cho tâm trí.
 
-Tất cả những điều này đều quan trọng, không sao nếu cảm giác chưa “đúng.”
+Tất cả những điều này đều quan trọng. Không sao nếu cảm giác chưa đúng lắm.
 
-- **Đặt các timeblock chặt cho ngày làm việc.** Nếu được, giới hạn làm việc 4 giờ một ngày trong tuần này. Nếu không được, không sao. Đặt một báo thức đánh dấu lúc kết thúc. Khi nó kêu, bạn *xong.* Không có “thêm một việc cuối.” Việc của bạn là *đừng* nghĩ về công việc hay năng suất khi không đang làm. Bạn đang luyện kỹ năng để một thứ cảm giác chưa xong, mà không lo âu.
-- **Cắt nguồn input chính.** Như đồ ăn vặt trong tủ lúc đêm, chọn một nguồn bạn với tay nhiều nhất, một cách vô thức. Có thể là podcast lúc đi làm, lướt trước khi ngủ, hoặc tin tức buổi sáng. Thay bằng *không gì.* Ngồi trong im lặng. Lắng nghe một ý.
-- **Đi bộ.** Không phải vì nó sẽ làm điều gì thần kỳ, mà vì ý tưởng bị bắt khi đang chuyển động. Không đeo tai nghe. Chết tiệt, thậm chí để điện thoại ở nhà. Buổi đi bộ này sẽ chẳng làm được nhiều, vì có thể là lần đầu, nhưng hãy tin quy trình.
+- **Áp các khung giờ chặt chẽ cho ngày làm việc của bạn.** Nếu có thể, hãy giới hạn công việc ở mức 4 giờ mỗi ngày trong tuần này. Nếu không thể, cũng không sao. Hãy đặt báo thức đánh dấu giờ kết thúc. Khi báo thức kêu, bạn *xong việc.* Không có “thêm một việc cuối cùng”. Nhiệm vụ của bạn là *không* nghĩ về công việc hay năng suất khi bạn không làm việc. Bạn đang rèn kỹ năng để một việc còn dang dở mà không lo âu.
+- **Cắt bỏ nguồn đầu vào chính của bạn.** Giống như đồ ăn vặt trong tủ vào ban đêm, hãy chọn nguồn bạn tìm tới nhiều nhất một cách vô thức. Đó có thể là podcast trên đường đi làm, việc lướt điện thoại trước khi ngủ, hay tin tức buổi sáng. Hãy thay nó bằng *không có gì cả.* Ngồi trong im lặng. Lắng nghe xem có ý tưởng nào xuất hiện không.
+- **Đi dạo**. Không phải vì nó sẽ làm điều gì kỳ diệu, mà vì ý tưởng thường đến khi bạn đang vận động. Không đeo tai nghe. Thậm chí, hãy để điện thoại ở nhà. Buổi đi dạo này sẽ không giúp bạn nhiều, vì có thể đây là lần đầu tiên, nhưng hãy tin vào quy trình.
 
-Thế thôi. Ba thay đổi đơn giản.
+Chỉ vậy thôi. Ba thay đổi đơn giản.
 
-Về tâm lý, việc bỏ input liên tục cho phép default mode network của não (hệ thống “lang thang” của não) được kích. Đây là mạng chịu trách nhiệm cho insight ngẫu nhiên, tự phản chiếu, và tưởng tượng tương lai.
+Về mặt tâm lý, việc loại bỏ đầu vào liên tục cho phép mạng lưới mặc định của bộ não (hệ thống “lang thang” của não) hoạt động. Đây là mạng lưới chịu trách nhiệm cho những nhận thức ngẫu nhiên, việc tự nhìn lại bản thân và việc tưởng tượng tương lai.
 
-Nó không thể hoạt động khi bạn đang tiêu thụ.
+Nó không thể hoạt động khi bạn đang liên tục tiếp nhận thông tin.
 
-**Ngày 3–4: Tiêu hóa thứ đã có sẵn**
+**Ngày 3-4: Tiêu hóa những gì đã có sẵn**
 
-Giờ đã tạo khoảng trống, mọi thứ sẽ bắt đầu nổi lên.
+Giờ bạn đã tạo ra khoảng trống, mọi thứ sẽ bắt đầu nổi lên.
 
-Những suy nghĩ chưa xong, cảm xúc bị dìm, kết nối ngẫu nhiên, và những ý bạn quên là còn tồn tại. Cái đầu cuối cùng có thời gian phá vỡ những gì nó đã gom, nhưng chẳng làm gì với chúng.
+Những suy nghĩ dang dở, cảm xúc bị kìm nén, những kết nối ngẫu nhiên và những ý tưởng bạn quên mất là chúng tồn tại. Tâm trí bạn cuối cùng cũng có thời gian phân rã những gì nó đã thu thập mà chưa làm gì với chúng.
 
-Trong pha này (và khi vẫn giữ những gì đã làm ở ngày 1 và 2), ta sẽ luyện việc nhận ra những lớp sâu hơn của thực tại.
+Trong giai đoạn này (và vẫn duy trì những gì bạn đã làm ở ngày 1 và 2), chúng ta sẽ luyện cách nhận ra những lớp sâu hơn của thực tại.
 
-- **Đọc một chương sách, thật chậm.** Bạn không cố đọc xong hay học được gì, mà chỉ cố nhận ra khi một câu khiến bạn dừng lại và nghĩ. Khi điều đó xảy ra, đặt sách xuống. Ngồi với lý do dòng đó chạm bạn. Trong mắt tôi, đây là cách đọc tốt nhất. Đừng cố đọc xong một cuốn cho nhanh, chỉ lấy thứ bạn cần rồi đặt xuống. Một ý đó sẽ tác động bạn nhiều hơn cả cuốn sách.
-- **Ngồi với không gì trong 10 phút.** Bạn có thể gọi là thiền, được, nhưng tôi không muốn bạn dùng app thiền hay bất kỳ kỹ thuật thở có hướng dẫn nào. Chỉ ngồi đâu đó và để cái đầu làm bất cứ thứ gì nó muốn. Lúc đầu sẽ loạn, nhưng đó là sự tiêu hóa đang xảy ra. Đừng làm gì với nó. Chỉ ngồi.
-- **Tiếp tục đi bộ.** Cùng luật, không tai nghe hay bất kỳ kích thích nào. Nhưng lần này, hãy cố *thật sự nhìn* mọi thứ. Bạn đã đi qua những thứ này hàng trăm lần, nhưng đã nhận ra chi tiết trên vỉa hè, cấu trúc nhánh cây, hay sự mênh mông của bầu trời chưa? Tôi cá lần đi bộ trước bạn thậm chí không ngẩng lên.
+- **Đọc một chương sách thật chậm.** Bạn không cố đọc cho xong, cũng không cố học điều gì. Bạn chỉ cố nhận ra khi một câu khiến bạn dừng lại và suy nghĩ. Khi điều đó xảy ra, hãy đặt sách xuống. Ngồi lại với lý do vì sao câu đó chạm tới bạn. Theo tôi, đây là cách đọc tốt nhất. Đừng cố đọc xong một cuốn sách thật nhanh. Chỉ cần lấy điều bạn cần rồi đặt nó xuống. Một ý tưởng đó sẽ tác động tới bạn nhiều hơn cả cuốn sách.
+- **Ngồi yên với không có gì trong 10 phút.** Bạn có thể gọi đó là thiền, cũng được. Nhưng tôi không muốn bạn dùng ứng dụng thiền hay bất kỳ kỹ thuật thở có hướng dẫn nào. Chỉ cần ngồi ở đâu đó và để tâm trí làm bất cứ điều gì nó muốn. Lúc đầu sẽ rất hỗn loạn, nhưng đó là quá trình tiêu hóa đang diễn ra. Đừng làm gì với nó cả. Chỉ cần ngồi.
+- **Tiếp tục đi dạo.** Vẫn những quy tắc cũ: không tai nghe, không kích thích nào. Nhưng lần này, hãy cố *thật sự nhìn* mọi thứ. Bạn đã đi qua những thứ này hàng trăm lần, nhưng bạn có nhận ra chi tiết trên vỉa hè, cấu trúc của các cành cây, hay sự bao la của bầu trời không? Tôi cá là lần đi dạo trước bạn thậm chí không ngẩng đầu lên.
 
-Điều ta đang cố làm là nới tay khỏi tiềm thức (thứ chịu trách nhiệm làm việc nền, rồi đẩy những khoảnh khắc “aha” lên). Bước ra khỏi công việc hướng tới task là cách tốt nhất để làm việc này.
+Điều chúng ta đang cố làm là nới lỏng sự kiểm soát lên tiềm thức của bạn (thứ chịu trách nhiệm làm việc trong nền và đẩy những khoảnh khắc “à há!” lên bề mặt). Bước ra khỏi công việc hướng tới nhiệm vụ là cách tốt nhất để làm điều này.
 
-Và nếu những khoảnh khắc insight đó dẫn tới một ý cho phép bạn làm việc tốt hơn, có leverage cao hơn, thì chẳng phải bạn đang làm được nhiều hơn bằng cách *không* làm việc sao?
+Và nếu những khoảnh khắc sáng tỏ đó dẫn tới một ý tưởng giúp bạn làm việc tốt hơn, với đòn bẩy cao hơn, thì chẳng phải bạn đang làm được nhiều hơn bằng cách *không* làm việc sao?
 
-**Ngày 5–6: Quan tâm lại đời**
+**Ngày 5-6: Quan tâm trở lại tới cuộc sống**
 
-Có thứ tôi thường nghĩ:
+Có một điều tôi thường nghĩ tới:
 
-Khi người ta nói họ “chẳng thấy gì thú vị,” tôi tự hỏi họ đã thật sự nhìn quanh chưa. *Mọi thứ đều thú vị.*
+Khi mọi người nói họ “không thấy gì thú vị”, tôi tự hỏi liệu họ đã thật sự nhìn quanh chưa. *Mọi thứ đều thú vị.*
 
-Cái đầu bạn chỉ đang bị chiếm bởi những thứ vô nghĩa tới mức bạn không nhận ra.
+Tâm trí bạn chỉ đang bị chiếm bởi quá nhiều thứ vô nghĩa tào lao, đến mức bạn không nhận ra điều đó.
 
-Tới lúc này, sương mù tinh thần lẽ ra đang nhấc lên. Bạn thấy sắc hơn một chút, màu sắc sống hơn, cuộc trò chuyện thú vị hơn, và những thứ nhỏ lại cảm giác có ý nghĩa. Bạn bước ra ngoài và cuối cùng lại chỉ thưởng thức một hơi không khí trong.
+Đến lúc này, sương mù trong đầu bạn hẳn đang tan dần. Bạn thấy mình sắc bén hơn một chút, màu sắc sống động hơn, các cuộc trò chuyện thú vị hơn, và những điều nhỏ bé lại có ý nghĩa. Bạn bước ra ngoài và cuối cùng lại tận hưởng được một hơi thở không khí trong lành.
 
-- **Tin rằng ý tưởng sẽ quay lại.** Chống cái thôi thúc ghi chú hết mọi thứ. Nếu quan trọng, nó sẽ tự tìm đường tới bạn. Khi có một suy nghĩ thú vị, hãy để nó diễn ra. Ở lại trong dòng ý thức đó. Đừng với điện thoại. Trong một thế giới nơi người ta không tin cái đầu của chính mình, hãy học tin cái đầu của bạn.
-- **Có một cuộc trò chuyện *thật*.** Không phải “bắt chuyện” 5 phút trước cuộc họp tiếp. Không phải “networking” để tạo kết nối business. Ta đang cố không biểu diễn ở đây. Lắng nghe góc nhìn của người khác, và cố hiện diện hết mức có thể. Não bạn có thể sẽ sáng lên.
-- **Kéo dài buổi đi bộ.** Bạn có thể thấy mình không muốn dừng.
+- **Tin rằng ý tưởng sẽ quay lại.** Hãy cưỡng lại thôi thúc ghi chép mọi thứ. Nếu nó quan trọng, nó sẽ tự tìm đường quay lại với bạn. Khi bạn có một suy nghĩ thú vị, hãy để nó diễn ra trọn vẹn. Ở lại trong dòng ý thức đó. Đừng với lấy điện thoại. Trong một thế giới nơi mọi người không tin vào tâm trí của chính mình, hãy học cách tin vào tâm trí của bạn.
+- **Có một cuộc trò chuyện *thật sự***. Không phải kiểu “hỏi thăm xã giao” 5 phút trước cuộc họp tiếp theo. Không phải “kết nối” để tạo quan hệ kinh doanh. Ở đây chúng ta cố không diễn. Hãy lắng nghe góc nhìn của người khác và cố hiện diện hết mức có thể. Bộ não bạn có thể sẽ bừng sáng.
+- **Kéo dài buổi đi dạo.** Bạn có thể thấy mình không muốn dừng lại.
 
-Trong pha này, thụ thể dopamine của bạn đang nhạy lại. Bạn bắt đầu làm một thứ vì nó vốn thú vị, đây là một chỉ báo cực mạnh cho output sáng tạo, và dẫn thẳng vào ngày 7.
+Trong giai đoạn này, các thụ thể dopamine của bạn đang nhạy trở lại. Bạn bắt đầu làm một việc vì nó vốn thú vị. Đó là dấu hiệu rất mạnh cho sản lượng sáng tạo, và nó dẫn thẳng tới ngày 7.
 
-**Ngày 7: Tạo với những gì đã hiện ra**
+**Ngày 7: Sáng tạo với những gì đã xuất hiện**
 
-Phần lớn người ta cố sáng tạo từ trạng thái kiệt, rồi thắc mắc vì sao mọi thứ cảm giác bị ép.
+Hầu hết mọi người cố sáng tạo từ trạng thái cạn kiệt, rồi tự hỏi vì sao mọi thứ đều gượng ép.
 
-Tôi biết cảm giác này rõ. Tôi viết newsletter gần như mỗi tuần suốt 5 năm qua. Nhưng tháng vừa rồi, tôi không tìm ra thứ để viết. Cảm giác bị ép. Tôi đã tụt khỏi cách sống sáng tạo.
+Tôi biết rõ cảm giác này. Tôi đã viết một bản tin gần như mỗi tuần trong suốt 5 năm qua. Nhưng tháng vừa rồi, tôi không tìm được gì để viết. Mọi thứ đều gượng ép. Tôi đã trượt khỏi lối sống sáng tạo.
 
-Giờ đã dành sáu ngày tạo khoảng trống, xử lý, và để các kết nối hình thành, bạn có thể tạo từ sự dư dả, chứ không từ nghĩa vụ.
+Giờ chúng ta đã dành sáu ngày để tạo khoảng trống, xử lý và để các kết nối hình thành, bạn có thể sáng tạo từ sự dư dả thay vì từ nghĩa vụ.
 
-- Làm một thứ không có kế hoạch. Viết, vẽ, thu một voice note 20 phút, hoặc nấu không theo công thức. Luật duy nhất là không có luật. Không tư duy chiến lược, không cố tìm góc hoàn hảo. Bắt một sợi chỉ rồi đi theo nó.
-- Đừng chia sẻ. Tôi biết chuyện này trái với điều tôi thường rao, nhưng ta cần nhớ cảm giác không để những ý kiến thầm lặng ảnh hưởng hướng đi của mình. Hãy nhận ra cảm giác đã làm ra một thứ là của mình.
+- Làm một thứ gì đó mà không có kế hoạch. Viết, vẽ, ghi âm một đoạn thoại 20 phút, hoặc nấu ăn không theo công thức. Quy tắc duy nhất là không có quy tắc. Không tư duy chiến lược, không cố tìm góc hoàn hảo. Hãy bắt đầu một sợi chỉ và đi theo nó.
+- Đừng chia sẻ nó. Tôi biết điều này trái với những gì tôi thường rao giảng. Nhưng chúng ta cần nhớ lại cảm giác không để những ý kiến thầm lặng chi phối hướng đi của mình. Hãy để ý cảm giác khi làm ra một thứ là của mình.
 
-Sau ít nhất 24 giờ, nếu muốn quay lại và đăng nó đâu đó, mặc bạn.
+Sau ít nhất 24 giờ, nếu bạn muốn quay lại với nó và đăng ở đâu đó, cứ tự nhiên.
 
-Nếu bạn không biết đăng hay tạo gì, nhắc lại, [challenge hệ thống viết / content](https://stan.store/thedankoe/p/build-a-2hour-content-ecosystem-in-30-days) sắp bắt đầu.
+Nếu bạn không biết nên đăng hay tạo gì, thì một lần nữa, [thử thách hệ thống viết / nội dung](https://stan.store/thedankoe/p/build-a-2hour-content-ecosystem-in-30-days) sắp bắt đầu.
 
-Điều ta đang làm ở đây là tách tư duy sinh (tạo ý mới) khỏi tư duy đánh giá (phán và sửa chúng). Người ta thường cố làm cả hai cùng lúc, nhưng làm vậy là dìm tiềm năng của phía sinh.
+Điều chúng ta đang làm ở đây là tách tư duy tạo sinh (tạo ra ý tưởng mới) khỏi tư duy đánh giá (phán xét và biên tập chúng). Người ta thường cố làm cả hai cùng lúc. Nhưng làm vậy sẽ kìm hãm tiềm năng của phần tạo sinh.
 
-## IV – Để sáng tạo, bạn cần một thứ để tạo.
+## IV – Để sáng tạo, bạn cần có thứ gì đó để tạo ra
 
-Nhớ các bài kiểm tra chính tả hồi tiểu học không?
+Bạn còn nhớ các bài kiểm tra chính tả hồi tiểu học không?
 
-Mỗi khi học một từ mới, tôi bắt đầu nghe từ đó ở khắp nơi.
+Mỗi khi tôi học một từ mới, tôi bắt đầu nghe thấy từ đó ở khắp nơi.
 
-Chuyện tương tự xảy ra khi tôi thấy một chiếc xe chưa từng thấy. Thấy một lần, rồi thấy ở khắp nơi.
+Điều tương tự xảy ra khi tôi thấy một chiếc xe mình chưa từng thấy trước đây. Tôi thấy nó một lần, rồi thấy nó ở khắp nơi.
 
-Chuyện tương tự cũng xảy ra khi tiếp xúc với một số cơ hội business. Tôi thậm chí không biết chúng tồn tại, vì bị dạy tin rằng 9-5 là tất cả, và khi tôi bắt đầu khám phá, tôi thấy chúng ở khắp nơi.
+Điều tương tự cũng xảy ra khi tôi tiếp xúc với một số cơ hội kinh doanh nhất định. Tôi thậm chí không biết chúng tồn tại, vì tôi bị khiến phải tin rằng công việc 9 giờ đến 5 giờ là tất cả. Và một khi tôi bắt đầu khám phá, tôi thấy chúng ở khắp nơi.
 
-Đây là chất xúc tác quan trọng nhất cho sáng tạo.
+Đây là chất xúc tác quan trọng nhất cho sự sáng tạo.
 
-Đó là reticular activating system trong não ta.
+Đó là hệ thống kích hoạt dạng lưới trong bộ não của chúng ta.
 
-Nó lọc hàng triệu input ta nhận, rồi đẩy lên những cái khớp với thứ bạn đã vô thức nội tâm hóa là “cái này quan trọng.”
+Nó lọc hàng triệu tín hiệu đầu vào chúng ta nhận được và đẩy lên bề mặt những tín hiệu khớp với điều bạn đã vô thức ghi sâu trong đầu là “điều này quan trọng”.
 
-Bạn cần một dự án đáng kể để làm. Bạn cần một vấn đề để giải. Bạn cần một business để xây. Bạn cần tạo. Một essay, một thiết kế, bất cứ thứ gì.
+Bạn cần một dự án có ý nghĩa để làm. Bạn cần một vấn đề để giải quyết. Bạn cần một doanh nghiệp để xây dựng. Bạn cần sáng tạo. Một bài tiểu luận, một thiết kế, bất cứ thứ gì.
 
-Bạn đang tạo một lens để *chính bạn* lập trình lại cái đầu.
+Bạn đang tạo ra một lăng kính để qua đó *bạn* lập trình lại tâm trí của chính mình.
 
-Vì nếu bạn là kết tinh của những ý đã nhận vào đầu, và những ý bạn nhận dựa trên thứ bạn coi là quan trọng, và những thứ duy nhất từng quan trọng với bạn là trường, việc, và nghỉ hưu — thứ văn hóa công nghiệp thấm vào bố mẹ, thầy cô, và bạn bè — thì cách chính để theo đuổi một đời hiếm là đơn giản chất vấn và chọn thứ quan trọng với bạn.
+Vì nếu bạn là tổng hòa của những ý tưởng bạn đã chấp nhận đưa vào đầu, và những ý tưởng bạn chấp nhận dựa trên điều bạn coi là quan trọng, và những thứ duy nhất từng quan trọng với bạn là trường học, công việc và nghỉ hưu — những thứ văn hóa công nghiệp đã thấm vào cha mẹ, thầy cô và bạn bè của bạn — thì cách chính để theo đuổi một cuộc đời hiếm có là đơn giản: chất vấn và tự chọn điều gì quan trọng với bạn.
 
-Khi bạn có một thứ quan trọng — một dự án, thiết kế, sản phẩm — ngay cả một cuộc trò chuyện tình cờ nghe trên phố cũng thành nhiên liệu sáng tạo. Bạn đọc một cuốn sách và một câu nhảy ra với bạn, nhưng khi người khác đọc, họ không nhận cùng hiệu ứng.
+Khi bạn có một thứ quan trọng — một dự án, một thiết kế, một sản phẩm — ngay cả một cuộc trò chuyện bạn tình cờ nghe được trên phố cũng trở thành nhiên liệu sáng tạo. Bạn đọc một cuốn sách và một câu văn bật ra với bạn. Nhưng khi người khác đọc nó, họ không nhận được hiệu ứng tương tự.
 
-Không có dự án, cái đầu bạn là một con thuyền trôi trên mặt nước mở.
+Không có dự án, tâm trí bạn là một con thuyền trôi dạt trên mặt nước rộng mở.
 
-Protocol 7 ngày ta vừa đi đã làm dịu cơn bão, nhưng dù biển êm, nếu không có hướng, bạn chỉ đang nổi. Dễ chịu đấy, nhưng tới một lúc bạn sẽ muốn làm gì đó.
+Quy trình 7 ngày chúng ta vừa đi qua đã làm dịu cơn bão. Nhưng dù biển có lặng, nếu bạn không có hướng đi, bạn cũng chỉ đang trôi nổi. Cảm giác đó dễ chịu, nhưng đến một lúc nào đó bạn sẽ muốn làm gì đó.
 
 Vậy điều gì tạo nên một khung tốt?
 
-Điều gì khiến một dự án đáng để tạo?
+Điều gì khiến một dự án đáng để tạo ra?
 
-- Nó phải là thứ chưa được giải với bạn. Không cần hoàn toàn độc đáo hay mới, nhưng phải là một thử thách. Phải có thứ bạn chưa biết câu trả lời, điều đó cho phép tiềm thức trở thành nam châm hút những ý liên quan và hữu ích.
-- Nó phải quan trọng với bạn. Khả năng nhận pattern của bạn được vận hành bằng sự đầu tư cảm xúc. Một dự án bạn chọn vì “nhìn trên giấy thì đẹp” — như một tấm bằng lương cao mà bạn chẳng thật sự quan tâm — sẽ không kích cùng radar với cái thật sự khiến bạn thức đêm.
-- Nó phải chia sẻ được. Nói cách khác, nó phải mang một hình dạng. Nó phải tồn tại trong thực tại. Có thể là chữ, hình, code, một cuộc trò chuyện, một business, hoặc một bữa ăn. Bạn phải lấy những suy nghĩ trừu tượng trong đầu, neo chúng vào thực tại, và thử giá trị của chúng. Ta không chỉ tưởng tượng những thứ mình không làm được ở đây.
+- Nó phải là thứ chưa được giải quyết đối với bạn. Nó không cần hoàn toàn nguyên bản hay mới lạ, nhưng nó phải là một thử thách. Phải có điều gì đó bạn chưa biết đáp án, để tiềm thức của bạn trở thành một nam châm hút những ý tưởng liên quan và hữu ích.
+- Nó phải có ý nghĩa với bạn. Khả năng nhận diện mẫu hình của bạn được tiếp sức bởi sự đầu tư cảm xúc. Một dự án bạn chọn vì nó “trông đẹp trên giấy” — như một tấm bằng lương cao mà bạn không thật sự quan tâm — sẽ không kích hoạt cùng một radar như dự án thật sự khiến bạn trằn trọc cả đêm.
+- Nó phải chia sẻ được. Nói cách khác, nó phải có một hình thức nào đó. Nó phải tồn tại trong thực tại. Nó có thể là chữ viết, hình ảnh, mã nguồn, một cuộc trò chuyện, một doanh nghiệp, hay một bữa ăn. Bạn phải lấy những suy nghĩ trừu tượng trong đầu, neo chúng vào thực tại và kiểm chứng giá trị của chúng. Ở đây chúng ta không chỉ tưởng tượng những thứ mình không làm được.
 
-Điều đó dẫn tới câu hỏi cuối...
+Điều đó dẫn tới câu hỏi cuối cùng...
 
-Làm sao tìm dự án đáng kể này?
+Làm sao bạn tìm được dự án có ý nghĩa này?
 
-À, cần một chút vùng vẫy, chuyện không dễ chịu, nhưng sẽ dễ hơn nếu bạn lật ngược vấn đề.
+À, việc này cần một chút loay hoay, khá khó chịu. Nhưng sẽ dễ hơn nếu bạn lật ngược vấn đề.
 
-Bạn nghĩ sâu về mọi dự án, task, và hoạt động *vô nghĩa* bạn đang chịu đựng để lấp thời gian, vì nếu bạn không gắn vào một thứ đáng kể, bạn nghĩ đời sẽ kết thúc ở đâu?
+Bạn hãy suy nghĩ sâu về mọi dự án, nhiệm vụ và hoạt động *vô nghĩa* bạn đang chịu đựng để lấp đầy thời gian. Vì nếu bạn không gắn mình với một thứ có ý nghĩa, bạn nghĩ cuộc đời mình sẽ kết thúc ở đâu?
 
-Nếu bạn nuôi nhận thức sâu này về thứ mình *không* muốn trong đời, điều đó bắt đầu tạo khung cho bạn. Bạn bắt đầu thấy nó ở khắp nơi. Và khi đã thấy, việc bắt đầu đi hướng ngược lại dễ hơn nhiều.
+Nếu bạn nuôi dưỡng nhận thức sâu sắc này về điều mình *không* muốn trong đời, điều đó bắt đầu tạo ra khung cho bạn. Bạn bắt đầu thấy nó ở khắp nơi. Và một khi đã thấy, việc bắt đầu đi theo hướng ngược lại sẽ dễ hơn nhiều.
 
 – Dan

@@ -1,6 +1,6 @@
 ---
 title: "The most important skill to learn in the next 10 years"
-title_vi: "Kỹ năng quan trọng nhất cần học trong 10 năm tới"
+title_vi: "Kỹ năng quan trọng nhất bạn cần học trong 10 năm tới"
 english: "../articles/2026-01-08_the-most-important-skill-to-learn-in-the-next-10-years.md"
 id: "2009320195848872014"
 article_id: "2009008379331792900"
@@ -18,358 +18,358 @@ body_complete: true
 body_source: "fxtwitter-blocks"
 ---
 
-# Kỹ năng quan trọng nhất cần học trong 10 năm tới
+# Kỹ năng quan trọng nhất bạn cần học trong 10 năm tới
 
 ![Cover](../media/2009320195848872014_cover.jpg)
 
 [Đọc bản tiếng Anh](../articles/2026-01-08_the-most-important-skill-to-learn-in-the-next-10-years.md)
 
-Phần lớn kỹ năng sẽ không còn liên quan trong 10–20 năm.
+Phần lớn kỹ năng sẽ trở nên vô dụng trong 10–20 năm tới.
 
-À, có lẽ... Ít nhất đó là điều mọi người đang nói, và cảm giác thì đúng là vậy.
+Ừ thì, có lẽ vậy... Ít nhất đó là điều ai cũng đang nói, và cảm giác thì đúng là như thế.
 
-Nhưng nếu bạn là một cá nhân high-agency, chuyện đó không quan trọng. Vì sao? Vì bạn không phụ thuộc vào một kỹ năng cụ thể cho thành công của mình. Bạn không phải specialist. Bạn không tập trung cái đầu — ngăn mình học ngoài tiêu điểm đó — vào status của một việc lương cao hoặc một tấm bằng. Bạn có tầm nhìn, và bạn hiểu rằng trong thế giới hôm nay, bạn có thể thu *bất kỳ* kỹ năng hoặc *bất kỳ* kiến thức nào để đạt đời mình muốn.
+Nhưng nếu bạn là một người có agency cao — agency, tức khả năng tự chủ hành động — thì chuyện đó chẳng quan trọng. Vì sao? Vì thành công của bạn không phụ thuộc vào một kỹ năng cụ thể nào. Bạn không phải là chuyên gia hẹp. Bạn không nhốt tâm trí mình vào địa vị của một công việc lương cao hay một tấm bằng, đến mức không học nổi thứ gì ngoài phạm vi đó. Bạn có một tầm nhìn. Và bạn hiểu rằng trong thế giới ngày nay, bạn có thể học được *bất kỳ* kỹ năng nào, nắm được *bất kỳ* kiến thức nào, để đạt được cuộc sống mình muốn.
 
-Đáng tiếc, nếu bố mẹ không nuôi kỹ năng agency trong chính họ, họ có lẽ đã không truyền nó sang bạn. Và trừ khi bạn đã có chủ đích (và đau đớn) đi qua quá trình *học lại,* bạn còn việc phải làm trước khi cảm giác mình kiểm soát được tương lai.
+Tiếc là nếu cha mẹ bạn không tự rèn agency cho chính họ, họ cũng khó truyền lại nó cho bạn. Và trừ khi bạn đã chủ động (và đau đớn) đi qua quá trình *học lại từ đầu*, bạn vẫn còn nhiều việc phải làm trước khi thật sự cảm thấy mình làm chủ được tương lai.
 
-Nói vậy rồi:
+Dù vậy:
 
-Kỹ năng quan trọng nhất cần học, sẽ còn liên quan lúc này, trong 10 năm, và tới khi bạn chết, là *agency*. Vì nếu bạn có thể tự đặt hướng đời, làm những gì cần để đạt nó, và tránh vô số cám dỗ cùng sự xao nhãng trong thế giới hôm nay, bạn sẽ không bao giờ đứng trước nguy cơ bị thay thế (và nếu bị thay thế, cũng không quan trọng, vì bạn có thể thích nghi nhanh).
+Kỹ năng quan trọng nhất cần học — kỹ năng vẫn còn giá trị ngay lúc này, trong 10 năm tới, và cho đến khi bạn chết — là *agency*. Vì nếu bạn tự vạch được hướng đi cho đời mình, làm những gì cần làm để đi tới đó, và tránh được vô số cám dỗ và xao nhãng trong thế giới ngày nay, bạn sẽ không bao giờ lo bị thay thế. Còn nếu có bị thay thế thật, cũng chẳng sao. Bạn thích nghi rất nhanh.
 
-Tôi muốn chia sẻ 5 ý về agency là gì, vì sao nó quan trọng hơn bao giờ hết, và cách luyện nó để bạn có được thứ mình muốn trong đời.
+Tôi muốn chia sẻ 5 ý tưởng về agency là gì, vì sao nó quan trọng hơn bao giờ hết, và cách rèn nó để bạn đạt được điều mình muốn trong đời.
 
-## I — Agency là khả năng iterate mà không cần xin phép.
+## I — Agency là khả năng lặp lại và cải tiến mà không cần xin phép ai
 
 > It is only those who are in constant revolt that discover what is true, not the man who conforms, who follows some tradition.
 >
-> (Chỉ những người luôn nổi loạn mới khám phá được điều gì là thật, không phải người tuân khuôn, người theo một truyền thống nào đó.)
+> (Chỉ những người không ngừng nổi loạn mới khám phá ra đâu là sự thật. Không phải kẻ sống theo khuôn mẫu, đi theo một truyền thống nào đó.)
 >
 > – Krishnamurti
 
-Để hiểu một cá nhân high-agency là gì, hữu ích khi xét nó *không* là gì.
+Muốn hiểu một người có agency cao là như thế nào, trước hết hãy nhìn vào điều ngược lại.
 
-Agency không phải sự tuân khuôn máy móc.
+Agency không phải là sự tuân theo khuôn mẫu một cách máy móc.
 
-Tuân khuôn là khi *cái đầu bạn vẫn còn nối với xã hội bằng một dây rốn.*
+Tuân theo khuôn mẫu là khi *tâm trí bạn vẫn còn dính với xã hội bằng một sợi dây rốn.*
 
-Tuân khuôn là một giai đoạn phát triển nhận thức, nơi cái đầu vận hành hoàn toàn qua lập trình văn hóa, phán sự thật dựa trên sự phổ biến và sự chấp nhận của người khác, chứ không qua trải nghiệm trực tiếp hay sự điều tra độc lập của chính bạn.
+Đó là một giai đoạn phát triển nhận thức. Ở giai đoạn này, tâm trí bạn vận hành hoàn toàn theo lập trình văn hóa. Bạn lấy sự phổ biến và việc được người khác chấp nhận làm thước đo đúng–sai, thay vì tự trải nghiệm trực tiếp hay tự tìm hiểu.
 
-Nếu thật sự nghĩ về điều đó, bạn hiểu đây là mối đe dọa lớn nhất với việc sống một đời tốt.
+Nếu bạn thật sự ngẫm về điều đó, bạn sẽ thấy đây chính là mối đe dọa lớn nhất đối với một cuộc sống tốt đẹp.
 
 ![article image](../media/2009320195848872014_2009009569440387072.png)
 
-Khi sinh ra, cái đầu như một máy tính mới. Có một hệ điều hành nền, nhưng ổ cứng chẳng có gì. 20 năm đầu đời, bạn không nghĩ độc lập. Và điều đó ổn. Chẳng ai làm vậy, dù bạn nghĩ mình độc lập đến đâu, vì phần lớn lúc đó chỉ là một dạng tuân khuôn khác.
+Khi bạn sinh ra, tâm trí bạn giống như một chiếc máy tính mới. Có sẵn một hệ điều hành cơ bản, nhưng ổ cứng thì trống trơn. Suốt 20 năm đầu đời, bạn không suy nghĩ độc lập. Và điều đó không sao cả. Không ai làm được, dù bạn tưởng mình độc lập đến đâu. Vì phần lớn thời gian, cái gọi là "độc lập" đó cũng chỉ là một dạng tuân theo khuôn mẫu khác.
 
-Trong các mô hình Spiral Dynamics và 9 giai đoạn phát triển ego, chúng cho thấy khoảng 50% dân số đang ở giai đoạn conformist của sự phát triển. Nghĩa là một nửa dân số thiếu sự phát triển nhận thức cho agency thật sự.
+Trong mô hình Spiral Dynamics và mô hình 9 giai đoạn phát triển cái tôi, khoảng 50% dân số đang ở giai đoạn tuân theo khuôn mẫu. Nghĩa là một nửa nhân loại chưa phát triển nhận thức đủ để có agency thật sự.
 
-Tuân khuôn bắt nguồn từ sống sót. Con người không chỉ sống sót ở mức thể chất như động vật (tái tạo gene), mà còn ở mức tâm lý (tái tạo niềm tin, ý, và thông tin).
+Sự tuân theo khuôn mẫu bắt nguồn từ nhu cầu sinh tồn. Con người không chỉ sinh tồn ở cấp độ thể chất như động vật (truyền lại gen), mà còn ở cấp độ tâm lý (truyền lại niềm tin, ý tưởng và thông tin).
 
-Nếu bạn làm một công việc, bạn có mức agency thấp trong lĩnh vực đời đó, vì nếu công việc đó biến mất, sự sống sót của bạn bị đe dọa. Vậy bạn phải tuân khuôn.
+Nếu bạn đang làm một công việc thuê, agency của bạn trong lĩnh vực đó rất thấp. Vì nếu công việc biến mất, sự sinh tồn của bạn bị đe dọa. Thế nên bạn buộc phải tuân theo khuôn mẫu.
 
-Nếu bạn có những niềm tin cứng, trói bản sắc vào một tôn giáo hoặc đảng phái cụ thể, bạn không có mức agency cao, vì ý của bạn về tốt và xấu bắt nguồn từ văn hóa, chứ không phải sự soi xét và khám phá cá nhân.
+Nếu bạn có những niềm tin cứng nhắc, trói chặt bản sắc của mình vào một tôn giáo hay một đảng phái chính trị cụ thể, agency của bạn cũng không cao. Vì quan niệm tốt–xấu của bạn đến từ văn hóa xung quanh, chứ không phải từ quá trình tự soi xét và tự khám phá.
 
-Mọi người trong không gian tech và business thích nói về việc “high-agency,” nhưng đó cũng là một dạng tuân khuôn với thứ đang phổ biến trong không gian tech và business.
+Ai trong giới công nghệ và kinh doanh cũng thích nói về việc "có agency cao". Nhưng chính điều đó cũng là một dạng tuân theo khuôn mẫu — chạy theo thứ đang thịnh hành trong giới công nghệ và kinh doanh.
 
-Nói vậy rồi, lá thư này cũng có một mức tuân khuôn. Tất cả chúng ta đều là conformist theo một cách nào đó.
+Nói là vậy, nhưng lá thư này cũng có một mức độ tuân theo khuôn mẫu nào đó. Tất cả chúng ta đều như vậy, theo cách này hay cách khác.
 
-Giờ, agency thật trông thế nào? Và làm sao bắt đầu phát triển nó trong chính mình, để cảm xúc, tài chính, và cơ hội trong đời không bị người khác chỉ đạo?
+Vậy agency thật sự trông như thế nào? Và chúng ta bắt đầu rèn nó ra sao, để cảm xúc, tài chính và cơ hội trong đời không còn bị người khác quyết định thay?
 
-**1) Người high-agency iterate mà không cần xin phép.**
+**1) Người có agency cao lặp lại và cải tiến mà không cần xin phép.**
 
 > To have agency is to be the subject of a sentence, rather than its direct object. It is the tendency to act, rather than wait to be acted upon.
 >
-> (Có agency là làm chủ ngữ của một câu, chứ không phải tân ngữ trực tiếp. Đó là xu hướng hành động, chứ không chờ bị hành động lên.)
+> (Có agency là làm chủ ngữ của câu, chứ không phải làm tân ngữ. Là chủ động hành động, thay vì ngồi chờ bị tác động.)
 >
 > – Devon Eriksen
 
-Agency, đúng nghĩa đen, nghĩa là “tình trạng đang hành động hoặc đang vận hành.”
+Agency, theo đúng nghĩa đen, là "trạng thái đang hành động hoặc đang vận hành".
 
-Khi dùng để mô tả một người, nó nghĩa là “xu hướng khởi xướng hành động về phía một mục tiêu, mà không cần sự thúc từ bên ngoài, chỉ dẫn, hoặc sự cho phép.”
+Khi dùng để mô tả một người, nó có nghĩa là "xu hướng tự khởi xướng hành động hướng tới một mục tiêu, không cần ai thúc giục, chỉ dẫn hay cho phép từ bên ngoài".
 
-Nhưng khi nhìn thứ thật sự làm người ta thành công, đó không chỉ là hành động về phía một mục tiêu. Ai cũng có thể mở một business, nhưng không có nghĩa họ sẽ chạm bất kỳ dạng thành công nào. Thực ra phần lớn không chạm, vì họ thiếu một mảnh then chốt của puzzle:
+Nhưng nếu nhìn vào điều thật sự làm nên thành công, nó không chỉ là hành động hướng tới mục tiêu. Ai cũng có thể mở một doanh nghiệp. Nhưng điều đó không có nghĩa là họ sẽ đạt được thành công. Thật ra phần lớn đều không đạt được, vì họ thiếu một mảnh ghép then chốt:
 
-*Nếu thứ gì đó không chạy, bạn phản chiếu tình huống, chỉnh một cái, rồi thử lại, hết lần này tới lần khác, cho tới khi chạm đích.*
+*Nếu một việc không hiệu quả, bạn nhìn lại tình huống, điều chỉnh một chỗ, rồi thử lại. Lặp đi lặp lại như vậy cho đến khi tới đích.*
 
-Vậy agency, theo tôi, không chỉ là hành động, mà là một cam kết không chết với iteration. Học và làm cùng lúc. Sai và sửa, mà không bị quyến rũ quay lại sự tuân khuôn dễ chịu vì “nó không chạy.”
+Vậy nên, theo tôi, agency không chỉ là hành động. Nó là một cam kết bền bỉ, không lay chuyển với việc lặp lại và cải tiến. Vừa học vừa làm. Mắc lỗi rồi sửa lỗi, mà không bị cám dỗ quay về vùng tuân theo khuôn mẫu đầy dễ chịu chỉ vì "nó không hiệu quả".
 
-Đúng, tôi đang nói với các bạn, những người bắt đầu viết rồi bỏ sau 2 tuần.
+Đúng, tôi đang nói các bạn đấy — những người bắt đầu viết rồi bỏ cuộc sau 2 tuần.
 
-**2) Người high-agency coi đời như một thí nghiệm khổng lồ.**
+**2) Người có agency cao coi cuộc đời như một thí nghiệm khổng lồ.**
 
-Người low-agency có thể được đặc trưng bởi “tư duy nhân viên.”
+Người có agency thấp thường mang "tư duy nhân viên".
 
-Họ được *giao* một task, thường kèm một dạng status hoặc chứng chỉ kích phần não khao khát sự chấp nhận của tribe, và việc ra quyết định lập tức bị tổn hại. Họ không còn nghĩ ra ngoài những giới hạn được đặt lên họ.
+Họ được *giao* một nhiệm vụ. Thường kèm theo một dạng địa vị hay bằng cấp nào đó, thứ kích hoạt đúng phần não bộ khao khát được cộng đồng chấp nhận. Và ngay lập tức, khả năng ra quyết định của họ bị tổn hại. Họ không còn nghĩ ra ngoài những giới hạn đã đặt lên mình được nữa.
 
-Người high-agency là nhà khoa học của đời mình.
+Người có agency cao là nhà khoa học của chính cuộc đời mình.
 
-Họ có một ý.
+Họ có một ý tưởng.
 
-Họ *tự đặt mục tiêu.*
+Họ *tự đặt mục tiêu cho mình.*
 
-Họ tạo một giả thuyết (một đoán có căn) về cách đạt nó.
+Họ lập một giả thuyết (một dự đoán có căn cứ) về cách đạt được mục tiêu đó.
 
-Họ thử, mày mò, nghiên cứu, và thực hiện một nỗ lực về phía mục tiêu.
+Họ kiểm tra, mày mò, nghiên cứu, và thử tiến về phía mục tiêu.
 
-Họ thất bại. Nhiều. Nhưng vì đây là một thí nghiệm, đó là một phần của quy trình. Họ *kỳ vọng* thất bại, vì nếu không thì làm sao họ thu hẹp những gì không chạy, cho tới khi tìm ra thứ chạy?
+Họ thất bại. Rất nhiều. Nhưng vì đây là một thí nghiệm, thất bại là một phần của quá trình. Họ *biết trước* mình sẽ thất bại. Vì còn cách nào khác để loại dần những thứ không hiệu quả, cho đến khi tìm ra thứ có hiệu quả?
 
-Đây là một vấn đề lớn với cách người ta cảm nhận thành công hôm nay. Họ được ai đó hứa một thứ, như một việc trả nhiều tiền, hoặc một business có thể xây nhanh để kiếm hàng triệu đô.
+Đây là một vấn đề lớn trong cách mọi người nhìn nhận thành công ngày nay. Họ được người khác hứa hẹn một điều gì đó — như một công việc lương cao, hay một doanh nghiệp có thể xây dựng nhanh chóng để kiếm hàng triệu đô.
 
-Họ làm đúng những gì lẽ ra phải làm, nhưng khi tất yếu thất bại, họ xem nó là bất khả, rồi đổ cho ai cũng được, trừ chính mình.
+Họ làm đúng y như những gì được bảo. Nhưng khi thất bại — điều không thể tránh khỏi — họ kết luận rằng chuyện đó là không thể, rồi đổ lỗi cho bất kỳ ai, trừ chính mình.
 
-**3) Người high-agency tin vào điều khó.**
+**3) Người có agency cao tin vào những mục tiêu khó.**
 
-Đây là một ý khác từ Eriksen.
+Đây là một ý tưởng khác của Eriksen.
 
-Bạn muốn trở nên high-agency vì bạn tin những hành động đó sẽ tạo khác biệt tích cực trong đời. Bạn đang cố đạt một mục tiêu. Mục tiêu có ba dạng:
+Bạn muốn trở thành người có agency cao vì bạn tin những hành động đó sẽ tạo ra thay đổi tích cực cho đời mình. Bạn đang cố đạt một mục tiêu. Và mục tiêu có ba dạng:
 
-- **Mục tiêu dễ** — những việc ta làm mỗi ngày, hoặc những thứ ta có thể đạt với *kỹ năng hoặc tài nguyên đã có.*
-- **Mục tiêu khó** — những việc ta chưa làm được lúc này, nhưng *cuối cùng sẽ làm được* nếu thu đúng kỹ năng và tài nguyên.
-- **Mục tiêu bất khả** — thứ hoặc nằm ngoài vùng khả năng trong thực tại, hoặc thứ ta chưa làm được cho tới khi hoàn thành chuỗi mục tiêu khó, cho phép ta thấy mục tiêu bất khả như khả thi.
+- **Mục tiêu dễ** – những việc chúng ta làm hằng ngày, hoặc những việc chúng ta đạt được bằng *kỹ năng và nguồn lực mình đã có sẵn.*
+- **Mục tiêu khó** – những việc bây giờ chúng ta chưa làm được, nhưng *cuối cùng sẽ làm được* nếu học được đúng kỹ năng và có đúng nguồn lực.
+- **Mục tiêu bất khả** – những việc hoặc nằm ngoài khả năng của thực tại, hoặc chúng ta chưa làm được cho đến khi hoàn thành một chuỗi mục tiêu khó. Chính chuỗi đó giúp chúng ta nhìn mục tiêu bất khả thành khả thi.
 
-Người low-agency chịu một hệ niềm tin làm lệch cách họ cảm nhận các mục tiêu khó.
+Người có agency thấp mang một hệ niềm tin làm lệch cách họ nhìn các mục tiêu khó.
 
 ![article image](../media/2009320195848872014_2009009641112690688.png)
 
-Nếu lấy thí nghiệm chó của Seligman, bạn thấy xã hội làm đúng chuyện này với phần lớn người ta. Trong thí nghiệm đó, chó bị phơi ra những cú điện không tránh được, khiến chúng cảm giác như không kiểm soát được môi trường. Sau đó, khi được đặt vào một tình huống chúng chỉ cần nhảy qua một bức tường nhỏ để thoát các cú điện, chúng không cố làm vậy. Chúng rên và chịu điện, dù việc thoát ra sẵn sàng một cách dễ dàng.
+Hãy nhìn thí nghiệm với chó của Seligman, bạn sẽ thấy xã hội làm đúng điều này với phần lớn mọi người. Trong thí nghiệm, những con chó bị điện giật mà không cách nào tránh được, khiến chúng cảm thấy mình không kiểm soát nổi môi trường xung quanh. Về sau, khi được đặt vào tình huống chỉ cần nhảy qua một bức tường thấp là thoát được cú giật, chúng lại không hề thử. Chúng rên rỉ và chịu giật, dù lối thoát ở ngay trước mắt, dễ dàng vô cùng.
 
-Vậy, mục tiêu chạm đời bạn muốn có thể khó, nhưng bạn đã được luyện tin rằng không có cách nào đạt nó, nên bạn thậm chí không thử. Đến mức cái đầu không cho bạn dù chỉ cân nhắc nó như một lựa chọn. Bạn chịu những cú điện của con đường mặc định.
+Mục tiêu chạm tới cuộc sống bạn muốn có thể là khó. Nhưng bạn đã bị rèn cho tin rằng không có cách nào đạt được nó, nên bạn thậm chí không thử. Đến mức tâm trí bạn không cho phép bạn coi nó là một lựa chọn. Bạn cứ thế chịu những cú giật của con đường mặc định.
 
-Tuy nhiên, có cách để luyện agency.
+Dù vậy, vẫn có cách để rèn agency.
 
-Nhưng các bước thực tế sẽ không quan trọng, trừ khi bạn có nhận thức sâu về việc điều này áp vào thế giới hôm nay thế nào.
-
----
-
-Tôi gửi những lá thư như thế này 1–2 lần một tuần. Nếu không muốn bỏ lỡ chúng (vì ai biết thuật toán sẽ hiện gì cho bạn), [tham gia ở đây](https://letters.thedankoe.com). Bạn cũng có thể đọc sách của tôi miễn phí, các lá thư khác, v.v.
+Nhưng các bước thực hành sẽ chẳng có ý nghĩa gì, nếu bạn chưa nhận thức sâu sắc chuyện này áp dụng vào thế giới ngày nay ra sao.
 
 ---
 
-## II — AI không phải mối đe dọa với người high-agency.
+Tôi gửi những lá thư như thế này 1–2 lần mỗi tuần. Nếu bạn không muốn bỏ lỡ chúng (vì ai biết thuật toán sẽ cho bạn thấy gì), [tham gia ở đây](https://letters.thedankoe.com). Bạn cũng có thể đọc sách của tôi miễn phí, các lá thư khác, v.v.
+
+---
+
+## II — AI không phải là mối đe dọa với người có agency cao
 
 ![article image](../media/2009320195848872014_2009009753616470018.jpg)
 
-Giờ bạn đã có quyền tiếp cận mọi kiến thức sẽ từng cần để đạt bất cứ thứ gì muốn.
+Giờ đây bạn có thể tiếp cận mọi kiến thức mình cần để đạt được bất cứ điều gì mình muốn.
 
-Vậy mà... người ta *vẫn chẳng làm gì với thông tin đó.*
+Vậy mà... mọi người *vẫn không làm gì với đống thông tin đó.*
 
 Đó là một điểm then chốt.
 
-Thành công giờ dễ hơn bao giờ hết, vậy mà những người vốn không định đạt nó vẫn sẽ không đạt. Nghĩa là, chuyện này chưa bao giờ là về “quyền tiếp cận” hay “cơ hội bình đẳng.” *Luôn* là về agency.
+Thành công giờ dễ hơn bao giờ hết. Nhưng những người vốn sẽ không đạt được nó thì vẫn sẽ không đạt được. Nghĩa là chuyện này chưa bao giờ nằm ở "quyền tiếp cận" hay "cơ hội bình đẳng". Nó *luôn* nằm ở agency.
 
-Người high-agency, mặt khác, sẽ vượt mọi người khác 10 lần, vì họ hành động không cần xin phép, và các rào chắn hành động giờ gần như không còn. Nếu không đạt được một mục tiêu lớn vì tiền hoặc tài nguyên hạn chế, bạn có thể đặt một mục tiêu nhỏ hơn, như bậc đá, giúp bạn thu tiền hoặc tài nguyên đó.
+Ngược lại, người có agency cao sẽ bỏ xa tất cả những người còn lại gấp 10 lần. Vì họ hành động mà không cần xin phép, và các rào cản để hành động giờ gần như không còn tồn tại. Nếu bạn chưa đạt được một mục tiêu lớn vì thiếu tiền hay thiếu nguồn lực, bạn có thể đặt một mục tiêu nhỏ hơn làm bước đệm, giúp bạn kiếm được khoản tiền hay nguồn lực đó.
 
-Mọi người đều lo cùng một thứ.
+Mọi người đều đang lo cùng một chuyện.
 
-Và thẳng thắn, họ chỉ sợ vì không nghĩ rõ được.
+Và nói thẳng, họ sợ chỉ vì họ không suy nghĩ cho rõ ràng.
 
-Hãy nhìn một ví dụ điển hình: *AI sẽ tạo nhiều content đến mức creator con người chẳng còn cơ hội.*
+Hãy nhìn một ví dụ điển hình: *AI sẽ tạo ra nhiều nội dung đến mức người sáng tạo là con người không còn cơ hội nào.*
 
 Thứ nhất, AI là một công cụ.
 
-Công cụ cần người dùng chúng cho một mục đích cụ thể.
+Công cụ cần có người dùng nó cho một mục đích cụ thể.
 
-Ừ, ai cũng có thể bảo AI sinh một post viral, hoặc một nghìn post viral từ một podcast, và AI có thể xếp hạng chúng theo tiềm năng viral, nhưng ích gì? Bạn có thể được một đống like và follower, nhưng còn monetization? Lòng trung thành? Hay bất kỳ thứ nào thật sự làm brand chạy? Đúng, bạn có thể bảo AI giúp việc đó, nhưng giờ bạn đang làm một thứ hoàn toàn khác. Bạn đang *học.* Bạn đang điều phối việc hiện thực hóa một tầm nhìn lớn hơn, và không khác lắm so với tự làm. Bạn vẫn là *người ra quyết định.*
+Đúng, bất kỳ ai cũng có thể bảo AI tạo một bài đăng viral, hay một nghìn bài đăng viral từ một podcast. AI cũng có thể xếp hạng chúng theo tiềm năng viral. Nhưng điều đó thì ích gì? Bạn có thể nhận được một đống lượt thích và người theo dõi, nhưng còn việc kiếm tiền thì sao? Còn lòng trung thành? Hay bất kỳ thứ gì thật sự làm cho thương hiệu vận hành được? Đúng, bạn có thể nhờ AI giúp cả những việc đó. Nhưng lúc đó bạn đang làm một việc hoàn toàn khác. Bạn đang *học*. Bạn đang điều phối để hiện thực hóa một tầm nhìn lớn hơn. Và việc đó không khác mấy so với tự tay làm. Bạn vẫn là *người ra quyết định*.
 
-Ừ, AI có thể sinh một hình đẹp theo lệnh, nhưng có khác biệt lớn giữa người có tầm nhìn rồi dùng AI như bậc đá để thực thi tầm nhìn đó, với người chỉ muốn tạo một hình cho nhanh. Nhiều nghệ sĩ dùng AI cho bản nháp đầu. Nhiều nghệ sĩ vẫn đưa nó vào Photoshop để chỉnh những chi tiết nhỏ, thêm dấu ấn của họ. Nhìn tổng thể, AI đã phơi ra thứ thật sự quan trọng trong quy trình sáng tạo.
+Đúng, AI có thể tạo ra một hình ảnh đẹp theo yêu cầu. Nhưng có một khác biệt rất lớn giữa người có tầm nhìn và dùng AI làm bước đệm để thực hiện tầm nhìn đó, với người chỉ muốn tạo nhanh một hình ảnh. Nhiều nghệ sĩ dùng AI cho bản phác thảo đầu tiên. Nhiều nghệ sĩ vẫn đưa nó vào Photoshop để chỉnh những chi tiết nhỏ, thêm dấu ấn riêng của mình. Nhìn tổng thể, AI đã phơi bày điều thật sự quan trọng trong quá trình sáng tạo.
 
-Khi bạn bảo AI ra hết quyết định hộ (nói cách khác, bạn bảo nó *đoán* thứ gì chạy, dựa trên hàng trăm nghìn ý kiến trên internet), không có sợi chỉ xuyên suốt. Không có theme. Không có tính cách. Không có tầm nhìn. Không có context. Đó là thứ creator là. Người tạo context, không phải người tạo content. Content vô nghĩa nếu không có context, và các thế hệ AI cũng vậy.
+Khi bạn bảo AI ra mọi quyết định thay mình — nói cách khác, bạn bảo nó *đoán* xem điều gì hiệu quả, dựa trên hàng trăm nghìn ý kiến trên internet — thì sẽ không có sợi chỉ xuyên suốt. Không có chủ đề. Không có cá tính. Không có tầm nhìn. Không có bối cảnh. Mà đó chính là con người của người sáng tạo. Họ là người tạo ra bối cảnh, chứ không chỉ là người tạo ra nội dung. Nội dung không có bối cảnh thì vô nghĩa, và sản phẩm AI tạo ra cũng vậy.
 
-Ngoài brain rot và meme (ngoài kia có vài cái hay lắm, lol), vốn chỉ giỏi giữ bạn trên nền tảng cho tới khi thấy một quảng cáo, để các nền tảng mạng xã hội kiếm tiền (mà chúng thì có sợi chỉ và tầm nhìn brand, được tạo cho một mục đích cụ thể bởi một người cụ thể, dùng AI hay không cũng vậy), AI practically vô dụng *trừ khi người dùng AI đã giỏi tạo content.*
+Ngoài nội dung rác làm thối não và meme (ngoài kia có vài cái rất hay, lol) — thứ chỉ giỏi giữ bạn ở lại nền tảng cho đến khi bạn nhìn thấy một quảng cáo, để các nền tảng mạng xã hội kiếm tiền (mà chính những quảng cáo đó lại có sợi chỉ xuyên suốt và tầm nhìn thương hiệu, được một người cụ thể tạo ra cho một mục đích cụ thể, có dùng AI hay không) — AI gần như vô dụng *trừ khi người dùng nó vốn đã giỏi tạo nội dung*.
 
-Cái đó click với bạn chưa?
+Điều đó có "ngấm" vào bạn không?
 
-99% content do AI sinh đi thẳng xuống đáy thùng, vì nếu content chạy, thì giá trị đã có ở đó, và không quan trọng AI sinh nó hay không, vì rất có khả năng nó được điều phối bởi một con người đang *truyền context cá nhân của họ sang nó.*
+99% nội dung do AI tạo ra đều thuộc loại tệ nhất, chìm nghỉm ngay. Vì nếu nội dung đó hiệu quả, giá trị đã nằm ở đó rồi, và việc nó do AI tạo ra hay không cũng chẳng quan trọng. Lý do rất có thể là nó được điều phối bởi một con người đang *truyền bối cảnh cá nhân của mình vào đó*.
 
-Khi xây một business, bạn phải có một sứ mệnh brand mà AI giúp bạn thực thi, và bạn phải iterate liên tục.
+Khi xây dựng một doanh nghiệp, bạn phải có một sứ mệnh thương hiệu để AI giúp bạn thực hiện, và bạn phải liên tục lặp lại và cải tiến.
 
-Khi viết một cuốn sách, bạn phải giữ quyền kiểm soát mọi chi tiết nhỏ, và ngoài ra, bạn vẫn phải khiến người ta đọc nó (audience, marketing, sales), việc cuốn sách sẽ không tự làm.
+Khi viết một cuốn sách, bạn phải giữ quyền kiểm soát mọi chi tiết nhỏ. Và hơn thế, bạn vẫn phải khiến người ta đọc nó (khán giả, marketing, bán hàng) — việc mà cuốn sách không tự làm được.
 
-Khi tạo nghệ thuật, bạn vẫn phải có một ý mình đang cố đưa vào thực tại.
+Khi tạo ra nghệ thuật, bạn vẫn phải có một ý tưởng mà mình đang cố đưa vào thực tại.
 
-Nói cách khác, chẳng gì đổi, người ta chỉ ghét thứ mới, và cái mới đó đang soi ánh sáng vào thứ vốn quan trọng từ đầu. Nếu bạn không tạo được nghệ thuật với AI, bạn chưa từng là nghệ sĩ ngay từ đầu. Bạn chỉ giỏi dùng một công cụ như Photoshop. Công cụ bị thay. Tầm nhìn và agency thì không.
+Nói cách khác, chẳng có gì thay đổi cả. Mọi người chỉ ghét cái mới. Và cái mới đó đang chiếu sáng vào điều vốn quan trọng ngay từ đầu. Nếu bạn không tạo được nghệ thuật bằng AI, thì bạn vốn chưa từng là nghệ sĩ. Bạn chỉ giỏi dùng một công cụ như Photoshop. Công cụ thì bị thay thế. Tầm nhìn và agency thì không.
 
-Nhân tiện chuyện đó...
+Nhân nói về chuyện đó...
 
-## III — Vì sao generalist thắng trong thời AI.
+## III — Vì sao người đa năng thắng trong thời đại AI
 
 > Schools were created to enslave the brightest minds by promising the prestige of specialization so they remained narrow minded and didn’t overthrow the true rulers. – [Purpose & Profit](https://letters.thedankoe.com/p/purpose-and-profit-a-guide-to-discovering)
 >
-> (Trường được tạo ra để nô lệ hóa những cái đầu sáng nhất, bằng cách hứa prestige của sự chuyên môn hóa, để chúng giữ đầu hẹp và không lật đổ những kẻ cai trị thật sự.)
+> (Trường học được tạo ra để nô lệ hóa những tâm trí sáng nhất, bằng cách hứa hẹn danh giá của sự chuyên môn hóa, để họ giữ đầu óc hẹp hòi và không lật đổ những kẻ cai trị thật sự.)
 
-Mỗi khi tôi viết về việc trở thành generalist, polymath, hoặc người có nhiều sở thích, người ta chui ra từ mọi ngóc ngách để bảo tôi sai (trong khi chưa từng đưa ra một lập luận mạch lạc về vì sao làm specialist lại tốt hơn).
+Mỗi khi tôi viết về việc trở thành người đa năng, người uyên bác nhiều lĩnh vực, hay người có nhiều mối quan tâm, mọi người lại chui ra từ mọi ngóc ngách để bảo tôi sai. Mà họ chẳng bao giờ đưa ra được một lập luận mạch lạc nào về việc vì sao làm chuyên gia hẹp lại tốt hơn.
 
-Họ tiếp tục trích câu cổ điển của Shakespeare, “A jack of all trades is a master of none.” Nhưng họ không biết rằng đó là một câu bị trích sai, và kết thúc bằng “But oftentimes better than a master of one.”
+Họ lại trích câu nói kinh điển của Shakespeare: "A jack of all trades is a master of none" (Biết mỗi thứ một ít thì chẳng giỏi thứ nào). Nhưng họ không biết rằng đó là một câu trích sai. Câu đầy đủ kết thúc bằng: "But oftentimes better than a master of one" (Nhưng thường thì vẫn hơn người chỉ giỏi một thứ).
 
-Một số có thể nghĩ Shakespeare là một nhà viết kịch chuyên môn, nhưng đó chỉ là một chiếc bình. Ông phải có sự hiểu sâu về bản chất con người (xây nhân vật), ngôn ngữ, văn học cổ điển, kỹ thuật sân khấu, tôn giáo, triết học, chiến thuật quân sự, âm nhạc, hàng hải, thế giới tự nhiên, cấu trúc xã hội, thân thể và y học... danh sách còn dài. Ông là một *người tổng hợp,* dùng những sở thích đa dạng như lợi thế của mình.
+Có người nghĩ Shakespeare là một nhà viết kịch chuyên sâu. Nhưng viết kịch chỉ là phương tiện để ông thể hiện mình. Ông phải hiểu sâu về bản chất con người (để xây dựng nhân vật), ngôn ngữ, văn học cổ điển, kỹ thuật sân khấu, tôn giáo, triết học, chiến thuật quân sự, âm nhạc, hàng hải, thế giới tự nhiên, cấu trúc xã hội, cơ thể và y học... danh sách còn dài. Ông là một *người tổng hợp*, dùng chính sự đa dạng trong mối quan tâm của mình làm lợi thế.
 
-Một CEO Fortune 500, Charles Darwin, Steve Jobs, hoặc bất kỳ visionary hay strategist nào đạt thành công vượt bậc, đều có một *tầm nhìn cụ thể* rồi học và thực hiện các bước cần để đạt nó. *Đừng nhầm một chiếc bình hoặc niche cụ thể với việc là một specialist.*
+Một CEO Fortune 500, Charles Darwin, Steve Jobs, hay bất kỳ người có tầm nhìn hay nhà chiến lược nào đạt thành công vượt trội, đều có một *tầm nhìn cụ thể*. Sau đó họ học và làm những bước cần thiết để đạt được nó. *Đừng nhầm một phương tiện hay một lĩnh vực cụ thể với việc là chuyên gia hẹp.*
 
-Specialist bám vào một kỹ năng. Kỹ năng tiến hóa và bị thay khi công nghệ tiến. Giờ ta chưa thấy vậy, nhưng Photoshop đã làm đảo lộn ngành nghệ thuật và thiết kế. AI đang làm tương tự, và những người là chuyên gia ở kỹ năng chứ không phải nghệ sĩ thật sẽ nổi giận, như bạn đã thấy. Generalist, mặt khác, tập trung vào *mục tiêu* và làm những gì cần (kể cả đổi mục tiêu đó) để thịnh vượng trong bất cứ việc gì họ làm.
+Chuyên gia hẹp bám chặt vào một kỹ năng. Kỹ năng thì tiến hóa và bị thay thế khi công nghệ tiến lên. Bây giờ chúng ta chưa nhìn nó như vậy, nhưng Photoshop từng làm đảo lộn ngành nghệ thuật và thiết kế. AI đang làm điều tương tự. Và những người giỏi kỹ năng chứ không phải nghệ sĩ thật sự sẽ tức điên lên, như bạn đã thấy. Ngược lại, người đa năng tập trung vào *mục tiêu*, và làm những gì cần làm (kể cả thay đổi chính mục tiêu đó) để phát triển tốt trong bất cứ việc gì họ làm.
 
-Hãy để tôi phân tích thêm.
+Để tôi phân tích thêm.
 
-Con người là người xây công cụ.
+Con người là loài tạo ra công cụ.
 
-Ta thịnh vượng trong *bất kỳ* niche nào vì ta có thể thích nghi với nó.
+Chúng ta phát triển tốt trong *bất kỳ* lĩnh vực nào, vì chúng ta thích nghi được với nó.
 
-Nếu đặt một con sư tử ở Alaska và một con gấu Bắc Cực ở Savannah, chúng sẽ chết.
+Nếu bạn thả một con sư tử ở Alaska và một con gấu Bắc Cực ở thảo nguyên Savannah, chúng sẽ chết.
 
-Nếu đặt một con người vào một trong hai nơi, họ sẽ xây chỗ trú, quần áo, và săn thứ gì đó để ăn, vì họ có thể tạo một kế hoạch rồi thực thi.
+Nếu bạn thả một con người vào một trong hai nơi đó, họ sẽ dựng chỗ trú ẩn, làm quần áo, và săn thứ gì đó để ăn. Vì họ biết lập kế hoạch và thực hiện nó.
 
-Thực tế là, để giáo dục số lớn trẻ nhập cư những năm 1800 (thời Công nghiệp hóa), Mỹ đã nhận mô hình giáo dục Phổ, vốn không phải giáo dục chút nào, mà là một vũ khí tuân khuôn hàng loạt. Nó được thiết kế để tạo ra những người lính tuân lệnh, công dân ngoan, công chức, và công nhân ngoan ngoãn, thông qua việc bắt buộc đến trường, huấn luyện giáo viên, kiểm tra học sinh, và khái niệm các khối lớp. Nghe quen không?
+Thực tế là, để giáo dục số lượng lớn trẻ em nhập cư vào những năm 1800 (thời Công nghiệp hóa), nước Mỹ đã áp dụng mô hình giáo dục của Phổ. Đó không phải là giáo dục chút nào, mà là một vũ khí ép tuân theo khuôn mẫu trên diện rộng. Nó được thiết kế để tạo ra những người lính biết vâng lời, những công dân ngoan ngoãn, những công chức và những công nhân biết điều — thông qua việc bắt buộc đến trường, đào tạo giáo viên, kiểm tra học sinh, và khái niệm chia theo khối lớp. Nghe quen không?
 
-*Xã hội muốn bạn đơn giản, có thể đoán, và dễ phân loại.*
+*Xã hội muốn bạn đơn giản, dễ đoán, và dễ phân loại.*
 
 Vì sao?
 
-Vì đó là thứ phục vụ lợi ích của họ tốt nhất. Đó là thứ phục vụ lợi nhuận của các tổ chức tốt nhất. Nếu bạn hiểu hệ thống, bạn hiểu hệ thống mang hình dạng của thứ có lợi nhất cho mục tiêu cuối, mà trong trường hợp xã hội, là giữ bạn ốm và ngu, dù có chủ đích hay không. Không cần là thuyết âm mưu để hệ thống tự nhiên mang hình dạng ham muốn của những người ở đỉnh các kim tự tháp này.
+Vì đó là cách phục vụ lợi ích của họ tốt nhất. Đó là cách phục vụ lợi nhuận của các tổ chức tốt nhất. Nếu bạn hiểu về hệ thống, bạn sẽ hiểu hệ thống mang hình dạng của thứ có lợi nhất cho mục tiêu cuối cùng của nó. Trong trường hợp của xã hội, mục tiêu đó là giữ bạn ốm yếu và ngu dốt, dù có chủ ý hay không. Không cần đến thuyết âm mưu thì hệ thống vẫn tự nhiên mang hình dạng theo mong muốn của những người ở đỉnh các kim tự tháp này.
 
-Bạn làm gì?
+Vậy bạn làm gì?
 
-Nếu nô lệ được kỳ vọng làm một việc suốt đời, để cái đầu họ đóng với việc học thêm (specialist), thì bạn, với tư cách một cá nhân tự do, được sinh ra để làm nhiều việc suốt đời.
+Nếu nô lệ bị kỳ vọng chỉ làm một việc trong suốt cuộc đời, để tâm trí họ đóng lại, không học thêm được gì nữa (đó là chuyên gia hẹp), thì bạn — một cá nhân tự do — sinh ra là để làm nhiều việc trong đời.
 
-Bạn nổi loạn chống con đường được đặt lúc sinh.
+Bạn nổi loạn chống lại con đường đã được vạch sẵn cho mình từ lúc sinh ra.
 
-Bạn theo đuổi một nền giáo dục dựa trên sở thích.
+Bạn theo đuổi một nền giáo dục dựa trên mối quan tâm của mình.
 
 Bạn dùng năng lực của mình một cách khôn ngoan.
 
-## IV — Năm năng lực con người
+## IV — Năm năng lực của con người
 
-Giờ thì, agency thì tuyệt, nhưng ta vẫn bị ràng bởi luật vật lý.
+Agency thì tốt, nhưng chúng ta vẫn bị ràng buộc bởi các định luật vật lý.
 
-Điều này tạo ra một nỗi lo khổng lồ khác, lên xuống theo các chu kỳ hype AI:
+Điều này tạo ra một nỗi lo khổng lồ khác, cứ lên xuống theo các chu kỳ thổi phồng về AI:
 
-*AGI (trí tuệ nhân tạo tổng quát) sẽ làm trí tuệ con người không còn liên quan sao?*
+*AGI (trí tuệ nhân tạo tổng quát) có làm trí tuệ con người trở nên vô dụng không?*
 
-Hãy lấy sự rõ ràng bằng cách đặt vài câu hỏi.
+Hãy làm rõ bằng cách đặt vài câu hỏi.
 
-Năng lực con người có bị giới hạn không? Hay chúng vô hạn? Với tư cách generalist high-agency, chẳng phải ta có năng lực học bất cứ thứ gì và làm bất cứ thứ gì mà gene không giới hạn ta khỏi việc học hoặc làm sao? Ta thịnh vượng trong nhiều niche vì ta thích nghi bằng kiến thức và công cụ. Câu hỏi căn bản về năng lực con người là: *có giới hạn nào trên những gì ta có thể nghĩ, và cách ta nghĩ, không?*
+Năng lực của con người có giới hạn không? Hay là vô hạn? Là những người đa năng có agency cao, chẳng phải chúng ta có khả năng học bất cứ thứ gì và làm bất cứ thứ gì mà gen không ngăn cản chúng ta học hay làm sao? Chúng ta phát triển tốt trong nhiều lĩnh vực vì chúng ta thích nghi bằng kiến thức và công cụ. Câu hỏi căn bản về năng lực con người là: *có giới hạn nào cho những gì chúng ta có thể nghĩ và cách chúng ta nghĩ không?*
 
-Nếu giới hạn chính là tốc độ xử lý và bộ nhớ của não, chẳng phải chúng có thể được tăng cường sao? Và khi AGI thành chuyện có thật, chẳng phải điều đó càng khả thi hơn sao? Chẳng phải ta sẽ là AGI sao? Chẳng phải ta đã là AGI sao? Chẳng phải ta sẽ ở giữa những thực thể siêu trí tuệ sao?
+Nếu giới hạn chính là tốc độ xử lý và bộ nhớ của bộ não, chẳng phải chúng có thể được tăng cường sao? Và khi AGI trở thành hiện thực, chẳng phải việc đó càng khả thi hơn sao? Chẳng phải chúng ta sẽ là AGI sao? Chẳng phải chúng ta đã là AGI rồi sao? Chẳng phải chúng ta sẽ nằm trong số những thực thể siêu trí tuệ sao?
 
-Thích thú khi suy đoán những chuyện này, và ta còn thời gian trước khi nó xảy ra, nên tôi muốn tập trung vào tương lai gần.
+Suy đoán về những chuyện này rất thú vị, và chúng ta còn thời gian trước khi nó xảy ra, nên tôi muốn tập trung vào tương lai gần.
 
-Có 5 năng lực con người căn bản.
+Có 5 năng lực căn bản của con người.
 
-AI có bao giờ làm chúng không còn liên quan không?
+AI có bao giờ làm chúng trở nên vô dụng không?
 
-**1) Computation (tinh thần):**
+**1) Tính toán (bằng trí óc):**
 
-Có giới hạn nào trên những gì ta có thể tính toán không? Không, vì một khi đã có một máy tính phổ quát cầm trong tay, chỉ còn là chuyện thời gian và bộ nhớ để tính bất cứ thứ gì. Ta đã có cái đó, và nếu AGI hoặc người ngoài hành tinh có cái đó, họ sẽ có cùng kho tính toán như ta, và không có lợi thế hơn ta.
+Có giới hạn nào cho những gì chúng ta có thể tính toán không? Không. Vì một khi chúng ta đã có một chiếc máy tính vạn năng cầm trong tay, tính toán bất cứ thứ gì chỉ còn là chuyện thời gian và bộ nhớ. Chúng ta đã có nó. Và nếu AGI hay người ngoài hành tinh cũng có nó, họ sẽ có cùng kho khả năng tính toán như chúng ta, không có lợi thế gì hơn.
 
-Bạn có thể nói AGI sẽ tính nhanh hơn nhiều, nhưng điều đó không tăng tốc độ *biến đổi* vật lý cho phép mọi thứ được xây. Bạn có thể có ý xây một máy gia tốc hạt, nhưng bạn vẫn cần tài nguyên để xây nó.
+Bạn có thể nói AGI sẽ tính toán nhanh hơn nhiều. Nhưng điều đó không đẩy nhanh tốc độ *biến đổi* vật chất — thứ cho phép mọi thứ được xây dựng. Bạn có thể có ý tưởng xây một máy gia tốc hạt, nhưng bạn vẫn cần nguồn lực để xây nó.
 
-**2) Transformation (thể chất):**
+**2) Biến đổi (vật chất):**
 
-Transformation là sáng tạo. Ta biến nguyên liệu thô thành tên lửa, nếu có đúng kiến thức.
+Biến đổi là sáng tạo. Chúng ta biến nguyên liệu thô thành tên lửa, khi có đúng kiến thức.
 
-Bàn tay và thân thể con người dường như đặc biệt giỏi tạo bất cứ thứ gì, nếu có một chuỗi thao tác cụ thể. Ta đã xây tàu vũ trụ và kính thiên văn. Nghĩa là ta có thể xây thứ xây ra thứ đó. Ta là generalist, xây công cụ để thịnh vượng trong bất kỳ môi trường nào. Ta không phải động vật bị trói vào một niche.
+Đôi tay và cơ thể con người dường như đặc biệt giỏi tạo ra bất cứ thứ gì, khi có một chuỗi thao tác cụ thể. Chúng ta đã xây tàu vũ trụ và kính thiên văn. Nghĩa là chúng ta có thể xây thứ dùng để xây ra thứ khác. Chúng ta là những người đa năng, tạo ra công cụ để phát triển tốt trong bất kỳ môi trường nào. Chúng ta không phải động vật bị trói vào một lĩnh vực duy nhất.
 
 Câu hỏi là:
 
-Có giới hạn nào trên những gì các thao tác cơ bản này có thể làm, khi được xâu theo đúng cách không?
+Có giới hạn nào cho những gì các thao tác cơ bản này làm được, khi được xâu chuỗi lại đúng cách không?
 
-Lại nữa, câu trả lời là không. Nếu con người có thể điều khiển từ xa một con khỉ đột, có một chuỗi bước nó có thể thực hiện để xây một tên lửa, nếu có thời gian. Và không, tôi không nói một con khỉ đột. Tưởng tượng nếu Elon đang điều khiển con khỉ đột. Ông ấy sẽ làm gì?
+Câu trả lời vẫn là không. Nếu con người có thể điều khiển từ xa một con khỉ đột, sẽ có một chuỗi bước mà nó thực hiện được để xây một tên lửa, nếu có đủ thời gian. Và không, tôi không nói đến một con khỉ đột đơn độc. Hãy tưởng tượng Elon là người điều khiển con khỉ đột đó. Ông ấy sẽ làm gì?
 
-Thứ ở đây là thời gian. Transformation tốn thời gian, và một singularity sẽ không đổi điều đó, cũng như Thời Khai sáng hay Vụ nổ lớn không đổi. Thời gian là một thuật toán nén, ngăn mọi thứ xảy ra cùng lúc, và Thời Khai sáng cùng Vụ nổ lớn rõ ràng đã không đưa tên lửa lên trời. Nói cách khác, AGI có thể tính nhanh hơn não ta, nhưng không có nghĩa nó sẽ *tạo* thứ đó nhanh hơn con người. Bạn có thể có ý xây một tên lửa, nhưng vẫn cần thu tài nguyên để xây tên lửa.
+Vấn đề ở đây là thời gian. Biến đổi cần thời gian, và một điểm kỳ dị (singularity) sẽ không thay đổi điều đó, cũng như thời Khai sáng hay Vụ nổ lớn không thay đổi nó. Thời gian là một thuật toán nén, ngăn mọi thứ xảy ra cùng một lúc. Và thời Khai sáng cùng Vụ nổ lớn rõ ràng đã không đưa tên lửa lên trời ngay lập tức. Nói cách khác, AGI có thể tính toán nhanh hơn bộ não của chúng ta, nhưng điều đó không có nghĩa nó sẽ *tạo ra* thứ đó nhanh hơn con người. Bạn có thể có ý tưởng xây một tên lửa, nhưng bạn vẫn cần có đủ nguồn lực để xây nó.
 
-Tới giờ, nỗi lo AGI dường như bắt nguồn từ một sự hiểu sai căn bản về chính thực tại.
+Đến giờ, nỗi lo về AGI dường như bắt nguồn từ một sự hiểu sai căn bản về chính thực tại.
 
-Sau computation và transformation, còn có variation, selection, và attention, liên quan tới **việc đi trong không gian ý tưởng** (hay cái chưa biết), hoặc cách ta tạo kiến thức. Ta có thể tính và biến đổi, nhưng ta có giới hạn trên kiến thức cho phép ta làm vậy không?
+Sau tính toán và biến đổi, còn có tạo biến thể, chọn lọc và sự chú ý. Ba năng lực này liên quan đến **việc khám phá không gian ý tưởng** (hay vùng chưa biết), tức cách chúng ta tạo ra kiến thức. Chúng ta có thể tính toán và biến đổi, nhưng kiến thức cho phép chúng ta làm vậy có giới hạn không?
 
-Kiến thức phục vụ hai chức năng.
+Kiến thức có hai chức năng.
 
-Thứ nhất là làm những việc cụ thể xảy ra, tốt hơn là việc tốt chứ không phải việc xấu. Thứ hai là bắt các pattern trong thực tại. Điều này cho phép ta lưu thông tin một cách hiệu quả, để không luôn bắt đầu từ trắng trong các theo đuổi. Ta hiểu những khái niệm bức tranh lớn như mặt trời mọc và lặn mỗi ngày, và các mùa đổi theo chu kỳ.
+Thứ nhất là làm cho những việc cụ thể xảy ra — tốt nhất là việc tốt thay vì việc xấu. Thứ hai là nắm bắt các quy luật trong thực tại. Điều này cho phép chúng ta lưu trữ thông tin một cách hiệu quả, để không phải luôn bắt đầu lại từ đầu trong mỗi việc mình theo đuổi. Chúng ta hiểu những khái niệm bao quát như mặt trời mọc và lặn mỗi ngày, và các mùa thay đổi theo chu kỳ.
 
-Không có sự hiểu này, phần lớn đời ta sẽ sụp. Bắt pattern cho phép ta hoạch định theo sự gần gũi. Ta hiểu rằng mình sẽ chết cóng trong một môi trường lạnh, nên ta dùng các “kho” kiến thức như áo khoác và khách sạn để giữ ấm khi đi.
+Không có sự hiểu biết này, phần lớn cuộc sống của chúng ta sẽ sụp đổ. Nắm bắt quy luật cho phép chúng ta lên kế hoạch dựa trên những gì gần mình. Chúng ta hiểu mình sẽ chết cóng trong môi trường lạnh, nên chúng ta dùng những "kho" kiến thức như áo khoác và khách sạn để giữ ấm khi di chuyển.
 
-Hãy nghĩ không gian ý tưởng, hay cái chưa biết, như một bản đồ phổ quát với các vùng sáng và tối. Vùng sáng là những khu đã khám phá. Vùng tối là nơi tiềm năng của bạn nằm.
+Hãy nghĩ về không gian ý tưởng, hay vùng chưa biết, như một tấm bản đồ vạn năng với những vùng sáng và vùng tối. Vùng sáng là những nơi bạn đã khám phá. Vùng tối là nơi tiềm năng của bạn nằm.
 
-Bản đồ này là một diện tích bề mặt cho những ý có thể được khám phá và thử với thực tại, để kiểm chứng tính đúng đắn. Khi những kết quả đó không đưa bạn gần mục tiêu hơn, hoặc đưa bạn xa hơn, một vấn đề lộ ra, và bạn phải sửa lỗi về phía mục tiêu.
+Tấm bản đồ này là một bề mặt để các ý tưởng được khám phá và kiểm tra với thực tại, nhằm xác thực chúng. Khi kết quả không đưa bạn đến gần mục tiêu hơn, hoặc đưa bạn ra xa hơn, một vấn đề sẽ lộ ra. Và bạn phải sửa lỗi để quay lại hướng về phía mục tiêu.
 
-**Variation**
+**Tạo biến thể**
 
-Có giới hạn nào trên số ý mới ta có thể nghĩ ra để sống sót và đạt điều mình đặt vào đầu không?
+Có giới hạn nào cho số ý tưởng mới chúng ta nghĩ ra được để sinh tồn và đạt được điều mình quyết tâm làm không?
 
-Với computation, ta có thể đi xuyên toàn bộ không gian ý tưởng. Với agency, ta có thể bước bất kỳ bước nào trong không gian đó, rồi cuối cùng vấp phải một ý hay (sau rất nhiều ý dở). Với sáng tạo, ta có thể di chuyển theo những cách độc đáo, như bay trên rừng thay vì đi xuyên rừng.
+Với khả năng tính toán, chúng ta có thể khám phá toàn bộ không gian ý tưởng. Với agency, chúng ta có thể bước bất kỳ bước nào trong không gian đó, và cuối cùng sẽ vấp phải một ý tưởng hay (sau rất nhiều ý tưởng dở). Với khả năng sáng tạo, chúng ta có thể di chuyển theo những cách độc đáo, như bay qua một khu rừng thay vì đi bộ xuyên qua nó.
 
-Vậy ta có thể hiểu bất cứ thứ gì, tạo bất cứ thứ gì, và khám phá một tập hợp vô hạn các ý mới để giải một chuỗi vô hạn các vấn đề. Lại nữa, AGI có thể làm tương tự. Cả hai ta đều bị ràng bởi luật tự nhiên, nhưng bất kỳ khả năng nào trong đó đều trong tầm với.
+Vậy là chúng ta có thể hiểu bất cứ thứ gì, tạo ra bất cứ thứ gì, và khám phá một tập hợp vô hạn các ý tưởng mới để giải một chuỗi vô hạn các vấn đề. AGI cũng làm được điều tương tự. Cả hai đều bị ràng buộc bởi các định luật tự nhiên, nhưng mọi khả năng nằm trong đó đều trong tầm với.
 
-**Selection**
+**Chọn lọc**
 
-Ta có thể nghĩ ra bất kỳ ý nào, nhưng ta có tìm được những cái hay không?
+Chúng ta có thể nghĩ ra bất kỳ ý tưởng nào, nhưng chúng ta có tìm được những ý tưởng hay không?
 
-Vấn đề tiềm năng ở đây là khó tạo tiến bộ *cộng dồn* nếu không học từ sai lầm. Sẽ chẳng vui nếu bắt đầu lại từ trắng khi muốn xây một xe điện sau một xe xăng. Ta sẽ không phát triển lắm với tư cách một loài.
+Vấn đề tiềm ẩn ở đây là rất khó tạo ra tiến bộ *lũy tiến* nếu không học từ sai lầm. Sẽ chẳng vui gì nếu phải bắt đầu lại từ đầu khi muốn xây một chiếc xe điện sau một chiếc xe xăng. Chúng ta sẽ không phát triển được bao nhiêu với tư cách một loài.
 
-Với tư cách hệ thống cybernetic phổ quát, ta có thể trở nên hiệu quả hơn khi đi trong không gian ý tưởng, để tránh lang thang lạc. Ta sửa lỗi. Ở đây cũng không có khác biệt căn bản.
+Là những hệ thống điều khiển học vạn năng, chúng ta có thể trở nên hiệu quả hơn khi khám phá không gian ý tưởng, để tránh lang thang lạc lối. Chúng ta sửa lỗi. Ở đây cũng không có khác biệt căn bản nào.
 
-**Attention**
+**Sự chú ý**
 
-Một khía cạnh khác con người xem như đương nhiên là khả năng đổi tiêu điểm bằng cách đổi góc nhìn.
+Một khía cạnh khác mà con người coi là đương nhiên là khả năng thay đổi trọng tâm chú ý bằng cách thay đổi góc nhìn.
 
-Khi một vấn đề xảy ra, sự chú ý của bạn đi đâu? Nếu muốn xây một tên lửa, việc cầu các vị thần cũ làm hộ có giúp không? Hay bạn có thể đổi lens để nhìn tình huống theo cách cho phép nhận ra cơ hội?
+Khi một vấn đề xảy ra, sự chú ý của bạn đi về đâu? Nếu bạn muốn xây một tên lửa, việc cầu xin các vị thần xưa làm giúp bạn có ích gì không? Hay bạn có thể đổi lăng kính để nhìn tình huống theo cách giúp mình thấy được cơ hội?
 
-Dù đây là một vấn đề lớn với con người (paradigm lock và bám hệ tư tưởng), ta vẫn có năng lực đổi chỗ sự chú ý đi khi vấn đề xuất hiện. Ta có thể đội lens tâm linh để tìm sự bình an, và lens khoa học để tìm tiến bộ.
+Đây là một vấn đề lớn với con người (bị khóa chặt vào một mô hình tư duy và bám vào hệ tư tưởng). Nhưng chúng ta vẫn có khả năng thay đổi nơi mình đặt sự chú ý khi vấn đề xuất hiện. Chúng ta có thể đeo lăng kính tâm linh để tìm sự bình an, và lăng kính khoa học để tìm tiến bộ.
 
-Đồng nhất với một triết lý thuần “thăng” và “tâm linh” không khác gì một hệ thống không đầy đủ, sẽ thất bại khi giải một số nhóm vấn đề nhất định. Tâm linh là một lens hoặc công cụ tuyệt, nhưng là một ông chủ dở, và không phải tất cả mọi thứ.
+Đồng nhất mình với một triết lý thuần hướng lên và "tâm linh" cũng chẳng khác gì một hệ thống không hoàn chỉnh, sẽ thất bại khi giải quyết một số nhóm vấn đề nhất định. Tâm linh là một lăng kính hay công cụ tuyệt vời, nhưng là một ông chủ tệ, và không phải là tất cả.
 
-AGI dường như không thể vượt ta theo bất kỳ cách nào, trừ khi nó bẻ những gì khả thi (khi đó ta sẽ có một vấn đề rất khác trong tay).
+AGI dường như không thể vượt qua chúng ta theo bất kỳ cách nào, trừ khi nó bẻ cong được những gì là khả thi (và lúc đó chúng ta sẽ có một vấn đề hoàn toàn khác trong tay).
 
-## V — Cách thật sự luyện agency.
+## V — Cách thật sự rèn agency
 
 > In ordinary practical life, we usually take the means for the sake of the ends. But in games, we can take up an end for the sake of the means. Playing games can be a motivational inversion of ordinary life.
 >
-> (Trong đời thực tế thường ngày, ta thường lấy phương tiện vì mục đích. Nhưng trong game, ta có thể nhận một mục đích vì phương tiện. Chơi game có thể là một sự đảo ngược động lực của đời thường.)
+> (Trong đời sống thực tế thường ngày, chúng ta thường chọn phương tiện vì mục đích. Nhưng trong trò chơi, chúng ta có thể nhận một mục đích vì chính phương tiện. Chơi trò chơi có thể là một sự đảo ngược động lực của đời thường.)
 >
 > – C. Thi Nguyen, Games: Agency As Art
 
-Bạn phát triển agency bằng cách luyện agency của người khác, cho tới khi tự tạo được agency của mình. Nói cách khác, bạn chơi theo luật cho tới khi tự tạo được luật, nghĩa là phẩm chất high-agency quan trọng nhất là *biết lúc nào thì phá ra.*
+Bạn phát triển agency bằng cách thực hành agency của người khác, cho đến khi bạn tạo ra được agency của chính mình. Nói cách khác, bạn chơi theo luật cho đến khi tự tạo ra luật của mình. Nghĩa là phẩm chất quan trọng nhất của người có agency cao là *biết khi nào cần phá vỡ để thoát ra*.
 
-Agency, nhìn tổng thể, không phải một phẩm chất mà là một hình thức nghệ thuật.
+Agency, xét tổng thể, không phải là một phẩm chất. Nó là một hình thức nghệ thuật.
 
-Cách tốt nhất để *quan sát* hình thức nghệ thuật đó là trong game.
+Cách tốt nhất để *quan sát* hình thức nghệ thuật đó là trong trò chơi.
 
-Hội họa cho ta ghi lại cảnh.
+Hội họa cho chúng ta ghi lại hình ảnh.
 
-Âm nhạc cho ta ghi lại âm thanh.
+Âm nhạc cho chúng ta ghi lại âm thanh.
 
-Câu chuyện cho ta ghi lại tự sự.
+Câu chuyện cho chúng ta ghi lại các mạch truyện.
 
-Game cho ta ghi lại *các agency.*
+Trò chơi cho chúng ta ghi lại *agency*.
 
-Khi chơi một game, bạn gần như luôn bắt đầu với mục tiêu trong đầu: thắng game. Từ đó, bạn có các nhiệm vụ khác nhau, nhưng những nhiệm vụ đó phải được thực thi theo thứ tự trải nghiệm. Bạn bắt đầu ở level một, rồi lên level 2 và hơn nữa, và khi đã chạm một level cao hơn nhiều, bạn có thể *nhìn lại* với toàn bộ kiến thức và kỹ năng, để nghĩ ra cách sẽ chạm mục tiêu tiếp theo.
+Khi chơi một trò chơi, bạn gần như luôn bắt đầu với mục tiêu trong đầu: thắng trò chơi. Từ đó, bạn có nhiều nhiệm vụ khác nhau, nhưng những nhiệm vụ đó phải được thực hiện theo thứ tự trải nghiệm của bạn. Bạn bắt đầu ở level 1, rồi tiến lên level 2 và cao hơn nữa. Và khi đã đạt một level cao hơn nhiều, bạn có thể *nhìn lại* với toàn bộ kiến thức và kỹ năng của mình, để tính cách đạt được mục tiêu tiếp theo.
 
-Level càng cao, đời càng vui, vì bạn được chọn thử thách khó nhưng đáng kể sẽ nhận tiếp. Nó không được giao cho bạn như thể đang ở pha hướng dẫn.
+Level của bạn càng cao, cuộc đời càng vui. Vì bạn được chọn thử thách khó nhưng có ý nghĩa tiếp theo mà mình muốn nhận. Nó không bị giao cho bạn như thể bạn vẫn đang ở giai đoạn hướng dẫn.
 
-Đó đúng là lý do đời bạn có thể cảm giác ngoài tầm kiểm soát. Bạn đã tới level 10 (thơ ấu, trường, việc), nhưng giờ bạn kẹt. Game không còn vui vì những người làm game không hưởng lợi từ việc bạn lên level cao hơn, nên họ tạo incentive để bạn ở lại đó. Bạn bị nhốt trong một vòng chán và lo âu, vì mọi task đều lặp lại và vô thức, và mọi thử thách tiếp đều làm bạn choáng, vì bạn không biết cách học. Trận boss quan trọng nhất trong đời là theo đuổi con đường của chính mình.
+Đó chính là lý do cuộc đời bạn có thể cảm giác nằm ngoài tầm kiểm soát. Bạn đã lên tới level 10 (tuổi thơ, trường học, công việc), nhưng giờ bạn bị kẹt. Trò chơi không còn vui nữa, vì những người làm ra trò chơi không được lợi gì khi bạn lên level cao hơn, nên họ tạo động lực để bạn ở yên đó. Bạn bị mắc trong một vòng lặp của sự nhàm chán và lo âu, vì mọi nhiệm vụ đều lặp lại và vô thức, còn bất kỳ thử thách nào thêm nữa cũng làm bạn choáng ngợp vì bạn không biết cách học. Trận đấu trùm quan trọng nhất trong đời bạn là theo đuổi con đường của chính mình.
 
-Vậy, làm sao bắt đầu luyện việc này?
+Vậy bạn bắt đầu thực hành điều này như thế nào?
 
-Trước hết, bạn đơn giản cần một thứ để theo đuổi.
+Trước hết, bạn chỉ đơn giản cần một thứ gì đó để theo đuổi.
 
-Bất cứ thứ gì. Vì chẳng ai thật sự biết mình muốn gì. Thay vào đó, họ hiểu sâu thứ mình không muốn, rồi để điều đó tạo một hướng cho tương lai. Từ đó, họ có một hướng để đi. Đặt một mục tiêu để làm hướng đó thực tế hơn, rồi làm những việc sau.
+Bất cứ thứ gì. Vì không ai thật sự biết mình muốn gì. Thay vào đó, họ hiểu rất sâu điều mình không muốn, và để điều đó tạo ra một hướng nhắm cho tương lai. Từ đó, họ có một hướng để di chuyển. Hãy đặt một mục tiêu để hướng nhắm đó trở nên thực tế hơn, rồi làm những việc sau.
 
-- **Nghiên cứu các quy trình người khác đã tìm thấy thành công với chúng.** Bạn có thể tìm chúng trên YouTube, mạng xã hội, khóa học từ creator đáng tin, hoặc mentor.
-- **Thí nghiệm với nhiều kỹ thuật.** Triển khai các quy trình bạn học và cố có kết quả. (Nhân tiện, phần lớn chúng sẽ không chạy với bạn, và điều đó ổn).
-- **Xác định pattern, nguyên tắc, và đòn bẩy.** Ghi những khía cạnh quan trọng nhất từ mọi thứ bạn thử. Chúng thường là những thứ mang lại kết quả.
-- **Tạo quy trình của riêng mình.** May thứ bạn học cho lối sống và tình huống độc đáo của bạn.
-- **Truyền nó xuống cho người khác.** Người dạy học nhiều hơn học trò, và bạn không thật sự hiểu nếu không giải thích được theo cách có ích cho người khác.
+- **Nghiên cứu các quy trình mà người khác đã áp dụng thành công.** Bạn có thể tìm chúng trên YouTube, mạng xã hội, các khóa học từ những người sáng tạo uy tín, hoặc từ người hướng dẫn.
+- **Thử nghiệm với nhiều kỹ thuật khác nhau.** Áp dụng các quy trình bạn học được và cố đạt kết quả. (Nhân tiện, phần lớn chúng sẽ không hiệu quả với bạn, và điều đó không sao).
+- **Xác định các quy luật, nguyên tắc và đòn bẩy.** Ghi lại những khía cạnh quan trọng nhất từ mọi thứ bạn thử. Chúng thường là những thứ mang lại kết quả.
+- **Tạo quy trình của riêng bạn.** Điều chỉnh những gì bạn học được cho phù hợp với lối sống và hoàn cảnh riêng của mình.
+- **Truyền lại cho người khác.** Người dạy học được nhiều hơn học trò, và bạn không thật sự hiểu một điều nếu không giải thích được nó theo cách có ích cho người khác.
 
 Đó là lý do tôi yêu mạng xã hội.
 
-Thứ nhất, đó là nơi sự chú ý đang nằm. Bạn có lẽ sẽ không xây life’s work bằng cách quảng cáo trên radio hoặc gửi thư viết tay cho khách tiềm năng. Bạn sẽ viết content, rõ rồi.
+Thứ nhất, đó là nơi sự chú ý đang tập trung. Bạn có lẽ sẽ không xây dựng life's work (công việc để đời) của mình bằng cách quảng cáo trên radio hay gửi thư viết tay cho khách hàng tiềm năng. Rõ ràng bạn sẽ viết nội dung.
 
-Ngoài việc là một chiếc bình dễ tiếp cận, rủi ro thấp, và chi phí thấp để làm điều mình muốn, việc học và agency đã được nướng sẵn vào đó. Đó là trò chơi hiện đại lớn.
+Ngoài việc là một phương tiện dễ tiếp cận, ít rủi ro và chi phí thấp để làm điều mình muốn, việc học và agency đã được tích hợp sẵn vào đó. Đó là trò chơi lớn của thời hiện đại.
 
-Bạn có thể nghiên cứu agency của người khác trong content, hướng dẫn, và khóa học của họ.
+Bạn có thể nghiên cứu agency của người khác qua nội dung, hướng dẫn và khóa học của họ.
 
-Bạn có thể thí nghiệm nơi công cộng và nhận phản hồi trực tiếp — bạn có thể nhanh chóng xác định thứ gì chạy và thứ gì không.
+Bạn có thể thử nghiệm công khai và nhận phản hồi trực tiếp — bạn có thể nhanh chóng xác định điều gì hiệu quả và điều gì không.
 
-Bạn bị buộc phải học một skill stack chống được tương lai (viết, thuyết phục, marketing, sales, kể chuyện, v.v.).
+Bạn bị buộc phải học một bộ kỹ năng bền vững với tương lai (viết, thuyết phục, marketing, bán hàng, kể chuyện, v.v.).
 
-Bạn phải thật sự học thứ mình muốn nói trên internet.
+Bạn phải thật sự học đúng thứ bạn muốn nói trên internet.
 
-Tôi để bạn quyết định muốn làm gì với thông tin đó.
+Tôi để bạn tự quyết định mình muốn làm gì với thông tin đó.
 
 – Dan
